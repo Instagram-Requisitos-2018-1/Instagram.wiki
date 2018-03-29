@@ -1,4 +1,4 @@
-# Intagram
+# Instagram
 
 #### Módulo 2 - Pré-Rastreabilidade
 - [RichPicture](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/RichPicture)
