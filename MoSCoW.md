@@ -50,3 +50,4 @@
 |ID|Descrição|Must|Should|Could|Would|
 |--|--|--|--|--|--|
 |1|Excluir publicação após 24 horas|||||
+|2|Realizar transmissão ao vivo|||||
