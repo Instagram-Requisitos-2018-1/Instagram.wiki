@@ -1,13 +1,13 @@
 # Intagram
 
 ## Módulo 2 - Pré-Rastreabilidade
-- [RichPicture]()
-- [Argumentação]()
+- [RichPicture](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/RichPicture)
+- [Argumentação](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Argumentaçao)
 
 ## Módulo 3 - Elicitação
-- [Questionário]()
-- [Análise de Protocolo]()
-- [MoSCoW]()
+- [Questionário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Questionário)
+- [Análise de Protocolo](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Análise-de-Protocolo)
+- [MoSCoW](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/MoSCoW)
 
 ## Módulo 4 - Modelagem
 
