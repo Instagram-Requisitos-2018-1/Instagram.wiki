@@ -56,6 +56,8 @@
 |10|Criar grupos|||||
 |11|Ver sugestões de pessoas para conversar|||||
 |12|Procurar usuário|||||
+|13|Responder stories|||||
+|14|Notificar marcações nos stories|||||
 
 
 #### Stories
