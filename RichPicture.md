@@ -10,7 +10,7 @@ Autore(s): Kamilla Costa
 
 
 ### Postagem v1.0
-Autore(s):
+Autore(s): Maria Luiza, Gabriela Chaves e Andrew Lucas 
 ![](https://github.com/Instagram-Requisitos-2018-1/Instagram/blob/master/docs/assets/images/richpictures/Rich%20Picture%20-%20Postagem%20(v.0.1).jpg)
 
 
