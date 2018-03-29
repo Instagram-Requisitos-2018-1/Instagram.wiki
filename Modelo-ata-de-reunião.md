@@ -1,7 +1,12 @@
 # Reunião de equipe 
 ## Dados da reunião
 Local:
+
 Data:
+
+Horário de início:
+
+Horário de término:
 
 ## Presentes
 |   |Nome|Presente|   |Nome|Presente|
