@@ -2,7 +2,7 @@
 
 ## Módulo 2 - Pré-Rastreabilidade
 - [RichPicture](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/RichPicture)
-- [Argumentação](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Argumentaçao)
+- [Argumentação](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Argumentação)
 
 ## Módulo 3 - Elicitação
 - [Questionário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Questionário)
