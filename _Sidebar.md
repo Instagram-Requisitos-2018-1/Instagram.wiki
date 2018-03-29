@@ -14,3 +14,6 @@
 #### Módulo 5 - Análise
 
 #### Módulo 6 - Pós-Rastreabilidade
+
+#### Reuniões
+- [Modelo ata de reunião](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Modelo ata de reunião)
