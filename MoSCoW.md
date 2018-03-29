@@ -1,3 +1,8 @@
+### Histórico
+|Data|Autor|Versão|
+|--|--|--|
+|29/03/2018|Andrew Lucas|0.2|
+
 # MoSCoW
 
 #### Social
