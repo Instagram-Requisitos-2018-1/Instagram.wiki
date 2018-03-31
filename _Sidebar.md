@@ -8,7 +8,7 @@
 - [Questionário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Questionário)
 - [Análise de Protocolo](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Análise-de-Protocolo)
 - [MoSCoW](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/MoSCoW)
-
+- [First Thing First](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/First-Thing-First)
 #### Módulo 4 - Modelagem
 
 #### Módulo 5 - Análise
