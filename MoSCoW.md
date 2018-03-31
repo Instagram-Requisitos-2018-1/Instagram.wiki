@@ -4,6 +4,7 @@
 |29/03/2018|Andrew Lucas|0.2|
 |29/03/2018|Gabriela Moraes|0.3|
 |30/03/2018|Gabriela Moraes|0.4|
+|31/03/2018|Gabriela Moraes|0.5|
 
 # MoSCoW
 
@@ -13,10 +14,9 @@
 |1|Seguir usuários|||||
 |2|Deixar de seguir usuários|||||
 |3|Aprovar solicitação de seguir|||||
-|4|Enviar mensagem a outros usuários|||||
-|5|Bloquear usuários|||||
-|6|Ativar/Desativar notificações de publicação|||||
-|7|Convidar para o Instagram||||||
+|4|Bloquear usuários|||||
+|5|Ativar/Desativar notificações de publicação|||||
+|6|Convidar para o Instagram||||||
 
 
 #### Perfis
@@ -47,27 +47,29 @@
 #### Publicações
 |ID|Descrição|Must|Should|Could|Would|
 |--|--|--|--|--|--|
-|1|Curtir Publicações|||||
-|2|Compartilhar Publicações|||||
-|3|Comentar Publicações|||||
-|4|Salvar Publicações|||||
-|5|Patrocinar publicações|||||
-|6|Marcar usuários|||||
-|7|Marcar lugares|||||
-|8|Marcar hashtag|||||
-|9|Adicionar legenda|||||
-|10|Direcionar para site (perfil comercial)|||||
-|11|Compartilhar em outras rede sociais|||||
-|11|Notificar marcação|||||
-|12|Mostrar total de likes, visualizações, comentários|||||
-|13|Denunciar publicação|||||
-|14|Copiar link da publicação|||||
-|15|Ativar notificação de publicação|||||
-|16|Deixar de seguir|||||
-|17|Traduzir publicação|||||
-|18|Arquivar publicação|||||
-|19|Curtir um comentário|||||
-|20|Responder comentário||||||
+|1|Postar fotos/vídeos|||||
+|2|Curtir Publicações|||||
+|3|Compartilhar Publicações|||||
+|4|Comentar Publicações|||||
+|5|Salvar Publicações|||||
+|6|Patrocinar publicações|||||
+|7|Marcar usuários|||||
+|8|Marcar lugares|||||
+|9|Marcar hashtag|||||
+|10|Adicionar legenda|||||
+|11|Direcionar para site (perfil comercial)|||||
+|12|Compartilhar em outras rede sociais|||||
+|13|Notificar marcação|||||
+|14|Mostrar total de likes, visualizações, comentários|||||
+|15|Denunciar publicação|||||
+|16|Copiar link da publicação|||||
+|17|Ativar notificação de publicação|||||
+|18|Deixar de seguir|||||
+|19|Traduzir publicação|||||
+|20|Arquivar publicação|||||
+|21|Curtir um comentário|||||
+|22|Responder comentário||||||
+|23|Postar mais de uma foto em uma publicação||||||
 
 
 #### Fotos/vídeos
