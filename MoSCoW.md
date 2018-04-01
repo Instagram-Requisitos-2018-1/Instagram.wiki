@@ -5,6 +5,7 @@
 |29/03/2018|Gabriela Moraes|0.3|
 |30/03/2018|Gabriela Moraes|0.4|
 |31/03/2018|Gabriela Moraes|0.5|
+|01/04/2018|Gabriela Moraes|0.6|
 
 # MoSCoW
 
@@ -13,74 +14,65 @@
 |--|--|--|--|--|--|
 |1|Seguir usuários|||||
 |2|Deixar de seguir usuários|||||
-|3|Aprovar solicitação de seguir|||||
+|3|Solicitar autorização para seguir usuários (perfil privado)|||||
+|3|Aprovar solicitação de seguir (perfil privado)|||||
 |4|Bloquear usuários|||||
-|5|Ativar/Desativar notificações de publicação|||||
-|6|Convidar para o Instagram||||||
+|5|Convidar para o Instagram||||||
 
 
 #### Perfis
 |ID|Descrição|Must|Should|Could|Would|
 |--|--|--|--|--|--|
-|1|Criar/Tornar o perfil privado|||||
+|1|Mudar tipo de perfil|||||
 |2|Visualizar perfis de outros usuários|||||
 |3|Exibir número de seguidores/seguindo|||||
 |4|Exibir número de publicações|||||
 |5|Mostrar publicações arquivadas|||||
 |6|Mostrar stories arquivados|||||
-|7|Mostrar publicação colocadas em destaque|||||
+|7|Mostrar publicações colocadas em destaque|||||
 |8|Mostrar publicações que o usuário foi marcado|||||
 |9|Adicionar/Editar autodescrição (Bio)|||||
 |10|Adicionar foto de perfil|||||
 |11|Vincular stories/live|||||
 |12|Visualizar publicações salvas na coleção|||||
 |13|Denunciar perfil|||||
-|14|Ocultar perfil|||||
-|15|Solicitar autorização para seguir|||||
-|16|Ordenar publicações por ordem cronológica|||||
-|17|Sincronizar com contatos e Facebook|||||
-|18|Mostrar sugestões de amigos|||||
-|19|Visualizar amigos em comum|||||
-|20|Visualizar todos os seguidores|||||
-|21|Visualizar os perfis que o usuário segue||||||
+|14|Ordenar publicações por ordem cronológica|||||
+|15|Sincronizar com contatos e Facebook|||||
+|16|Mostrar sugestões de amigos|||||
+|17|Visualizar seguidores em comum|||||
+|18|Visualizar todos os seguidores|||||
+|19|Visualizar os perfis que o usuário segue||||||
 
 #### Publicações
 |ID|Descrição|Must|Should|Could|Would|
 |--|--|--|--|--|--|
 |1|Postar fotos/vídeos|||||
-|2|Curtir Publicações|||||
-|3|Compartilhar Publicações|||||
-|4|Comentar Publicações|||||
-|5|Salvar Publicações|||||
-|6|Patrocinar publicações|||||
-|7|Marcar usuários|||||
-|8|Marcar lugares|||||
-|9|Marcar hashtag|||||
-|10|Adicionar legenda|||||
-|11|Direcionar para site (perfil comercial)|||||
-|12|Compartilhar em outras rede sociais|||||
-|13|Notificar marcação|||||
-|14|Mostrar total de likes, visualizações, comentários|||||
-|15|Denunciar publicação|||||
-|16|Copiar link da publicação|||||
-|17|Ativar notificação de publicação|||||
-|18|Deixar de seguir|||||
-|19|Traduzir publicação|||||
-|20|Arquivar publicação|||||
-|21|Curtir um comentário|||||
-|22|Responder comentário||||||
-|23|Postar mais de uma foto em uma publicação||||||
+|2|Escolher (fotos/vídeos)|||||
+|3|Editar (fotos/vídeos)|||||
+|4|Marcar usuários|||||
+|5|Marcar lugares|||||
+|6|Marcar hashtag|||||
+|7|Adicionar legenda|||||
+|8|Direcionar para site (perfil comercial)|||||
+|9|Compartilhar em outras rede sociais|||||
+|10|Postar mais de uma foto em uma publicação||||||
 
-
-#### Fotos/vídeos
+#### Interação (ações relacionadas às publicações)
 |ID|Descrição|Must|Should|Could|Would|
 |--|--|--|--|--|--|
-|1|Adicionar filtro (foto)|||||
-|2|Adicionar efeito (vídeo)|||||
-|3|Marcar usuários|||||
-|4|Marcar lugares|||||
-|5|Marcar hashtag|||||
-|6|Personalizar (texto, emoticons, data, etc)||||||
+|1|Curtir Publicações|||||
+|2|Compartilhar Publicações|||||
+|3|Comentar Publicações|||||
+|4|Salvar Publicações|||||
+|5|Patrocinar publicações|||||
+|6|Mostrar total de likes, visualizações, comentários|||||
+|7|Denunciar publicação|||||
+|8|Copiar link da publicação|||||
+|9|Ativar/Desativar notificação de publicação|||||
+|10|Traduzir publicação|||||
+|11|Arquivar publicação|||||
+|12|Curtir um comentário|||||
+|13|Responder comentário||||||
 
 #### Direct
 |ID|Descrição|Must|Should|Could|Would|
@@ -97,29 +89,30 @@
 |10|Criar grupos|||||
 |11|Ver sugestões de pessoas para conversar|||||
 |12|Procurar usuário|||||
-|13|Responder stories|||||
-|14|Notificar marcações nos stories|||||
+|13|Selecionar usuário para iniciar chat|||||
+|14|Receber mensagem de marcação nos stories|||||
 
 
 #### Stories
 |ID|Descrição|Must|Should|Could|Would|
 |--|--|--|--|--|--|
-|1|Excluir publicação após 24 horas|||||
-|2|Comentar stories|||||
-|3|Marcar pessoas|||||
-|4|Marcar lugares|||||
-|5|Marcar hashtag|||||
-|6|Personalizar (efeitos, emoticons, data, etc)|||||
-|7|Colocar como destaque|||||
-|8|Ver pessoas que visualizaram|||||
+|1|Publicar stories|||||
+|2|Personalizar stories|||||
+|3|Permitir visualização dentro de 24 horas|||||
+|4|Comentar stories|||||
+|5|Escolher stories favoritos|||||
+|6|Ver pessoas que visualizaram|||||
+|7|Selecionar usuários que podem responder||||||
+|8|Ocultar stories para usuários||||||
 |9|Arquivar stories||||||
+|10|Colocar como destaque|||||
 
 #### Live
 |ID|Descrição|Must|Should|Could|Would|
 |--|--|--|--|--|--|
-|1|Excluir publicação após 24 horas|||||
+|1|Permitir visualização dentro de 24 horas|||||
 |2|Realizar transmissão ao vivo|||||
-|3|Comentar|||||
+|3|Comentar lives|||||
 |4|Reagir (dar like)|||||
 |5|Notificar seguidores|||||
 |6|Fazer transmissão compartilhada com mais usuários|||||
@@ -140,3 +133,4 @@
 |--|--|--|--|--|--|
 |1|Visualizar atividade dos seguidores|||||
 |2|Visualizar própria atividade||||||
+|3|Receber notificações||||||
