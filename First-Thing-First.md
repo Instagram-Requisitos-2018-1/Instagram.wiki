@@ -2,38 +2,39 @@
 |Data|Autor|Versão|
 |--|--|--|
 |31/03/2018|Maria Luiza|0.1|
+|01/03/2018|Lucas Lermen|0.2|
 
 # First Things First
 
 
 |ID|Funcionalidades|Benefício Relativo|Penalidade Relativa|Valor Total|Valor %|Custo Relativo|Custo %|Risco Relativo|Risco %|Prioridade|
 |--|--|--|--|--|--|--|--|--|--|--|
-|**Social**||||||||||
-|1|Seguir usuários||||||||
-|2|Deixar de seguir usuários||||||||
+|**Social**|
+|1|Seguir usuários|8|9|25|4,85|4|2,63|4|2,86|1,20|
+|2|Deixar de seguir usuários|6|7|19|3,69|4|2,63|4|2,86|0,91|
 |3|Aprovar solicitação de seguir||||||||
 |4|Enviar mensagem a outros usuários||||||||
-|5|Bloquear usuários||||||||
+|5|Bloquear usuários|4|4|12|2,33|6|3,95|4|2,86|0,43|
 |6|Ativar/Desativar notificações de publicação||||||||
 |7|Convidar para o Instagram|||||||||
 |**Perfis**||||||||||
 |1|Criar/Tornar o perfil privado||||||||
-|2|Visualizar perfis de outros usuários||||||||
+|2|Visualizar perfis de outros usuários|9|9|27|5,24|3|1,97|4|2,86|1,54|
 |3|Exibir número de seguidores/seguindo||||||||
 |4|Exibir número de publicações||||||||
 |5|Mostrar publicações arquivadas||||||||
 |6|Mostrar stories arquivados||||||||
 |7|Mostrar publicação colocadas em destaque||||||||
 |8|Mostrar publicações que o usuário foi marcado||||||||
-|9|Adicionar/Editar autodescrição (Bio)||||||||
-|10|Adicionar foto de perfil||||||||
+|9|Adicionar/Editar autodescrição (Bio)|6|4|16|3,10|5|3,29|3|2,14|0,71|
+|10|Adicionar foto de perfil|6|6|18|3,50|3|1,97|3|2,14|1,15|
 |11|Vincular stories/live||||||||
 |12|Visualizar publicações salvas na coleção||||||||
-|13|Denunciar perfil||||||||
+|13|Denunciar perfil|6|6|18|3,50|4|2,63|3|2,14|0,94|
 |14|Ocultar perfil||||||||
 |15|Solicitar autorização para seguir||||||||
 |16|Ordenar publicações por ordem cronológica||||||||
-|17|Sincronizar com contatos e Facebook||||||||
+|17|Sincronizar com contatos e Facebook|5|3|13|2,52|7|4,61|6|4,29|0,37|
 |18|Mostrar sugestões de amigos||||||||
 |19|Visualizar amigos em comum||||||||
 |20|Visualizar todos os seguidores||||||||
