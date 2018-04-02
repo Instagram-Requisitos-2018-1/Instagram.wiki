@@ -33,4 +33,4 @@ Horário de término:
 ## Próxima Reunião
 |Local|Data|Hora|
 |-----------|--------|-------|
-| | | |
+| - | - | - |
