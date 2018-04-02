@@ -56,7 +56,7 @@
 |7|Adicionar legenda||x|||
 |8|Direcionar para site (perfil comercial)|||x||
 |9|Compartilhar em outras rede sociais|||x||
-|10|Postar mais de uma foto em uma publicação|||||x|
+|10|Postar mais de uma foto em uma publicação||||x|
 
 #### Interação (ações relacionadas às publicações)
 |ID|Descrição|Must|Should|Could|Would|
