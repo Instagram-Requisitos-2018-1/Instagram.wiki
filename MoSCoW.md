@@ -18,7 +18,7 @@
 |3|Solicitar autorização para seguir usuários (perfil privado)||x|||
 |3|Aprovar solicitação de seguir (perfil privado)||x|||
 |4|Bloquear usuários|||x||
-|5|Convidar para o Instagram|||||x|
+|5|Convidar para o Instagram||||x|
 
 
 #### Perfis
