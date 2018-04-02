@@ -7,21 +7,27 @@
 
 # First Things First
 
+### Social
 
 |ID|Funcionalidades|Benefício Relativo|Penalidade Relativa|Valor Total|Valor %|Custo Relativo|Custo %|Risco Relativo|Risco %|Prioridade|
 |--|--|--|--|--|--|--|--|--|--|--|
-|**Social**|
 |1|Seguir usuários|8|9|25|5|4|2,63|4|2,86|1,23|
 |2|Deixar de seguir usuários|6|7|19|3,8|4|2,63|4|2,86|0,94|
 |3|Bloquear usuários|4|4|12|2,4|6|3,95|4|2,86|0,45|
-|**Perfil**|
+
+### Perfil
+|ID|Funcionalidades|Benefício Relativo|Penalidade Relativa|Valor Total|Valor %|Custo Relativo|Custo %|Risco Relativo|Risco %|Prioridade|
+|--|--|--|--|--|--|--|--|--|--|--|
 |1|Visualizar perfis de outros usuários|9|9|27|5,4|3|1,97|4|2,86|1,59|
 |2|Adicionar foto de perfil|6|6|18|3,6|3|1,97|3|2,14|1,18|
 |3|Denunciar perfil|6|6|18|3,6|4|2,63|3|2,14|0,97|
 |4|Adicionar/Editar autodescrição (Bio)|6|4|16|3,2|5|3,29|3|2,14|0,73|
 |5|Mudar tipo de perfil|7|5|19|3,8|6|3,95|4|2,86|0,70|
 |6|Sincronizar com contatos e Facebook|5|3|13|2,6|7|4,60|6|4,29|0,39|
-|**Publicações**|
+
+### Publicações
+|ID|Funcionalidades|Benefício Relativo|Penalidade Relativa|Valor Total|Valor %|Custo Relativo|Custo %|Risco Relativo|Risco %|Prioridade|
+|--|--|--|--|--|--|--|--|--|--|--|
 |1|Escolher (fotos/vídeos)|9|9|27|5,4|5|3,29|5|3,57|1,06|
 |2|Adicionar legenda|6|6|18|3,6|3|1,97|4|2,86|1,05|
 |3|Finalizar postagem|9|9|27|5,24|7|4,61|7|5|0,76|
@@ -29,20 +35,29 @@
 |5|Marcar hashtag|5|3|13|2,6|4|2,63|4|2,86|0,64|
 |6|Editar (fotos/vídeos)|8|8|24|4,8|8|5,26|7|5|0,62|
 |7|Marcar lugares|5|5|15|3|7|4,60|7|5|0,42|
-|**Direct**|
+
+### Direct
+|ID|Funcionalidades|Benefício Relativo|Penalidade Relativa|Valor Total|Valor %|Custo Relativo|Custo %|Risco Relativo|Risco %|Prioridade|
+|--|--|--|--|--|--|--|--|--|--|--|
 |1|Selecionar usuário para iniciar chat|4|6|14|2,8|4|2,63|4|2,86|0,69|
 |2|Visualizar os participantes da conversa|2|3|7|1,4|3|1,97|3|2,14|0,46|
 |3|Mandar mensagens|4|4|12|2,4|5|3,29|6|4,29|0,44|
 |4|Criar grupos|2|4|8|1,6|4|2,63|4|2,86|0,40|
 |5|Silenciar notificações|2|3|7|1,4|4|2,63|4|2,86|0,35|
 |6|Mandar fotos (câmera/galeria)|3|1|7|1,4|6|3,95|7|5|0,22|
-|**Stories**|
+
+### Stories
+|ID|Funcionalidades|Benefício Relativo|Penalidade Relativa|Valor Total|Valor %|Custo Relativo|Custo %|Risco Relativo|Risco %|Prioridade|
+|--|--|--|--|--|--|--|--|--|--|--|
 |1|Permitir visualização dentro de 24 horas|8|8|24|4,8|7|4,60|5|3,57|0,75|
 |2|Ocultar stories para usuários|6|4|16|3,2|5|3,29|4|2,86|0,68|
 |3|Publicar stories|8|8|24|4,8|7|4,61|7|5|0,68|
 |4|Selecionar usuários que podem responder|6|4|16|3,2|6|3,95|4|2,86|0,60|
 |5|Personalizar stories|6|7|19|3,8|9|5,92|8|5,71|0,43|
-|**Explorar**|
+
+### Explorar
+|ID|Funcionalidades|Benefício Relativo|Penalidade Relativa|Valor Total|Valor %|Custo Relativo|Custo %|Risco Relativo|Risco %|Prioridade|
+|--|--|--|--|--|--|--|--|--|--|--|
 |1|Pesquisar usuário|9|9|27|5,4|5|3,29|4|2,86|1,14|
 |2|Pesquisar lugar|5|3|13|2,7|7|4,61|6|4,29|0,39|
 ||*TOTAL*|169|162|500|100|152|100|140|100||
