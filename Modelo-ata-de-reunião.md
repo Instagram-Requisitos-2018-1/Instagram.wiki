@@ -31,4 +31,6 @@ Horário de término:
 |3| | | |
 
 ## Próxima Reunião
-
+|Local|Data|Hora|
+|-----------|--------|-------|
+| | | |
