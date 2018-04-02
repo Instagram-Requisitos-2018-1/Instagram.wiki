@@ -98,7 +98,7 @@
 |ID|Descrição|Must|Should|Could|Would|
 |--|--|--|--|--|--|
 |1|Publicar stories|x||||
-|2|Personalizar stories|||x||
+|2|Personalizar stories||x|||
 |3|Permitir visualização dentro de 24 horas|x||||
 |4|Comentar stories|||x||
 |5|Escolher stories favoritos||||x|
