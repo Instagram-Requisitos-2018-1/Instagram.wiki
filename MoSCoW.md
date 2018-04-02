@@ -42,7 +42,7 @@
 |16|Mostrar sugestões de amigos|||x||
 |17|Visualizar seguidores em comum||||x|
 |18|Visualizar todos os seguidores||||x|
-|19|Visualizar os perfis que o usuário segue|||||x|
+|19|Visualizar os perfis que o usuário segue||||x|
 
 #### Publicações
 |ID|Descrição|Must|Should|Could|Would|
