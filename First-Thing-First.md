@@ -60,4 +60,8 @@
 |--|--|--|--|--|--|--|--|--|--|--|
 |1|Pesquisar usuário|9|9|27|5,4|5|3,29|4|2,86|1,14|
 |2|Pesquisar lugar|5|3|13|2,7|7|4,61|6|4,29|0,39|
-||*TOTAL*|169|162|500|100|152|100|140|100||
+
+### Total
+|Benefício Relativo|Penalidade Relativa|Valor Total|Valor %|Custo Relativo|Custo %|Risco Relativo|Risco %|
+|--|--|--|--|--|--|--|--|
+|169|162|500|100|152|100|140|100|
