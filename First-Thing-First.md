@@ -2,7 +2,7 @@
 |Data|Autor|Versão|
 |--|--|--|
 |31/03/2018|Maria Luiza e Natália|0.1|
-|01/03/2018|Lucas Lermen|0.2|
+|01/04/2018|Lucas Lermen|0.2|
 |02/04/2018|Maria Luiza e Natália|0.3|
 
 # First Things First
