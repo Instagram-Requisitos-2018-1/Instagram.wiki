@@ -1,7 +1,7 @@
 ### Histórico
 |Data|Autor|Versão|
 |--|--|--|
-|31/03/2018|Maria Luiza|0.1|
+|31/03/2018|Maria Luiza e Natalia|0.1|
 |01/03/2018|Lucas Lermen|0.2|
 
 # First Things First
