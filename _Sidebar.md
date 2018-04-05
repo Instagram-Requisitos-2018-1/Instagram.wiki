@@ -10,7 +10,8 @@
 - [MoSCoW](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/MoSCoW)
 - [First Thing First](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/First-Thing-First)
 #### Módulo 4 - Modelagem
-
+- [Cenários](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cenários)
+- [Léxico](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Léxico)
 #### Módulo 5 - Análise
 
 #### Módulo 6 - Pós-Rastreabilidade
