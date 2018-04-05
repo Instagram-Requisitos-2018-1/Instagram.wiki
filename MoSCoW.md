@@ -8,130 +8,132 @@
 |31/03/2018|Maria Luiza e Natalia|0.6|
 |01/04/2018|Gabriela Moraes|0.7|
 |01/04/2018|Andrew Lucas|0.8|
+|04/04/2018|Andrew Lucas|0.9|
+
 # MoSCoW
 
 #### Social
-|ID|Descrição|Must|Should|Could|Would|
-|--|--|--|--|--|--|
-|1|Seguir usuários|x||||
-|2|Deixar de seguir usuários|x||||
-|3|Solicitar autorização para seguir usuários (perfil privado)||x|||
-|3|Aprovar solicitação de seguir (perfil privado)||x|||
-|4|Bloquear usuários|||x||
-|5|Convidar para o Instagram||||x|
+|ID|Descrição|Must|Should|Could|Would|Justificativa|
+|--|--|--|--|--|--|--|
+|1|Seguir usuários|x|||||
+|2|Deixar de seguir usuários|x|||||
+|3|Solicitar autorização para seguir usuários (perfil privado)||x||||
+|3|Aprovar solicitação de seguir (perfil privado)||x||||
+|4|Bloquear usuários|||x|||
+|5|Convidar para o Instagram||||x||
 
 
 #### Perfis
-|ID|Descrição|Must|Should|Could|Would|
-|--|--|--|--|--|--|
-|1|Mudar tipo de perfil(comercial/normal)|||x||
-|2|Visualizar perfis de outros usuários|x||||
-|3|Exibir número de seguidores/seguindo||||x|
-|4|Exibir número de publicações||||x|
-|5|Mostrar publicações arquivadas||||x|
-|6|Mostrar stories arquivados||||x|
-|7|Mostrar publicações colocadas em destaque||||x|
-|8|Mostrar publicações que o usuário foi marcado|||x||
-|9|Adicionar/Editar autodescrição (Bio)|x||||
-|10|Adicionar foto de perfil|x||||
-|11|Vincular stories/live||||x|
-|12|Visualizar publicações salvas na coleção||||x|
-|13|Denunciar perfil||x|||
-|14|Ordenar publicações por ordem cronológica||x|||
-|15|Sincronizar com contatos e Facebook||||x|
-|16|Mostrar sugestões de amigos|||x||
-|17|Visualizar seguidores em comum||||x|
-|18|Visualizar todos os seguidores||||x|
-|19|Visualizar os perfis que o usuário segue||||x|
+|ID|Descrição|Must|Should|Could|Would|Justificativa|
+|--|--|--|--|--|--|--|
+|1|Mudar tipo de perfil(comercial/normal)|||x|||
+|2|Visualizar perfis de outros usuários|x|||||
+|3|Exibir número de seguidores/seguindo||||x||
+|4|Exibir número de publicações||||x||
+|5|Mostrar publicações arquivadas||||x||
+|6|Mostrar stories arquivados||||x||
+|7|Mostrar publicações colocadas em destaque||||x||
+|8|Mostrar publicações que o usuário foi marcado|||x|||
+|9|Adicionar/Editar autodescrição (Bio)|x|||||
+|10|Adicionar foto de perfil|x|||||
+|11|Vincular stories/live||||x||
+|12|Visualizar publicações salvas na coleção||||x||
+|13|Denunciar perfil||x||||
+|14|Ordenar publicações por ordem cronológica||x||||
+|15|Sincronizar com contatos e Facebook||||x||
+|16|Mostrar sugestões de amigos|||x|||
+|17|Visualizar seguidores em comum||||x||
+|18|Visualizar todos os seguidores||||x||
+|19|Visualizar os perfis que o usuário segue||||x|||
 
 #### Publicações
-|ID|Descrição|Must|Should|Could|Would|
-|--|--|--|--|--|--|
-|1|Postar fotos/vídeos|x||||
-|2|Escolher (fotos/vídeos)|x||||
-|3|Editar (fotos/vídeos)||x|||
-|4|Marcar usuários|||x||
-|5|Marcar lugares|||x||
-|6|Marcar hashtag|||x||
-|7|Adicionar legenda||x|||
-|8|Direcionar para site (perfil comercial)|||x||
-|9|Compartilhar em outras rede sociais|||x||
-|10|Postar mais de uma foto em uma publicação||||x|
+|ID|Descrição|Must|Should|Could|Would|Justificativa|
+|--|--|--|--|--|--|--|
+|1|Postar fotos/vídeos|x|||||
+|2|Escolher (fotos/vídeos)|x|||||
+|3|Editar (fotos/vídeos)||x||||
+|4|Marcar usuários|||x|||
+|5|Marcar lugares|||x|||
+|6|Marcar hashtag|||x|||
+|7|Adicionar legenda||x||||
+|8|Direcionar para site (perfil comercial)|||x|||
+|9|Compartilhar em outras rede sociais|||x|||
+|10|Postar mais de uma foto em uma publicação||||x||
 
 #### Interação (ações relacionadas às publicações)
-|ID|Descrição|Must|Should|Could|Would|
-|--|--|--|--|--|--|
-|1|Curtir Publicações|x||||
-|2|Compartilhar Publicações|x||||
-|3|Comentar Publicações|x||||
-|4|Salvar Publicações||x|||
-|5|Patrocinar publicações||x|||
-|6|Mostrar total de likes, visualizações, comentários|x||||
-|7|Denunciar publicação||x|||
-|8|Copiar link da publicação|||x||
-|9|Ativar/Desativar notificação de publicação|||x||
-|10|Traduzir publicação||||x|
-|11|Arquivar publicação||||x|
-|12|Curtir um comentário|||x||
-|13|Responder comentário||||x||
+|ID|Descrição|Must|Should|Could|Would|Justificativa|
+|--|--|--|--|--|--|--|
+|1|Curtir Publicações|x|||||
+|2|Compartilhar Publicações|x|||||
+|3|Comentar Publicações|x|||||
+|4|Salvar Publicações||x||||
+|5|Patrocinar publicações||x||||
+|6|Mostrar total de likes, visualizações, comentários|x|||||
+|7|Denunciar publicação||x||||
+|8|Copiar link da publicação|||x|||
+|9|Ativar/Desativar notificação de publicação|||x|||
+|10|Traduzir publicação||||x||
+|11|Arquivar publicação||||x||
+|12|Curtir um comentário|||x|||
+|13|Responder comentário||||x|||
 
 #### Direct
-|ID|Descrição|Must|Should|Could|Would|
-|--|--|--|--|--|--|
-|1|Mandar mensagens|x||||
-|2|Mandar fotos (câmera/galeria)|x||||
-|3|Curtir mensagem||||x|
-|4|Ver se a mensagem foi visualizada|||x||
-|5|Ver se a pessoa está digitando||||x|
-|6|Silenciar notificações||x|||
-|7|Visualizar os participantes da conversa||x|||
-|8|Bloquear usuário|||x||
-|9|Reportar||x|||
-|10|Criar grupos|||x||
-|11|Ver sugestões de pessoas para conversar||||x|
-|12|Procurar usuário|||x||
-|13|Selecionar usuário para iniciar chat|x||||
-|14|Receber mensagem de marcação nos stories|||x||
+|ID|Descrição|Must|Should|Could|Would|Justificativa|
+|--|--|--|--|--|--|--|
+|1|Mandar mensagens|x|||||
+|2|Mandar fotos (câmera/galeria)|x|||||
+|3|Curtir mensagem||||x||
+|4|Ver se a mensagem foi visualizada|||x|||
+|5|Ver se a pessoa está digitando||||x||
+|6|Silenciar notificações||x||||
+|7|Visualizar os participantes da conversa||x||||
+|8|Bloquear usuário|||x|||
+|9|Reportar||x||||
+|10|Criar grupos|||x|||
+|11|Ver sugestões de pessoas para conversar||||x||
+|12|Procurar usuário|||x|||
+|13|Selecionar usuário para iniciar chat|x|||||
+|14|Receber mensagem de marcação nos stories|||x|||
 
 
 #### Stories
-|ID|Descrição|Must|Should|Could|Would|
-|--|--|--|--|--|--|
-|1|Publicar stories|x||||
-|2|Personalizar stories||x|||
-|3|Permitir visualização dentro de 24 horas|x||||
-|4|Comentar stories|||x||
-|5|Escolher stories favoritos||||x|
-|6|Ver pessoas que visualizaram|||x||
-|7|Selecionar usuários que podem responder||||x||
-|8|Ocultar stories para usuários||||x||
-|9|Arquivar stories||||x||
-|10|Colocar como destaque||||x|
+|ID|Descrição|Must|Should|Could|Would|Justificativa|
+|--|--|--|--|--|--|--|
+|1|Publicar stories|x|||||
+|2|Personalizar stories||x||||
+|3|Permitir visualização dentro de 24 horas|x|||||
+|4|Comentar stories|||x|||
+|5|Escolher stories favoritos||||x||
+|6|Ver pessoas que visualizaram|||x|||
+|7|Selecionar usuários que podem responder||||x|||
+|8|Ocultar stories para usuários||||x|||
+|9|Arquivar stories||||x|||
+|10|Colocar como destaque||||x||
 
 #### Live
-|ID|Descrição|Must|Should|Could|Would|
-|--|--|--|--|--|--|
-|1|Permitir visualização dentro de 24 horas|||x||
-|2|Realizar transmissão ao vivo|x||||
-|3|Comentar lives||x|||
-|4|Reagir (dar like)||x|||
-|5|Notificar seguidores|||x||
-|6|Fazer transmissão compartilhada com mais usuários||||x|
-|7|Mostrar quem está assistindo a live||x|||
-|8|Mostrar total de pessoas que estão assistindo||x||||
+|ID|Descrição|Must|Should|Could|Would|Justificativa|
+|--|--|--|--|--|--|--|
+|1|Permitir visualização dentro de 24 horas|||x|||
+|2|Realizar transmissão ao vivo|x|||||
+|3|Comentar lives||x||||
+|4|Reagir (dar like)||x||||
+|5|Notificar seguidores|||x|||
+|6|Fazer transmissão compartilhada com mais usuários||||x||
+|7|Mostrar quem está assistindo a live||x||||
+|8|Mostrar total de pessoas que estão assistindo||x|||||
 
 #### Explorar
-|ID|Descrição|Must|Should|Could|Would|
-|--|--|--|--|--|--|
-|1|Pesquisar usuário|x||||
-|2|Pesquisar hashtag||x|||
-|3|Pesquisar lugar||x|||
-|4|Visualizar publicações sugeridas|||x||
-|5|Visualizar stories sugeridos||||x||
+|ID|Descrição|Must|Should|Could|Would|Justificativa|
+|--|--|--|--|--|--|--|
+|1|Pesquisar usuário|x|||||
+|2|Pesquisar hashtag||x||||
+|3|Pesquisar lugar||x||||
+|4|Visualizar publicações sugeridas|||x|||
+|5|Visualizar stories sugeridos||||x|||
 
 #### Atividade
-|ID|Descrição|Must|Should|Could|Would|
-|--|--|--|--|--|--|
-|1|Visualizar atividade dos seguidores||x|||
-|2|Visualizar própria atividade||x||||
-|3|Receber notificações||x||||
+|ID|Descrição|Must|Should|Could|Would|Justificativa|
+|--|--|--|--|--|--|--|
+|1|Visualizar atividade dos seguidores||x||||
+|2|Visualizar própria atividade||x|||||
+|3|Receber notificações||x|||||
