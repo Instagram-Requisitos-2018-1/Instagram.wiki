@@ -1,14 +1,14 @@
 ### Histórico
-|Data|Autor|Versão|
-|--|--|--|
-|29/03/2018|Andrew Lucas|0.2|
-|29/03/2018|Gabriela Moraes|0.3|
-|30/03/2018|Gabriela Moraes|0.4|
-|31/03/2018|Gabriela Moraes|0.5|
-|31/03/2018|Maria Luiza e Natalia|0.6|
-|01/04/2018|Gabriela Moraes|0.7|
-|01/04/2018|Andrew Lucas|0.8|
-|04/04/2018|Andrew Lucas|0.9|
+|Data|Autor|Versão|Observação|
+|--|--|--|--|
+|29/03/2018|Andrew Lucas|0.2||
+|29/03/2018|Gabriela Moraes|0.3||
+|30/03/2018|Gabriela Moraes|0.4||
+|31/03/2018|Gabriela Moraes|0.5||
+|31/03/2018|Maria Luiza e Natalia|0.6|Refatoração do Moscow|
+|01/04/2018|Gabriela Moraes|0.7||
+|01/04/2018|Andrew Lucas|0.8||
+|04/04/2018|Andrew Lucas|0.9||
 
 # MoSCoW
 
