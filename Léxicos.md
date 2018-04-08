@@ -5,6 +5,7 @@
 |04/04/2018|Andrew Lucas|Criação de template|
 |07/04/2018|Maria Luiza|Adicionando léxicos: postar, postagem, usuário|
 |08/04/2018|Gabriela Moraes|Adicionando léxicos: seguir, seguidores, stories|
+|08/04/2018|Lucas Lermen|Adicionando léxicos: feed, lives|
 
 ### Índice
 
@@ -14,6 +15,7 @@
 - [Seguir](#seguir)
 - [Seguidores](#seguidores)
 - [Stories](#stories)
+- [Lives](#lives)
 - [Efeitos](#efeitos)
 - [Filtros](#filtros)
 - [Feed](#feed)
@@ -73,10 +75,26 @@
 |||
 |--|--|
 |**Noção**|Foto ou vídeo disponíveis para visualização pelos [seguidores](#seguidores) durante 24 horas;<br />O [usuário](#usuario) pode aplicar [efeitos](#efeitos) e [filtros](#filtros);<br />Para utilizar os [stories](#stories), o [usuário](#usuario) precisa possuir um [perfil](#perfil)|
-|**Impacto**|O [usuário](#usuario) pode [comentar](#comentar), [compartilhar](#compartilhar) via [Direct](#direct), [reportar](#reportar) um [stories](#stories);<br />O [usuário](#usuario) pode postar fotos ou vídeos;<br />O [usuário](#usuario) pode aplicar [efeitos](#efeitos) e [filtros](#filtros);<br />O [usuário](#usuario) pode marcar uma [localização](#localizacao), [hashtag](#hashtag) ou outro [usuário](#usuario)|
+|**Impacto**|O [usuário](#usuario) pode [comentar](#comentar), [compartilhar](#compartilhar) via [Direct](#direct), [reportar](#reportar) um [stories](#stories);<br />O [usuário](#usuario) pode postar fotos ou vídeos;<br />O [usuário](#usuario) pode aplicar [efeitos](#efeitos) e [filtros](#filtros);<br />O [usuário](#usuario) pode marcar uma [localização](#localizacao), [hashtag](#hashtag) ou outro [usuário](#usuario).|
 |||
 
-### Léxico 04 - Exemplo
+### Lives
+|||
+|--|--|
+|**Sinônimo**|Live|
+|**Noção**|São [stories](#stories) transmitidos em tempo real por um [usuário](#usuario).|
+|**Impacto**|Os [seguidores](#seguidores) do [usuário](#usuario) que faz a live podem acompanhá-la à medida que ocorre;<br />Os [seguidores](#seguidores) do [usuário](#usuario) que faz a live podem fazer [Comentar](#comentar) nas lives, assim fazendo com que o usuário que está transmitindo veja o comentário.|
+|||
+
+### Feed
+|||
+|--|--|
+|**Noção**|Local onde o [usuário](#usuario) visualiza as postagens de quem ele decidiu [seguir](#seguir);<br />Local onde o [usuário](#usuario) interage ([curtir](#curtir), [comentar](#comentar), [compartilhar](#compartilhar)  ou [salvar](#salvar) [postagem](#postagem)) com as [postagens](#postagem) de quem ele decidiu [seguir](#seguir);<br />Local onde o [usuário](#usuario) pode visualizar os [stories](#stories) de quem ele decidiu [seguir](#seguir).|
+|**Impacto**|O feed de um [usuário](#usuario) é atualizado constantemente com [postagens](#postagem) dos [usuários](#usuario) que ele decidiu [seguir](#seguir).<br />Os [stories](#stories) permanecem no feed até o tempo limite estourar ou o [usuário](#usuario) decidir retirá-lo|
+|||
+
+
+### Efeitos
 |||
 |--|--|
 |**Sinônimo**||
@@ -84,10 +102,10 @@
 |**Impacto**||
 |||
 
-### Léxico 05 - Exemplo
+### Filtros
 |||
 |--|--|
-|**Termo**||
+|**Sinônimo**||
 |**Noção**||
 |**Impacto**||
 |||
