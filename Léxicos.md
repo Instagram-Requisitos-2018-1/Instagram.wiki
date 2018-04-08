@@ -9,6 +9,7 @@
 |08/04/2018|Kamilla Costa|Adicionando léxicos: filtro, explorar, curtir, comentar, compartilhar|
 |08/04/2018|Maria Luiza|Adicionando léxicos: hashtag, galeria, perfil, perfil público, perfil privado, perfil oficial, blog pessoal e estatísticas|
 |08/04/2018|Kamilla Costa|Adicionando léxicos: legenda, bloquear, atividade|
+|08/04/2018|Gabriela Moraes|Adicionando léxicos: efeitos, reportar|
 
 ### Índice
 
@@ -98,13 +99,11 @@
 |**Impacto**|O feed de um [usuário](#usuario) é atualizado constantemente com [postagens](#postagem) dos [usuários](#usuario) que ele decidiu [seguir](#seguir).<br />Os [stories](#stories) permanecem no feed até o tempo limite estourar ou o [usuário](#usuario) decidir retirá-lo|
 |||
 
-
 ### Efeitos
 |||
 |--|--|
-|**Sinônimo**||
-|**Noção**||
-|**Impacto**||
+|**Noção**|Características específicas que podem ser aplicadas a uma foto ou vídeo;<br />Para ser aplicado é preciso haver uma foto ou um vídeo|
+|**Impacto**|Editar luminosidade da foto;<br />Dimensionar foto;<br />Cortar a foto;<br />Editar contraste;<br />Editar temperatura (usar mais cores frias ou quentes);<br />Editar saturação;<br />Editar cores;<br />Editar luz e sombra;<br />Editar formato|
 |||
 
 ### Filtros
@@ -220,4 +219,11 @@
 |--|--|
 |**Noção**|São ações relacionadas ao [usuário](#usuario) e seus seguidores;<br />Nesta página existem duas abas, no qual está referenciando as interações do [usuário](#usuario) assim como as interações dos seguidores deste [usuário](#usuario);|
 |**Impacto**|As ações de curtir, comentar, marcar [usuário](#usuario) estão todas registradas na aba de interações ‘Você’;<br />As ações dos seguidores do [usuário](#usuario) que envolvem curtida, comentário e curtidas em comentários estão presentes na aba ‘Seguidores’;<br />No momento em que o [usuário](#usuario) ou seu seguidor interage com uma [postagem](#postagem), cada ação é apresentada nesta aba de acordo com o tempo no qual determinada ação foi realizada;<br />Esta página é atualizada a todo momento no qual ações anteriores são substituídas por ações recentes;|
+|||
+
+### Reportar
+|||
+|--|--|
+|**Noção**|Tarefa realizada pelo [usuário](#usuario);<br />Acontece quando o [usuário](#usuario) acha que alguma [publicação](#postagem), algum [stories](#stories), alguma mensagem no [Direct](#direct) seja um spam ou inapropriada;<br />Instagram avalia a veracidade da denúncia|
+|**Impacto**|Tirar [publicação](#postagem), [stories](#stories) ou mensagem do [Direct](#direct) do ar;<br />Expulsão do Instagram|
 |||
