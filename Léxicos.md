@@ -7,7 +7,7 @@
 |08/04/2018|Gabriela Moraes|Adicionando léxicos: seguir, seguidores, stories|
 |08/04/2018|Lucas Lermen|Adicionando léxicos: feed, lives|
 |08/04/2018|Kamilla Costa|Adicionando léxicos: filtro, explorar, curtir, comentar, compartilhar|
-|08/04/2018|Maria Luiza|Adicionando léxicos: hashtag|
+|08/04/2018|Maria Luiza|Adicionando léxicos: hashtag, galeria, perfil, perfil público, perfil privado|
 
 ### Índice
 
@@ -26,11 +26,15 @@
 - [Compartilhar](#compartilhar)
 - [Salvar](#salvar)
 - [Perfil](#perfil) 
-- [Perfil_privado](#perfil_privado)
-- [Perfil_público](#perfil_publico)
+- [Perfil Privado](#perfil_privado)
+- [Perfil Público](#perfil_publico)
 - [Direct](#direct)
 - [Localização](#localizacao)
 - [Hashtag](#hashtag) 
+- [Galeria](#galeria)
+- [Perfil_oficial](#perfil_oficial)
+- [Blog_pessoal](#blog_pessoal)
+- [Reportar](#reportar)
 
 ### Usuario
 |||
@@ -144,4 +148,32 @@
 |**Sinônimo**|Hashtags|
 |**Noção**|É uma palavra-chave ou um termo associado a uma informação ou a um determinado assunto;<br />São usadas com o símbolo ‘#’ antes do termo ou palavra-chave;<br /> Interagem com as [postagens](#postagem)|
 |**Impacto**|Hashtag referencia uma [postagem](#postagem);<br />Facilita o acesso à fotos e vídeos relacionados àquela expressão;<br /> Hashtag pode deixar as [postagens](#postagem) do [usuário](#usuario) mais populares pela facilidade em achá-las.|
+|||
+
+### Galeria
+|||
+|--|--|
+|**Noção**|Local onde se encontram as fotos e vídeos do [usuário](#usuario) em seu celular;<br />O [usuário](#usuario) pode escolher fotos ou vídeos em sua galeria.|
+|**Impacto**|Ao escolher fotos ou vídeos em sua galeria, o [usuário](#usuario) pode realizar  postagem tanto em seu [feed](#feed), como em seu [stories](#stories)|
+|||
+
+### Perfil
+|||
+|--|--|
+|**Noção**|Local onde encontram-se as informações pessoais do [usuário](#usuario), como descrição e foto pessoal;<br />Local onde encontram-se as [postagens](#postagem) do [usuário](#usuario);<br /> Local onde encontram-se a quantidade de [postagens](#postagem) do [usuário](#usuario), de [seguidores](#seguidores) e de pessoas que o [usuário](#usuario) [segue](#seguir); <br />Local onde podem visualizar os [stories](#stories) do [usuário](#usuario);<br />Local onde podem visualizar [postagens](#postagem) marcadas do [usuário](#usuario) por outros [usuários](#usuario); <br /> O perfil pode ser um [perfil privado](#perfil_privado) ou um [perfil público](#perfil_publico) ou [perfil oficial](#perfil_oficial) ou um [blog pessoal](#blog_pessoal);<br />Local onde o [usuário](#usuario) pode visualizar [postagens](#postagem) salvas e arquivadas,essas opções são destinadas ao próprio [usuário](#usuario), outros [usuários](#usuario) não têm essa permissão;<br />Local onde o [usuário](#usuario) pode ver sugestões de [seguidores](#seguidores) vinculado com Facebook ou contatos do celular.|
+|**Impacto**|Os [usuários](#usuario) têm a opção de editar seu perfil e modificar configurações do aplicativo, no caso de seu próprio perfil;<br />Para [usuários](#usuario) que seguem, há as opções de enviar [mensagem](#direct), deixar de [seguir](#seguir) [usuário](#usuario), sugestões de [seguidores](#seguidores) relacionados com aquele [usuário](#usuario), bloquear [usuário](#usuario), [reportar](#reportar) [usuário](#usuario), esconder seus [stories](#stories), copiar URL do seu perfil, compartilhar perfil, ativar [postagens](#postagem) e [stories](#stories) do [usuário](#usuario); Para [usuários](#usuario) que não [seguem](#seguir), há a  opção de [seguir](#seguir) [usuário](#usuario), bloquear [usuário](#usuario), [reportar](#reportar) [usuário](#usuario), esconder seus [stories](#stories),  copiar URL do seu perfil, compartilhar perfil e enviar [mensagem](#direct); Para [perfis oficiais](#perfil_oficial) ou [blog pessoal](#blog_pessoal) ainda tem a opção de mandar e-mail ou realizar ligação.|
+|||
+
+### Perfil_publico
+|||
+|--|--|
+|**Noção**|Qualquer [usuário](#usuario) pode visualizar o seu [perfil](#perfil), caso o [perfil](#perfil) do [usuário](#usuario) seja um perfil público|
+|**Impacto**|Para um perfil público, qualquer [usuário](#usuario) pode [seguir](#seguir) sem precisar de solicitação|
+|||
+
+### Perfil_privado
+|||
+|--|--|
+|**Noção**|Somente [seguidores](#seguidores) do [usuário](#usuario) podem visualizar o seu [perfil](#perfil), caso o [perfil](#perfil) dele seja um perfil privado|
+|**Impacto**|Para um perfil privado, os [usuários](#usuario) precisam solicitar permissão para [seguir](#seguir);<br />O [usuário](#usuario) precisa aceitar solicitação para que outros [usuários](#usuario) possam [segui-lo](#seguir) e visualizar seu [perfil](#perfil);<br />O [usuário](#usuario) tem a opção de recusar solicitação também.|
 |||
