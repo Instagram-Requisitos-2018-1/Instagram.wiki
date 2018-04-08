@@ -30,16 +30,13 @@
 - [Direct](#direct)
 - [Localização](#localizacao)
 - [Hashtag](#hashtag) 
-- [Léxico 03 - Exemplo](#léxico-03---exemplo)
-- [Léxico 04 - Exemplo](#léxico-04---exemplo)
-- [Léxico 05 - Exemplo](#léxico-05---exemplo)
 
 ### Usuario
 |||
 |--|--|
 |**Sinônimo**|Usuários|
 |**Noção**|Pessoa que utiliza o Instagram;<br />Usuário pode interagir com outros usuários através do Instagram;<br />Usuário pode interagir com [postagens](#postagem) de outros usuários ou com a própria [postagem](#postagem) através do Instagram.|
-|**Impacto**|O usuário pode [postar](#postar) fotos ou vídeos;<br />O usuário pode realizar stories e lives;<br />O usuário pode mandar direct para outros usuários;<br />O usuário pode curtir, comentar, compartilhar e salvar [postagens](#postagem) de outros usuários ou a própria [postagem](#postagem);<br />O usuário pode criar seu próprio perfil e colocar como sendo perfil público ou perfil privado;<br />O usuário pode seguir outros usuários;<br />No caso de perfil privado, o usuário aceita e recusa solicitações de seguidores;<br />O usuário pode visualizar o perfil de outros usuários<br />O usuário pode visualizar em seu feed [postagens](#postagem) dos usuários que segue;<br />O usuário pode explorar [postagens](#postagem) e stories recomendadas e procurar outros perfis;<br />O usuário pode visualizar a sua atividade e a de seus seguidores.|
+|**Impacto**|O usuário pode [postar](#postar) fotos ou vídeos;<br />O usuário pode realizar [stories](#stories) e [lives](#lives);<br />O usuário pode mandar [direct](#direct) para outros usuários;<br />O usuário pode [curtir](#curtir), [comentar](#comentar), [compartilhar](#compartilhar) e [salvar](#salvar) [postagens](#postagem) de outros usuários ou a própria [postagem](#postagem);<br />O usuário pode criar seu próprio [perfil](#perfil) e colocar como sendo [perfil público](#perfil_publico) ou [perfil privado](#perfil_privado);<br />O usuário pode [seguir](#seguir) outros usuários;<br />No caso de [perfil privado](#perfil_privado), o usuário aceita e recusa solicitações de [seguidores](#seguidores);<br />O usuário pode visualizar o [perfil](#perfil) de outros usuários<br />O usuário pode visualizar em seu [feed](#feed) [postagens](#postagem) dos usuários que [segue](#seguir);<br />O usuário pode [explorar](#explorar) [postagens](#postagem) e [stories](#stories) recomendadas e procurar outros [perfis](#perfil);<br />O usuário pode visualizar a sua atividade e a de seus [seguidores](#seguidores).|
 |||
 
 ### Postar
@@ -61,15 +58,15 @@
 ### Seguir
 |||
 |--|--|
-|**Noção**|Ação realizada pelo [usuário](#usuario);<br />Acontece quando o [usuário](#usuario) deseja ver as [publicações](#postagem) de um [perfil](#perfil) em seu [feed](#feed);<br /> O [usuário](#usuario) deve acessar o [perfil](#perfil) do outro [usuário](#usuario);<br />No caso de [perfil_privado](#perfil_privado), ele deve solicitar para ser [seguidor](#seguidores)|
+|**Noção**|Ação realizada pelo [usuário](#usuario);<br />Acontece quando o [usuário](#usuario) deseja ver as [publicações](#postagem) de um [perfil](#perfil) em seu [feed](#feed);<br /> O [usuário](#usuario) deve acessar o [perfil](#perfil) do outro [usuário](#usuario);<br />No caso de [perfil privado](#perfil_privado), ele deve solicitar para ser [seguidor](#seguidores)|
 |**Impacto**|Assim que o [usuário](#usuario) passar a [seguir](#seguir) outro, as [publicações](#postagem) deste passam a aparecer em seu [feed](#feed);<br />O [usuário](#usuario) pode [curtir](#curtir), [comentar](#comentar), [compartilhar](#compartilhar) ou [salvar](#salvar) [postagem](#postagem) do [usuário](#usuario) que ele começou a [seguir](#seguir);<br />O [usuário](#usuario) pode conversar no [direct](#direct) com o [usuário](#usuario) que ele começou a [seguir](#seguir);<br />O [usuário](#usuario) pode visualizar os [stories](#stories) do [usuário](#usuario) que ele começou a [seguir](#seguir)|
 |||
 
 ### Seguidores
 |||
 |--|--|
-|**Noção**|[Usuários](#usuario) que podem visualizar [postagens](#postagem) de outros [usuários](#usuario) em seu [feed](#feed);<br />O [usuário](#usuario) deve acessar o [perfil](#perfil) da pessoa que deseja [seguir](#seguir);<br />No caso de [perfil_privado](#perfil_privado), ele deve solicitar a permissão para [seguir](#seguir), no caso de [perfil_público](#perfil_publico), não há restrições|
-|**Impacto**|As [postagens](#postagem) do [usuário](#usuario) seguido aparecem no [feed](#feed);<br />É possível [curtir](#curtir), [comentar](#comentar), [compartilhar](#compartilhar) ou [salvar_postagem](#salvar_postagem);<br />Conversar no [direct](#direct);<br />Visualizar [stories](#stories) |
+|**Noção**|[Usuários](#usuario) que podem visualizar [postagens](#postagem) de outros [usuários](#usuario) em seu [feed](#feed);<br />O [usuário](#usuario) deve acessar o [perfil](#perfil) da pessoa que deseja [seguir](#seguir);<br />No caso de [perfil privado](#perfil_privado), ele deve solicitar a permissão para [seguir](#seguir), no caso de [perfil público](#perfil_publico), não há restrições|
+|**Impacto**|As [postagens](#postagem) do [usuário](#usuario) seguido aparecem no [feed](#feed);<br />É possível [curtir](#curtir), [comentar](#comentar), [compartilhar](#compartilhar) ou [salvar](#salvar) [postagem](#postagem);<br />Conversar no [direct](#direct);<br />Visualizar [stories](#stories) |
 |||
 
 ### Stories
@@ -90,7 +87,7 @@
 ### Feed
 |||
 |--|--|
-|**Noção**|Local onde o [usuário](#usuario) visualiza as postagens de quem ele decidiu [seguir](#seguir);<br />Local onde o [usuário](#usuario) interage ([curtir](#curtir), [comentar](#comentar), [compartilhar](#compartilhar)  ou [salvar](#salvar) [postagem](#postagem)) com as [postagens](#postagem) de quem ele decidiu [seguir](#seguir);<br />Local onde o [usuário](#usuario) pode visualizar os [stories](#stories) de quem ele decidiu [seguir](#seguir).|
+|**Noção**|Local onde o [usuário](#usuario) visualiza as [postagens](#postagem) de quem ele decidiu [seguir](#seguir);<br />Local onde o [usuário](#usuario) interage ([curtir](#curtir), [comentar](#comentar), [compartilhar](#compartilhar)  ou [salvar](#salvar) [postagem](#postagem)) com as [postagens](#postagem) de quem ele decidiu [seguir](#seguir);<br />Local onde o [usuário](#usuario) pode visualizar os [stories](#stories) de quem ele decidiu [seguir](#seguir).|
 |**Impacto**|O feed de um [usuário](#usuario) é atualizado constantemente com [postagens](#postagem) dos [usuários](#usuario) que ele decidiu [seguir](#seguir).<br />Os [stories](#stories) permanecem no feed até o tempo limite estourar ou o [usuário](#usuario) decidir retirá-lo|
 |||
 
@@ -108,33 +105,34 @@
 |--|--|
 |**Sinônimo**|Filtros|
 |**Noção**|São máscaras aplicadas sobre uma imagem;<br />São transformações da imagem "pixel" a "pixel";|
-|**Impacto**|Suavizam e realçam detalhes da imagem, minimizando imperfeições indesejadas;<br />Algumas vezes são aplicados não para fins de resolução de imperfeições mas para adicionar a imagem objetos interativos que tornem a [postagem](#postagem) mais criativa e interessante;|
+|**Impacto**|Suavizam e realçam detalhes da imagem, minimizando imperfeições indesejadas;<br />Adicionam objetos interativos à imagem que tornem a [postagem](#postagem) mais criativa e interessante;|
 |||
 
 ### Explorar
 |||
 |--|--|
+|**Sinônimo**|Pesquisar|
 |**Noção**|Página no qual o [usuário](#usuário) tem disponível em geral a [postagem](#postagem) de certos usuários públicos do instagram;<br />As publicações exibidas são baseadas nas pesquisas e principais interações do [usuário](#usuário);|
-|**Impacto**|O [usuário](#usuário) pode [curtir](#curtir) e [comentar](#comentar) as postagens assim como [seguir](#seguir) os perfis dos usuários apresentados;<br />O [usuário](#usuário) pode pesquisar outros usuários;|
+|**Impacto**|O [usuário](#usuário) pode [curtir](#curtir) e [comentar](#comentar) as [postagens](#postagem) assim como [seguir](#seguir) os [perfis](#perfil) dos [usuários](#usuario) apresentados;<br />O [usuário](#usuário) pode pesquisar outros [usuários](#usuario);|
 |||
 
 ### Curtir
 |||
 |--|--|
-|**Noção**|Ação realizada pelo [usuário](#usuário);<br />Forma positiva de interação a uma publicação.<br />O [usuário](#usuário) interage com uma publicação clicando no desenho representado por um coração ou clicando duas vezes seguidas sobre a publicação;|
-|**Impacto**|Ao interagir com a publicação realizando a ação anterior, o [usuário](#usuário) que recebeu a interação é notificado com o nome e o espaço de tempo no qual a ação foi realizada;|
+|**Noção**|Ação realizada pelo [usuário](#usuário);<br />Forma positiva de interação a uma [publicação](#postagem).<br />O [usuário](#usuário) interage com uma [publicação](#postagem) clicando no desenho representado por um coração ou clicando duas vezes seguidas sobre a [publicação](#postagem);|
+|**Impacto**|Ao interagir com a [publicação](#postagem) realizando a ação anterior, o [usuário](#usuário) que recebeu a interação é notificado com o nome e o espaço de tempo no qual a ação foi realizada;|
 |||
 
 ### Comentar
 |||
 |--|--|
-|**Noção**|Ação realizada pelo [usuário](#usuário) de escrever em uma publicação;<br />Ao realizar a ação anterior o [usuário](#usuário) tem a possibilidade de marcar outro [usuário](#usuário);<br />O [usuário](#usuário) só consegue realizar esta ação em perfis de usuários que segue ou em perfis públicos;|
+|**Noção**|Ação realizada pelo [usuário](#usuário) de escrever em uma [publicação](#postagem);<br />Ao realizar a ação anterior o [usuário](#usuário) tem a possibilidade de marcar outro [usuário](#usuário);<br />O [usuário](#usuário) só consegue realizar esta ação em [perfis](#perfil) de [usuários](#usuario) que [segue](#seguir) ou em [perfis públicos](#perfil_publico);|
 |**Impacto**|O  [usuário](#usuário) que recebe esta ação de outro [usuário](#usuário) é notificado;<br />O [usuário](#usuário) marcado por meio da ação anterior é notificado;<br />Qualquer [usuário](#usuário) consegue marcar outro por meio desta ação, independente do [usuário](#usuário) ser público ou privado;|
 |||
 
 ### Compartilhar
 |||
 |--|--|
-|**Noção**|Ação realizada pelo [usuário](#usuário);<br />O [usuário](#usuário) realiza esta ação no momento em que encaminha uma publicação de um [usuário](#usuário) a outro por intermédio do direct;<br />É possível realizar a ação com mais de um [usuário](#usuário) de forma privada;|
-|**Impacto**|O [usuário](#usuário) no qual foi encaminhada à publicação recebe por direct a notificação;<br />Os dois usuários envolvidos na ação conseguem se comunicar sobre a publicação encaminhada de forma privada pelo direct;|
+|**Noção**|Ação realizada pelo [usuário](#usuário);<br />O [usuário](#usuário) realiza esta ação no momento em que encaminha uma [publicação](#postagem) de um [usuário](#usuário) a outro por intermédio do [direct](#direct);<br />É possível realizar a ação com mais de um [usuário](#usuário) de forma privada;|
+|**Impacto**|O [usuário](#usuário) no qual foi encaminhada à [publicação](#postagem) recebe por [direct](#direct) a notificação;<br />Os dois usuários envolvidos na ação conseguem se comunicar sobre a [publicação](#postagem) encaminhada de forma privada pelo [direct](#direct);|
 |||
