@@ -6,6 +6,7 @@
 |07/04/2018|Maria Luiza|Adicionando léxicos: postar, postagem, usuário|
 |08/04/2018|Gabriela Moraes|Adicionando léxicos: seguir, seguidores, stories|
 |08/04/2018|Lucas Lermen|Adicionando léxicos: feed, lives|
+|08/04/2018|Kamilla Costa|Adicionando léxicos: filtro, explorar, curtir, comentar, compartilhar|
 
 ### Índice
 
@@ -105,7 +106,35 @@
 ### Filtros
 |||
 |--|--|
-|**Sinônimo**||
-|**Noção**||
-|**Impacto**||
+|**Sinônimo**|Filtros|
+|**Noção**|São máscaras aplicadas sobre uma imagem;<br />São transformações da imagem "pixel" a "pixel";|
+|**Impacto**|Suavizam e realçam detalhes da imagem, minimizando imperfeições indesejadas;<br />Algumas vezes são aplicados não para fins de resolução de imperfeições mas para adicionar a imagem objetos interativos que tornem a [postagem](#postagem) mais criativa e interessante;|
+|||
+
+### Explorar
+|||
+|--|--|
+|**Noção**|Página no qual o [usuário](#usuário) tem disponível em geral a [postagem](#postagem) de certos usuários públicos do instagram;<br />As publicações exibidas são baseadas nas pesquisas e principais interações do [usuário](#usuário);|
+|**Impacto**|O [usuário](#usuário) pode [curtir](#curtir) e [comentar](#comentar) as postagens assim como [seguir](#seguir) os perfis dos usuários apresentados;<br />O [usuário](#usuário) pode pesquisar outros usuários;|
+|||
+
+### Curtir
+|||
+|--|--|
+|**Noção**|Ação realizada pelo [usuário](#usuário);<br />Forma positiva de interação a uma publicação.<br />O [usuário](#usuário) interage com uma publicação clicando no desenho representado por um coração ou clicando duas vezes seguidas sobre a publicação;|
+|**Impacto**|Ao interagir com a publicação realizando a ação anterior, o [usuário](#usuário) que recebeu a interação é notificado com o nome e o espaço de tempo no qual a ação foi realizada;|
+|||
+
+### Comentar
+|||
+|--|--|
+|**Noção**|Ação realizada pelo [usuário](#usuário) de escrever em uma publicação;<br />Ao realizar a ação anterior o [usuário](#usuário) tem a possibilidade de marcar outro [usuário](#usuário);<br />O [usuário](#usuário) só consegue realizar esta ação em perfis de usuários que segue ou em perfis públicos;|
+|**Impacto**|O  [usuário](#usuário) que recebe esta ação de outro [usuário](#usuário) é notificado;<br />O [usuário](#usuário) marcado por meio da ação anterior é notificado;<br />Qualquer [usuário](#usuário) consegue marcar outro por meio desta ação, independente do [usuário](#usuário) ser público ou privado;|
+|||
+
+### Compartilhar
+|||
+|--|--|
+|**Noção**|Ação realizada pelo [usuário](#usuário);<br />O [usuário](#usuário) realiza esta ação no momento em que encaminha uma publicação de um [usuário](#usuário) a outro por intermédio do direct;<br />É possível realizar a ação com mais de um [usuário](#usuário) de forma privada;|
+|**Impacto**|O [usuário](#usuário) no qual foi encaminhada à publicação recebe por direct a notificação;<br />Os dois usuários envolvidos na ação conseguem se comunicar sobre a publicação encaminhada de forma privada pelo direct;|
 |||
