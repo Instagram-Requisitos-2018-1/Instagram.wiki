@@ -7,6 +7,7 @@
 |08/04/2018|Gabriela Moraes|Adicionando léxicos: seguir, seguidores, stories|
 |08/04/2018|Lucas Lermen|Adicionando léxicos: feed, lives|
 |08/04/2018|Kamilla Costa|Adicionando léxicos: filtro, explorar, curtir, comentar, compartilhar|
+|08/04/2018|Maria Luiza|Adicionando léxicos: hashtag|
 
 ### Índice
 
@@ -135,4 +136,12 @@
 |--|--|
 |**Noção**|Ação realizada pelo [usuário](#usuário);<br />O [usuário](#usuário) realiza esta ação no momento em que encaminha uma [publicação](#postagem) de um [usuário](#usuário) a outro por intermédio do [direct](#direct);<br />É possível realizar a ação com mais de um [usuário](#usuário) de forma privada;|
 |**Impacto**|O [usuário](#usuário) no qual foi encaminhada à [publicação](#postagem) recebe por [direct](#direct) a notificação;<br />Os dois usuários envolvidos na ação conseguem se comunicar sobre a [publicação](#postagem) encaminhada de forma privada pelo [direct](#direct);|
+|||
+
+### Hashtag
+|||
+|--|--|
+|**Sinônimo**|Hashtags|
+|**Noção**|É uma palavra-chave ou um termo associado a uma informação ou a um determinado assunto;<br />São usadas com o símbolo ‘#’ antes do termo ou palavra-chave;<br /> Interagem com as [postagens](#postagem)|
+|**Impacto**|Hashtag referencia uma [postagem](#postagem);<br />Facilita o acesso à fotos e vídeos relacionados àquela expressão;<br /> Hashtag pode deixar as [postagens](#postagem) do [usuário](#usuario) mais populares pela facilidade em achá-las.|
 |||
