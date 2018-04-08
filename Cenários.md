@@ -1,6 +1,5 @@
 # Cenários
 
-- [Cenário 00 - Exemplo](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cenário00)
 - [Editar foto ou vídeo](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cenário-editar-foto-ou-video)
 - [Postar foto ou vídeo](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cenário-postar-foto-ou-video)
 - [Login](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cenário-login)
