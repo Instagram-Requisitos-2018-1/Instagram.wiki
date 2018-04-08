@@ -1,13 +1,13 @@
 ## Interação com postagem
 
-**Objetivo:** Descrever o processo de interação com postagem um usuário<br/>
-**Atores:** Usuário<br/>
-**Pré-condição:** O usuário deve está com o aplicativo aberto e deve visualizar a própria postagem ou de outros usuários<br/>
+**Objetivo:** Descrever o processo de interação com [postagem](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/L%C3%A9xicos#postagem) de um [usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/L%C3%A9xicos#usuario)<br/>
+**Atores:** [Usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/L%C3%A9xicos#usuario)<br/>
+**Pré-condição:** O [usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/L%C3%A9xicos#usuario) deve está com o aplicativo aberto e deve visualizar a própria [postagem](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/L%C3%A9xicos#postagem) ou de outros [usuários](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/L%C3%A9xicos#usuario)<br/>
 **Pós-condição:** Será salva a interação do usuário na postagem<br/>
-**Recursos:** Descrever o processo de interação com postagem um usuário<br/>
+**Recursos:** postagem, aplicativo Instagram, conexão à Internet<br/>
 **Episódios:**
- - Usuário escolhe uma postagem para interagir
- - Usuário clica no símbolo de coração para CURTIR
- - Usuário clica no símbolo de conversa para COMENTAR
- - Usuário clica no símbolo de um ‘avião de papel’ para COMPARTILHAR
- - Usuário clica no símbolo de ‘marcação’ para SALVAR
+ - [Usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/L%C3%A9xicos#usuario) escolhe uma postagem para interagir
+ - [Usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/L%C3%A9xicos#usuario) clica no símbolo de coração para [CURTIR](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cenário-curtir)
+ - [Usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/L%C3%A9xicos#usuario) clica no símbolo de conversa para [COMENTAR](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cenário-comentar)
+ - [Usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/L%C3%A9xicos#usuario) clica no símbolo de um ‘avião de papel’ para [COMPARTILHAR](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cenário-compartilhar)
+ - [Usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/L%C3%A9xicos#usuario) clica no símbolo de ‘marcação’ para [SALVAR](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cenário-salvar)
