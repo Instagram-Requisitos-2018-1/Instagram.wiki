@@ -8,6 +8,7 @@
 |08/04/2018|Lucas Lermen|Adicionando léxicos: feed, lives|
 |08/04/2018|Kamilla Costa|Adicionando léxicos: filtro, explorar, curtir, comentar, compartilhar|
 |08/04/2018|Maria Luiza|Adicionando léxicos: hashtag, galeria, perfil, perfil público, perfil privado, perfil oficial|
+|08/04/2018|Kamilla Costa|Adicionando léxicos: legenda, bloquear, atividade|
 
 ### Índice
 
@@ -183,4 +184,25 @@
 |--|--|
 |**Noção**|São [perfis](#perfil) que facilitam a identificação de figuras públicas ou marcas ou empresas no Instagram|
 |**Impacto**|Essa certificação de perfil oficial é feita pelo Instagram,portanto, o [usuário](#usuario) não tem essa opção|
+|||
+
+### Legenda
+|||
+|--|--|
+|**Noção**|Informação escrita que identifica e interpreta uma imagem;<br />Esta informação pode ser composta por letras, números e caracteres assim como emoticons oferecidos pela aplicação;|
+|**Impacto**|O [usuário](#usuario) pode inserir esta informação em fotos e vídeos que deseja postar;<br />A inserção da legenda em postagens é feita no momento da publicação;<br />Inserir informações sobre a [postagem](#postagem) não é uma ação obrigatória para que o usuário consiga fazer uma publicação;|
+|||
+
+### Bloquear
+|||
+|--|--|
+|**Noção**|Impedir o acesso de determinados usuários a informações e postagens do [usuário](#usuario) que realiza a ação|
+|**Impacto**|O [usuário](#usuario) que recebe a ação fica impedido de ver publicações assim como também de interagir com elas;<br />O [perfil](#perfil) do [usuário](#usuario) que realizou a ação fica como inexistente ao [usuário](#usuario) que recebeu a ação;|
+|||
+
+### Atividade
+|||
+|--|--|
+|**Noção**|São ações relacionadas ao [usuário](#usuario) e seus seguidores;<br />Nesta página existem duas abas, no qual está referenciando as interações do [usuário](#usuario) assim como as interações dos seguidores deste [usuário](#usuario);|
+|**Impacto**|As ações de curtir, comentar, marcar [usuário](#usuario) estão todas registradas na aba de interações ‘Você’;<br />As ações dos seguidores do [usuário](#usuario) que envolvem curtida, comentário e curtidas em comentários estão presentes na aba ‘Seguidores’;<br />No momento em que o [usuário](#usuario) ou seu seguidor interage com uma [postagem](#postagem), cada ação é apresentada nesta aba de acordo com o tempo no qual determinada ação foi realizada;<br />Esta página é atualizada a todo momento no qual ações anteriores são substituídas por ações recentes;|
 |||
