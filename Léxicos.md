@@ -7,7 +7,7 @@
 |08/04/2018|Gabriela Moraes|Adicionando léxicos: seguir, seguidores, stories|
 |08/04/2018|Lucas Lermen|Adicionando léxicos: feed, lives|
 |08/04/2018|Kamilla Costa|Adicionando léxicos: filtro, explorar, curtir, comentar, compartilhar|
-|08/04/2018|Maria Luiza|Adicionando léxicos: hashtag, galeria, perfil, perfil público, perfil privado, perfil oficial|
+|08/04/2018|Maria Luiza|Adicionando léxicos: hashtag, galeria, perfil, perfil público, perfil privado, perfil oficial, blog pessoal e estatísticas|
 |08/04/2018|Kamilla Costa|Adicionando léxicos: legenda, bloquear, atividade|
 
 ### Índice
@@ -34,8 +34,9 @@
 - [Hashtag](#hashtag) 
 - [Galeria](#galeria)
 - [Perfil Oficial](#perfil_oficial)
-- [Blog_pessoal](#blog_pessoal)
+- [Blog Pessoal](#blog_pessoal)
 - [Reportar](#reportar)
+- [Estatisticas](#estatisticas)
 
 ### Usuario
 |||
@@ -186,6 +187,13 @@
 |**Impacto**|Essa certificação de perfil oficial é feita pelo Instagram,portanto, o [usuário](#usuario) não tem essa opção|
 |||
 
+### Blog_pessoal
+|||
+|--|--|
+|**Noção**|São [perfis](#perfil) associados à uma página comercial no Facebook|
+|**Impacto**|Com o blog pessoal é possível ver as [estatísticas](#estatisticas) do [perfil](#perfil) do [usuário](#usuario);<br />Nesse [perfil](#perfil), há as opções de colocar telefone para ligação, e-mail para contato e rotas de como uma pessoa pode chegar a um local comercial.|
+|||
+
 ### Legenda
 |||
 |--|--|
@@ -193,12 +201,19 @@
 |**Impacto**|O [usuário](#usuario) pode inserir esta informação em fotos e vídeos que deseja postar;<br />A inserção da legenda em postagens é feita no momento da publicação;<br />Inserir informações sobre a [postagem](#postagem) não é uma ação obrigatória para que o usuário consiga fazer uma publicação;|
 |||
 
-### Bloquear
+### Legenda
 |||
 |--|--|
-|**Noção**|Impedir o acesso de determinados usuários a informações e postagens do [usuário](#usuario) que realiza a ação|
-|**Impacto**|O [usuário](#usuario) que recebe a ação fica impedido de ver publicações assim como também de interagir com elas;<br />O [perfil](#perfil) do [usuário](#usuario) que realizou a ação fica como inexistente ao [usuário](#usuario) que recebeu a ação;|
+|**Noção**|Informação escrita que identifica e interpreta uma imagem;<br />Esta informação pode ser composta por letras, números e caracteres assim como emoticons oferecidos pela aplicação;|
+|**Impacto**|O [usuário](#usuario) pode inserir esta informação em fotos e vídeos que deseja postar;<br />A inserção da legenda em postagens é feita no momento da publicação;<br />Inserir informações sobre a [postagem](#postagem) não é uma ação obrigatória para que o usuário consiga fazer uma publicação;|
 |||
+
+### Estatisticas
+|||
+|--|--|
+|**Noção**|Mostra a quantidade de interação com o [perfil](#perfil);<br />São somente para perfis de [blog pessoal](#blog_pessoal)|
+|**Impacto**|É possível visualizar impressões, ou seja, número total de vezes que a foto foi visualizada;<br />É possível visualizar o alcance, ou seja, o número de [perfis](#perfil) únicos que visualizaram a [publicação](#postagem);<br /> É possível visualizar o envolvimento, ou seja, número de curtidas e comentários na [publicação](#postagem).|
+||| 
 
 ### Atividade
 |||
