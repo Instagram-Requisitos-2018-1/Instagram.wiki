@@ -7,7 +7,7 @@
 |08/04/2018|Gabriela Moraes|Adicionando léxicos: seguir, seguidores, stories|
 |08/04/2018|Lucas Lermen|Adicionando léxicos: feed, lives|
 |08/04/2018|Kamilla Costa|Adicionando léxicos: filtro, explorar, curtir, comentar, compartilhar|
-|08/04/2018|Maria Luiza|Adicionando léxicos: hashtag, galeria, perfil, perfil público, perfil privado|
+|08/04/2018|Maria Luiza|Adicionando léxicos: hashtag, galeria, perfil, perfil público, perfil privado, perfil oficial|
 
 ### Índice
 
@@ -32,7 +32,7 @@
 - [Localização](#localizacao)
 - [Hashtag](#hashtag) 
 - [Galeria](#galeria)
-- [Perfil_oficial](#perfil_oficial)
+- [Perfil Oficial](#perfil_oficial)
 - [Blog_pessoal](#blog_pessoal)
 - [Reportar](#reportar)
 
@@ -176,4 +176,11 @@
 |--|--|
 |**Noção**|Somente [seguidores](#seguidores) do [usuário](#usuario) podem visualizar o seu [perfil](#perfil), caso o [perfil](#perfil) dele seja um perfil privado|
 |**Impacto**|Para um perfil privado, os [usuários](#usuario) precisam solicitar permissão para [seguir](#seguir);<br />O [usuário](#usuario) precisa aceitar solicitação para que outros [usuários](#usuario) possam [segui-lo](#seguir) e visualizar seu [perfil](#perfil);<br />O [usuário](#usuario) tem a opção de recusar solicitação também.|
+|||
+
+### Perfil_oficial
+|||
+|--|--|
+|**Noção**|São [perfis](#perfil) que facilitam a identificação de figuras públicas ou marcas ou empresas no Instagram|
+|**Impacto**|Essa certificação de perfil oficial é feita pelo Instagram,portanto, o [usuário](#usuario) não tem essa opção|
 |||
