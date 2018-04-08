@@ -10,6 +10,7 @@
 |08/04/2018|Maria Luiza|Adicionando léxicos: hashtag, galeria, perfil, perfil público, perfil privado, perfil oficial, blog pessoal e estatísticas|
 |08/04/2018|Kamilla Costa|Adicionando léxicos: legenda, bloquear, atividade|
 |08/04/2018|Gabriela Moraes|Adicionando léxicos: efeitos, reportar|
+|08/04/2018|Lucas Lermen|Retirando léxico repetido de legenda e adicionando um link para ele|
 
 ### Índice
 
@@ -36,6 +37,7 @@
 - [Galeria](#galeria)
 - [Perfil Oficial](#perfil_oficial)
 - [Blog Pessoal](#blog_pessoal)
+- [Legenda](#legenda)
 - [Reportar](#reportar)
 - [Estatisticas](#estatisticas)
 
@@ -191,13 +193,6 @@
 |--|--|
 |**Noção**|São [perfis](#perfil) associados à uma página comercial no Facebook|
 |**Impacto**|Com o blog pessoal é possível ver as [estatísticas](#estatisticas) do [perfil](#perfil) do [usuário](#usuario);<br />Nesse [perfil](#perfil), há as opções de colocar telefone para ligação, e-mail para contato e rotas de como uma pessoa pode chegar a um local comercial.|
-|||
-
-### Legenda
-|||
-|--|--|
-|**Noção**|Informação escrita que identifica e interpreta uma imagem;<br />Esta informação pode ser composta por letras, números e caracteres assim como emoticons oferecidos pela aplicação;|
-|**Impacto**|O [usuário](#usuario) pode inserir esta informação em fotos e vídeos que deseja postar;<br />A inserção da legenda em postagens é feita no momento da publicação;<br />Inserir informações sobre a [postagem](#postagem) não é uma ação obrigatória para que o usuário consiga fazer uma publicação;|
 |||
 
 ### Legenda
