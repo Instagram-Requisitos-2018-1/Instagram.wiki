@@ -4,12 +4,29 @@
 |--|--|--|
 |04/04/2018|Andrew Lucas|Criação de template|
 |07/04/2018|Maria Luiza|Adicionando léxicos: postar, postagem, usuário|
+|08/04/2018|Gabriela Moraes|Adicionando léxicos: seguir, seguidores, stories|
 
 ### Índice
 
 - [Usuario](#usuario)
 - [Postar](#postar)
 - [Postagem](#postagem)
+- [Seguir](#seguir)
+- [Seguidores](#seguidores)
+- [Stories](#stories)
+- [Efeitos](#efeitos)
+- [Filtros](#filtros)
+- [Feed](#feed)
+- [Curtir](#curtir)
+- [Comentar](#comentar)
+- [Compartilhar](#compartilhar)
+- [Salvar](#salvar)
+- [Perfil](#perfil) 
+- [Perfil_privado](#perfil_privado)
+- [Perfil_público](#perfil_publico)
+- [Direct](#direct)
+- [Localização](#localizacao)
+- [Hashtag](#hashtag) 
 - [Léxico 03 - Exemplo](#léxico-03---exemplo)
 - [Léxico 04 - Exemplo](#léxico-04---exemplo)
 - [Léxico 05 - Exemplo](#léxico-05---exemplo)
@@ -38,12 +55,25 @@
 |**Impacto**|Quando um [usuário](#usuario) realiza uma postagem outros [usuários](#usuario) podem interagir com ela, bem como o próprio dono da postagem, podendo curtir, comentar, compartilhar e salvar a postagem;<br /> O [usuário](#usuario) (dono da postagem) também pode excluir e editar postagem.|
 |||
 
-### Léxico 03 - Exemplo
+### Seguir
 |||
 |--|--|
-|**Sinônimo*||
-|**Noção**||
-|**Impacto**||
+|**Noção**|Ação realizada pelo [usuário](#usuario);<br />Acontece quando o [usuário](#usuario) deseja ver as [publicações](#postagem) de um [perfil](#perfil) em seu [feed](#feed);<br /> O [usuário](#usuario) deve acessar o [perfil](#perfil) do outro [usuário](#usuario);<br />No caso de [perfil_privado](#perfil_privado), ele deve solicitar para ser [seguidor](#seguidores)|
+|**Impacto**|Assim que o [usuário](#usuario) passar a [seguir](#seguir) outro, as [publicações](#postagem) deste passam a aparecer em seu [feed](#feed);<br />O [usuário](#usuario) pode [curtir](#curtir), [comentar](#comentar), [compartilhar](#compartilhar) ou [salvar](#salvar) [postagem](#postagem) do [usuário](#usuario) que ele começou a [seguir](#seguir);<br />O [usuário](#usuario) pode conversar no [direct](#direct) com o [usuário](#usuario) que ele começou a [seguir](#seguir);<br />O [usuário](#usuario) pode visualizar os [stories](#stories) do [usuário](#usuario) que ele começou a [seguir](#seguir)|
+|||
+
+### Seguidores
+|||
+|--|--|
+|**Noção**|[Usuários](#usuario) que podem visualizar [postagens](#postagem) de outros [usuários](#usuario) em seu [feed](#feed);<br />O [usuário](#usuario) deve acessar o [perfil](#perfil) da pessoa que deseja [seguir](#seguir);<br />No caso de [perfil_privado](#perfil_privado), ele deve solicitar a permissão para [seguir](#seguir), no caso de [perfil_público](#perfil_publico), não há restrições|
+|**Impacto**|As [postagens](#postagem) do [usuário](#usuario) seguido aparecem no [feed](#feed);<br />É possível [curtir](#curtir), [comentar](#comentar), [compartilhar](#compartilhar) ou [salvar_postagem](#salvar_postagem);<br />Conversar no [direct](#direct);<br />Visualizar [stories](#stories) |
+|||
+
+### Stories
+|||
+|--|--|
+|**Noção**|Foto ou vídeo disponíveis para visualização pelos [seguidores](#seguidores) durante 24 horas;<br />O [usuário](#usuario) pode aplicar [efeitos](#efeitos) e [filtros](#filtros);<br />Para utilizar os [stories](#stories), o [usuário](#usuario) precisa possuir um [perfil](#perfil)|
+|**Impacto**|O [usuário](#usuario) pode [comentar](#comentar), [compartilhar](#compartilhar) via [Direct](#direct), [reportar](#reportar) um [stories](#stories);<br />O [usuário](#usuario) pode postar fotos ou vídeos;<br />O [usuário](#usuario) pode aplicar [efeitos](#efeitos) e [filtros](#filtros);<br />O [usuário](#usuario) pode marcar uma [localização](#localizacao), [hashtag](#hashtag) ou outro [usuário](#usuario)|
 |||
 
 ### Léxico 04 - Exemplo
