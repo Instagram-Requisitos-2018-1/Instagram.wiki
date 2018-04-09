@@ -9,7 +9,7 @@ ___
 
 # Cenários
 
-- [Cadastro]()
+- [Cadastro](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cenário-Cadastro)
 - [Login](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cenário-login)
 - [Editar foto ou vídeo](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cenário-editar-foto-ou-video)
 - [Postar foto ou vídeo](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cenário-postar-foto-ou-video)
