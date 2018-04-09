@@ -15,4 +15,4 @@
 - [Usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/L%C3%A9xicos#usuario) clica no ícone de comentar;
 - [Usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/L%C3%A9xicos#usuario) adiciona um comentário;
 - [Usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/L%C3%A9xicos#usuario) pode marcar ou não um usuário;
-[Usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/L%C3%A9xicos#usuario) publica comentário.
+- [Usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/L%C3%A9xicos#usuario) publica comentário.
