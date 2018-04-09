@@ -6,7 +6,7 @@
 
 **Recurso(s):** Dispositivo que possibilite a utilização da aplicação mobile, conexão com a internet.
 
-**Pré-condições:** O usuário(https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/L%C3%A9xicos#usuario) precisa ter conexão com a internet, ter acesso à plataforma mobile do Instagram e estar logado em sua conta.
+**Pré-condições:** O [usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/L%C3%A9xicos#usuario) precisa ter conexão com a internet, ter acesso à plataforma mobile do Instagram e estar logado em sua conta.
 
 **Pós-condições:** O usuário terá postagem em seu perfil e no feed.
 
