@@ -1,14 +1,14 @@
-## Comentar
+## [Comentar](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/L%C3%A9xicos#comentar) uma [Postagem](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/L%C3%A9xicos#postagem)
 
 **Objetivo:** Comentar<br/>
-**Atores:** Usuário e seguidores do usuário<br/>
-**Pré-condição:** O usuário deve está com o aplicativo aberto e se encontrar no feed ou no explorar da aplicação<br/>
-**Pós-condição:** O usuário poderá comentar publicações de usuários que segue ou de usuários públicos<br/>
-**Recursos:** Estar logado no aplicativo Instagram, ter conexão à Internet, seguir outros usuários<br/>
+**Atores:** [Usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/L%C3%A9xicos#usuario) e seguidores do [usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/L%C3%A9xicos#usuario)<br/>
+**Pré-condição:** O [usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/L%C3%A9xicos#usuario) deve está com o aplicativo aberto e se encontrar no [feed](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/L%C3%A9xicos#feed) ou no [explorar](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/L%C3%A9xicos#explorar) da aplicação<br/>
+**Pós-condição:** O [usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/L%C3%A9xicos#usuario) poderá [comentar](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/L%C3%A9xicos#comentar) publicações de [usuários](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/L%C3%A9xicos#usuario) que [segue](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/L%C3%A9xicos#seguir) ou de [usuários](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/L%C3%A9xicos#usuario) de [perfil público](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/L%C3%A9xicos#perfil_publico)<br/>
+**Recursos:** Estar logado no aplicativo Instagram, ter conexão à Internet, seguir outros [usuários](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/L%C3%A9xicos#usuario)<br/>
 **Episódios:**
- - Usuário encontra-se no feed
- - Usuário se interessa em escrever em uma publicação
- - Usuário escolhe publicação e clica no ícone de comentar
- - Usuário adiciona um comentário
- - Usuário pode marcar ou não um usuário
- - Usuário publica comentário
+ - [Usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/L%C3%A9xicos#usuario) encontra-se no [feed](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/L%C3%A9xicos#feed)
+ - [Usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/L%C3%A9xicos#usuario) se interessa em escrever em uma publicação
+ - [Usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/L%C3%A9xicos#usuario) escolhe publicação e clica no ícone de [comentar](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/L%C3%A9xicos#comentar)
+ - [Usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/L%C3%A9xicos#usuario) adiciona um comentário
+ - [Usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/L%C3%A9xicos#usuario) pode marcar ou não um [usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/L%C3%A9xicos#usuario)
+ - [Usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/L%C3%A9xicos#usuario) publica comentário
