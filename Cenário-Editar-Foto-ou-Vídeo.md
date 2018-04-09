@@ -1,4 +1,4 @@
-## Editar foto ou vídeo
+## Editar Foto ou Vídeo
 
 **Objetivo:** Descrever o processo de edição de foto ou vídeo
 
