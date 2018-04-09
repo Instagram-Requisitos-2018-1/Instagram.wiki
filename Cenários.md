@@ -11,10 +11,9 @@ ___
 
 - [Cadastro](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cenário-Cadastro)
 - [Login](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cenário-login)
+- [Postar Foto ou Vídeo](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cenário-postar-foto-ou-video)
+- [Tirar Foto ou Vídeo](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cenário-tirar-foto-ou-video)
 - [Editar foto ou vídeo](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cenário-editar-foto-ou-video)
-- [Postar foto ou vídeo](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cenário-postar-foto-ou-video)
-- [Tirar foto ou vídeo](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cenário-tirar-foto-ou-video)
-- [Editar foto ou vídeo]()
 - [Explorar]()
 - [Pesquisa]()
 - [Postar Stories]()
