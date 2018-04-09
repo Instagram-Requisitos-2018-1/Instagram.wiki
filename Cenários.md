@@ -24,7 +24,7 @@ ___
 - [Compartilhar](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cenário-Compartilhar)
 - [Salvar](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cen%C3%A1rio-Salvar)
 - [Mandar Direct](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cen%C3%A1rio-Mandar-Direct)
-- [Realizar transmissão ao vivo]()
+- [Realizar transmissão ao vivo](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cen%C3%A1rio-Realizar-Transmiss%C3%A3o-ao-Vivo)
 
 
 
