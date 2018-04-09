@@ -11,6 +11,7 @@
 |08/04/2018|Kamilla Costa|Adicionando léxicos: legenda, bloquear, atividade|
 |08/04/2018|Gabriela Moraes|Adicionando léxicos: efeitos, reportar|
 |08/04/2018|Lucas Lermen|Retirando léxico repetido de legenda e adicionando um link para ele|
+|08/04/2018|Lucas Penido| Adicionando léxicos: Direct, Salvar|
 
 ### Índice
 
@@ -221,4 +222,19 @@
 |--|--|
 |**Noção**|Tarefa realizada pelo [usuário](#usuario);<br />Acontece quando o [usuário](#usuario) acha que alguma [publicação](#postagem), algum [stories](#stories), alguma mensagem no [Direct](#direct) seja um spam ou inapropriada;<br />Instagram avalia a veracidade da denúncia|
 |**Impacto**|Tirar [publicação](#postagem), [stories](#stories) ou mensagem do [Direct](#direct) do ar;<br />Expulsão do Instagram|
+|||
+
+### Direct
+|||
+|--|--|
+|**Sinônimo**|Mensagem|
+|**Noção**|Canal de interação direta com outros [usuários](#usuario) do Instagram;<br />Local onde são organizados os chats individuais ou em grupo;Local onde o [usuário](#usuario) pode trocar mensagens, fotos e vídeos com outros [usuários](#usuario);<br />Local onde pode-se compartilhar [publicações](#postagem) visíveis no [Feed](#feed) e no [Stories](#stories) como uma mensagem;<br />Local onde é possível compartilhar [perfis](#perfil) com outros [usuários](#usuario);<br />Local onde é possível [compartilhar](#compartilhar) a localização com outros [usuários](#usuario)|
+|**Impacto**|Compartilha mensagens, fotos, vídeos, [perfis](#perfil), localização e [publicações](#postagem) com outros usuários|
+|||
+
+### Salvar
+|||
+|--|--|
+|**Noção**|Ação realizada pelo [usuário](#usuario);<br />Permite armazenar [postagens](#postagem) de outros [usuários](#usuario) no seu [perfil](#perfil) para ser visualizada posteriormente;<br />A publicação deve estar disponível no [Feed](#feed), [Explorar](#explorar) ou no [perfil](#perfil) de um [usuário](#usuario);|
+|**Impacto**|A [publicação](#postagem) é adicionada à aba “Salvo” do [perfil](#perfil) do [usuário](#usuario) onde apenas ele pode ver;<br />Caso a [postagem](#postagem) já esteja salva e o [usuário](#usuario) clicar no botão de Salvar novamente, ela é excluída da aba "Salvo";|
 |||
