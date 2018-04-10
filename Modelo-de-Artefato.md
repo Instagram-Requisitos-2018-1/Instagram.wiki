@@ -1,6 +1,6 @@
 ## Histórico de Versões
 
-Aqui são colocadas as versões do documento/artefato com o intuito mostrar a sua evolução. As versões começam em 0.x, com incremento do segundo dígito sempre que houver uma mudança nno artefato (sempre que uma nova linha é adicionada na tabela). Toda vez que houver uma "versão estável" (baseline), o primeiro dígito da versão incrementará em uma unidade.
+Aqui são colocadas as versões do documento/artefato com o intuito mostrar a sua evolução. As versões começam em 0.1, com incremento do segundo dígito sempre que houver uma mudança nno artefato (sempre que uma nova linha é adicionada na tabela). Toda vez que houver uma "versão estável" (baseline), o primeiro dígito da versão incrementará em uma unidade.
 
 Data|Autor(es)|Descrição|Versão
 -|-|-|-
