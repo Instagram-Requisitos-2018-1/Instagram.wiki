@@ -58,15 +58,15 @@
 |||
 |--|--|
 |**Sinônimo**|Publicar|
-|**Noção**|Tarefa realizada pelo [usuário](#usuario);<br /> Acontece quando o [usuário](#usuario) decide publicar uma foto ou vídeo no Instagram;<br/>O [usuário](#usuario) deve escolher uma foto de sua galeria ou tirar uma foto;<br />O [usuário](#usuario) tem a opção de escolher um filtro ou um efeito para a sua foto;<br />O [usuário](#usuario)tem a opção de adicionar uma legenda para a foto;<br />O [usuário](#usuario) tem a opção de adicionar a localização de onde a foto foi tirada;<br>O [usuário](#usuario) tem a opção de compartilhar com outras redes sociais (Facebook, Tumblr e  Twitter);<br />O [usuário](#usuario) tem a possibilidade de desativar comentários de seus seguidores.|
-|**Impacto**|Ao postar, a foto ou vídeo estará no feed de seus seguidores;<br/>Se a [postagem](#postagem) for realizada com sucesso, ela estará no perfil do [usuário](#usuario) e  no caso de perfil público, pode ser visualizada por qualquer pessoa, no caso de perfil privado, somente por seus seguidores;<br />[Usuários](#usuario) podem curtir, comentar, compartilhar ou salvar [postagem](#postagem).|
+|**Noção**|Tarefa realizada pelo [usuário](#usuario);<br /> Acontece quando o [usuário](#usuario) decide divulgar uma foto ou vídeo no Instagram|
+|**Impacto**|Ao postar, a foto ou vídeo estará no feed de seus seguidores;<br/>Se a [postagem](#postagem) for realizada com sucesso, ela estará no perfil do [usuário](#usuario) e  no caso de [perfil público](#perfil_publico), pode ser visualizada por qualquer pessoa, no caso de [perfil privado](#perfil_privado), somente por seus [seguidores](#seguidores);<br />[Usuários](#usuario) podem [curtir](#curtir), [comentar](#comentar), [compartilhar](#compartilhar) ou [salvar](#salvar) [postagem](#postagem).|
 |||
 
 ### Postagem
 |||
 |--|--|
 |**Sinônimo**|Postagens<br /> Publicação/Publicações|
-|**Noção**|Foto ou vídeo encontram-se no feed dos seguidores de um determinado [usuário](#usuario);<br />Foto ou vídeo encontram-se no perfil do [usuário](#usuario);<br /> Ocorre quando um [usuário](#usuario) realiza a ação de [postar](#postar).|
+|**Noção**|Foto ou vídeo encontram-se no [feed](#feed) dos [seguidores](#seguidores) de um determinado [usuário](#usuario);<br />Foto ou vídeo encontram-se no perfil do [usuário](#usuario);<br /> Ocorre quando um [usuário](#usuario) realiza a ação de [postar](#postar).|
 |**Impacto**|Quando um [usuário](#usuario) realiza uma postagem outros [usuários](#usuario) podem interagir com ela, bem como o próprio dono da postagem, podendo curtir, comentar, compartilhar e salvar a postagem;<br /> O [usuário](#usuario) (dono da postagem) também pode excluir e editar postagem.|
 |||
 
@@ -161,8 +161,8 @@
 ### Galeria
 |||
 |--|--|
-|**Noção**|Local onde se encontram as fotos e vídeos do [usuário](#usuario) em seu celular;<br />O [usuário](#usuario) pode escolher fotos ou vídeos em sua galeria.|
-|**Impacto**|Ao escolher fotos ou vídeos em sua galeria, o [usuário](#usuario) pode realizar  postagem tanto em seu [feed](#feed), como em seu [stories](#stories)|
+|**Noção**|Local onde se encontram as fotos e vídeos do [usuário](#usuario) em seu celular|
+|**Impacto**|O [usuário](#usuario) pode escolher fotos ou vídeos em sua galeria.)|
 |||
 
 ### Perfil
