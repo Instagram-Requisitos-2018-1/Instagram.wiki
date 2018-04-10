@@ -18,4 +18,4 @@
 
 #### Modelos
 - [Modelo de Ata de Reunião](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Modelo-ata-de-reunião)
-- [Modelo de Artefatos](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Modelo-de-Artefatos)
+- [Modelo de Artefato](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Modelo-de-Artefato)
