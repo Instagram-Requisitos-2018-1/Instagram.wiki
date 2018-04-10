@@ -13,6 +13,7 @@
 |08/04/2018|Lucas Lermen|Retirando léxico repetido de legenda e adicionando um link para ele|
 |08/04/2018|Lucas Penido| Adicionando léxicos: Direct, Salvar|
 |10/04/2018|Kamilla Costa|Adicionando léxicos: stalkear, bio, curtidas|
+|10/04/2018|Maria Luiza|Adicionando léxicos: marcar, marcação, notificação e Instagram|
 
 ### Índice
 
@@ -45,6 +46,10 @@
 - [Explorar](#explorar)
 - [Bio](#bio)
 - [Curtidas](#curtidas)
+- [Marcar](#marcar)
+- [Marcação](#marcacao)
+- [Notificação](#notificacao)
+- [Instagram](#instagram)
 
 ### Usuario
 |||
@@ -66,7 +71,7 @@
 |||
 |--|--|
 |**Sinônimo**|Postagens<br /> Publicação/Publicações|
-|**Noção**|Foto ou vídeo encontram-se no [feed](#feed) dos [seguidores](#seguidores) de um determinado [usuário](#usuario);<br />Foto ou vídeo encontram-se no perfil do [usuário](#usuario);<br /> Ocorre quando um [usuário](#usuario) realiza a ação de [postar](#postar).|
+|**Noção**|Foto ou vídeo que se encontram no [feed](#feed) dos [seguidores](#seguidores) de um determinado [usuário](#usuario);<br />Foto ou vídeo encontram-se no perfil do [usuário](#usuario);<br /> Ocorre quando um [usuário](#usuario) realiza a ação de [postar](#postar).|
 |**Impacto**|Quando um [usuário](#usuario) realiza uma postagem outros [usuários](#usuario) podem interagir com ela, bem como o próprio dono da postagem, podendo curtir, comentar, compartilhar e salvar a postagem;<br /> O [usuário](#usuario) (dono da postagem) também pode excluir e editar postagem.|
 |||
 
@@ -250,7 +255,7 @@
 |**Impacto**|O [usuário](#usuario) que realiza a ação entra no [Perfil](#perfil) de outro [usuário](#usuario) que recebe a ação por meio do campo de pesquisa encontrado na página de [Explorar](#explorar) [Postagem](#postagem) , tendo assim contato com todas as informações dispostas no [Perfil](#perfil) do [usuário](#usuario) que recebe a ação;|
 |||
 
-### Stalkear
+### Bio
 |||
 |--|--|
 |**Noção**|Área do [Perfil](#perfil) do  instagram, logo no topo, que descreve em texto do que que se trata o Instagram;<br />É uma abreviação de biografia;|
@@ -262,4 +267,33 @@
 |--|--|
 |**Noção**|Ação realizada pelo [usuário](#usuario) a partir de [Postagem](#postagem) de outros usuários como uma forma positiva de interação;|
 |**Impacto**|O [usuário](#usuario) que recebe a ação é notificado sobre a ação do [usuário](#usuario) que realizou a ação referente a [Postagem](#postagem) apresentada;|
+|||
+
+### Marcar
+|||
+|--|--|
+|**Noção**|Ação realizada pelo [usuário](#usuario);Ocorre quando um [usuário](#usuario) decide referenciar outros [usuários](#usuario) em [publicações](#postagem);<br />Realiza-se esta ação durante a [postagem](#postagem) no [stories](#stories) ou no [feed](#feed) e em comentários;<br />Pode realizar esta ação também em comentários de outros [usuários](#usuario).|
+|**Impacto**|O [usuário](#usuario) que é marcado recebe uma [notificação](#notificacao) sobre esta ação;<br />O [usuário](#usuario) pode responder essa ação marcando outros [usuários](#usuario) ou respondendo no [direct](#direct).|
+|||
+
+### Marcacao
+|||
+|--|--|
+|**Noção**|É o estado resultante do ato de [marcar](#marcar) [usuários](#usuario).|
+|**Impacto**|Quando há uma marcação o [usuário](#usuario) recebe uma [notificação](#notificacao) em sua página inicial pendente de visualização.|
+|||
+
+### Notificacao
+|||
+|--|--|
+|**Noção**|É quando o [usuário](#usuario) possui um aviso não visto;<br />Ocorre quando um [usuário](#usuario) interage com outro [usuário](#usuario)([curtir](#curtir), [comentar](#comentar), [compartilhar](#compartilhar) e [marcar](#marcar)).|
+|**Impacto**|Ao receber uma [notificação](#notificacao), o [usuário](#usuario) pode visualizar o conteúdo que gerou o aviso;<br />Após visualizar, o [usuário](#usuario) pode responder em texto ou com uma [postagem](#postagem).|
+|||
+
+### Instagram
+|||
+|--|--|
+|**Sinônimo**|Insta|
+|**Noção**|Aplicativo disponibilizado para a plataforma web ou mobile classificado como rede social, o qual seus [usuários](#usuario) trocam fotos, vídeos e [mensagens](#direct) de maneiras diferentes;<br />Aplicativo de interação de [publicações](#postagem) e com outros [usuários](#usuario).|
+|**Impacto**|Através do Instagram há a possibilidade de [curtir](#curtir), [comentar](#comentar), [compartilhar](#compartilhar) e [salvar](#salvar) [postagens](#postagem) visualizadas pelos [usuários](#usuario);<br />Há a necessidade de um cadastro prévio para que o [usuário](#usuario) tenha acesso ao aplicativo;<br />Através do Instagram há a possibilidade de interagir com outros [usuários](#usuario), podendo [seguir](#seguir) e ser seguido por eles, além de trocar [mensagens](#direct);<br />Na página inicial, o [usuário](#usuario) poderá visualizar as [postagem](#postagem) e [stories](#stories) das pessoas que segue de acordo com o momento em que elas foram anexadas.|
 |||
