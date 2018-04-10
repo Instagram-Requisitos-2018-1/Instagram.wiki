@@ -12,6 +12,7 @@
 |08/04/2018|Gabriela Moraes|Adicionando léxicos: efeitos, reportar|
 |08/04/2018|Lucas Lermen|Retirando léxico repetido de legenda e adicionando um link para ele|
 |08/04/2018|Lucas Penido| Adicionando léxicos: Direct, Salvar|
+|10/04/2018|Kamilla Costa|Adicionando léxicos: stalkear, bio, curtidas|
 
 ### Índice
 
@@ -41,6 +42,9 @@
 - [Legenda](#legenda)
 - [Reportar](#reportar)
 - [Estatisticas](#estatisticas)
+- [Explorar](#explorar)
+- [Bio](#bio)
+- [Curtidas](#curtidas)
 
 ### Usuario
 |||
@@ -237,4 +241,25 @@
 |--|--|
 |**Noção**|Ação realizada pelo [usuário](#usuario);<br />Permite armazenar [postagens](#postagem) de outros [usuários](#usuario) no seu [perfil](#perfil) para ser visualizada posteriormente;<br />A publicação deve estar disponível no [Feed](#feed), [Explorar](#explorar) ou no [perfil](#perfil) de um [usuário](#usuario);|
 |**Impacto**|A [publicação](#postagem) é adicionada à aba “Salvo” do [perfil](#perfil) do [usuário](#usuario) onde apenas ele pode ver;<br />Caso a [postagem](#postagem) já esteja salva e o [usuário](#usuario) clicar no botão de Salvar novamente, ela é excluída da aba "Salvo";|
+|||
+
+### Stalkear
+|||
+|--|--|
+|**Noção**|Ação realizada pelo [usuário](#usuario) e é utilizado no sentido de “perseguir” ou “espionar” as atividades e comportamentos de outros usuários;|
+|**Impacto**|O [usuário](#usuario) que realiza a ação entra no [Perfil](#perfil) de outro [usuário](#usuario) que recebe a ação por meio do campo de pesquisa encontrado na página de [Explorar](#explorar) [Postagem](#postagem) , tendo assim contato com todas as informações dispostas no [Perfil](#perfil) do [usuário](#usuario) que recebe a ação;|
+|||
+
+### Stalkear
+|||
+|--|--|
+|**Noção**|Área do [Perfil](#perfil) do  instagram, logo no topo, que descreve em texto do que que se trata o Instagram;<br />É uma abreviação de biografia;|
+|**Impacto**|O [usuário](#usuario) pode editar sua biografia por meio da edição de [Perfil](#perfil), inserindo uma frase que descreva o [usuário](#usuario);|
+|||
+
+### Curtidas
+|||
+|--|--|
+|**Noção**|Ação realizada pelo [usuário](#usuario) a partir de [Postagem](#postagem) de outros usuários como uma forma positiva de interação;|
+|**Impacto**|O [usuário](#usuario) que recebe a ação é notificado sobre a ação do [usuário](#usuario) que realizou a ação referente a [Postagem](#postagem) apresentada;|
 |||
