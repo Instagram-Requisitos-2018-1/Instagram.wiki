@@ -16,5 +16,6 @@
 
 #### Módulo 6 - Pós-Rastreabilidade
 
-#### Reuniões
+#### Modelos
 - [Modelo ata de reunião](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Modelo-ata-de-reunião)
+- [Modelo de Artefatos]()
