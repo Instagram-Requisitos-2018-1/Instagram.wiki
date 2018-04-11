@@ -1,5 +1,49 @@
 # Cenários
 
+## Histórico de Versões
+
+Data|Autor(es)|Descrição|Versão
+-|-|-|-
+07/04/2018|Andrew Lucas|Adicionado cenário “Editar foto ou vídeo”|--
+08/04/2018|Maria Luiza| Cenário "Postar foto ou vídeo", "Interação com Publicações" e "Tirar Foto ou Vídeo"|--
+08/04/2018|Kamilla Costa|Adicionando cenários: “Explorar”, “Pesquisar”, “Comentar”.|--
+08/04/2018|Natália Rodrigues|Adicionando cenários “Salvar”, “Cadastro”, “Explorar”, “Pesquisa”, “Postar Stories”, “Realizar Transmissão ao Vivo”|--
+08/04/2018|Gabriela Moraes|Adicionando cenário “Curtir” e "Compartilhar"|--
+08/04/2018|Natália Rodrigues|Refatorando cenários|1.0
+10/04/2018|Andrew Lucas|Adicionado Cenários: criar grupo no direct, responder story, verificar quem visualizou o story, Deletar Story, Compartilhar story como postagem, Salvar story no dispositivo antes de postar, Salvar story postado no dispositivo, Compartilhar um Story no Direct, Compartilhar o Story no Facebook, Reportar story e Enviar foto ou vídeo que desaparece|--
+10/04/2018|Kamilla Costa|Adicionado Cenários: adicionar story aos destaques, seguir outro usuário,Visualizar stories, adicionar uma bio ao perfil, alterar senha, alterar foto de perfil.|--
+10/04/2018|Natália Rodrigues|Refatorando cenários (contextos mobile e web)|--
+10/04/2018|Maria Luiza|Adicionando cenários: “Atualizar dados pessoais no perfil”,”Alterar privacidade do perfil”,”Sair do Instagram”,”Apagar histórico de busca”,”Excluir comentário”,”Deixar de seguir um usuário”,”Seguir Hashtag”,”Deixar de seguir hashtag”,”Enviar comentário ao Instagram”, “Relatar problema ao Instagram”, “Remover marcação”, “Ver fotos marcadas”, “Arquivar fotos ou vídeos”, “Ver fotos ou vídeos arquivados”, “Ver local original de foto ou vídeos arquivados”|--
+10/04/2018|Natália Rodrigues|Adicionando cenários “Encontrar Pessoas”, “Conectar ao Facebook”, “Conectar Contatos”, “Encontrar Amigos do Facebook”, “Encontrar Contatos”, “Editar Perfil”, “Adicionar Foto do Perfil”, “Alterar Nome de Usuário” e “Adicionar Número de Telefone”|--
+10/04/2018|Gabriela Moraes|Adicionando cenários|--
+11/04/2018|Lucas Penido|Inserindo Introdução, propósito, escopo, objetivos, metodologia, resultados e conclusões|--
+
+
+# Sumário
+1. [Introdução](#1-introdução)  
+1.1. [Propósito](#11-propósito)  
+1.2. [Escopo](#12-escopo)  
+2. [Objetivos](#2-objetivos)  
+3. [Metodologia](#3-metodologia)  
+4. [Cenários Mobile](#4-cenários-mobile)  
+5. [Resultados](#5-resultados)  
+6. [Conclusão](#6-conclusão)  
+
+## 1. Introdução
+### 1.1. Propósito
+O documento presente tem a finalidade de apresentar e estabelecer uma visão ampla sobre os cenários existentes no aplicativo Instagram.
+
+### 1.2. Escopo
+O presente documento indica os cenários existentes no Instagram, de forma a apresentar de maneira detalhada o objetivo, atores, recursos, pré-condições, pós-condições e os episódios ou seja o fluxo de uso da aplicação. 
+
+## 2. Objetivos
+O objetivo pretendido com a produção deste artefato é aplicar modelagem de requisitos que sejam capazes de representar características ou comportamentos do software estudado por meio da implementação de cenários, utilizados para elicitar a parte comportamental, sua dinâmica e seu fluxo.
+
+## 3. Metodologia
+Inicialmente, para elaboração deste documento foram discutidos todos os possíveis cenários dispostos na aplicação que poderíamos estudar e modelar, em seguida nos dividimos para a realização dos mesmos de modo que todos fossem apresentados da forma mais clara possível.
+
+## 4. Cenários Mobile
+
 - [C001 - Cadastro](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cenário-Cadastro)
 - [C002 - Login](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cenário-login)
 - [C003 - Postar Foto ou Vídeo](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cen%C3%A1rio-Postar-Foto-ou-V%C3%ADdeo)
@@ -58,23 +102,8 @@
 - [C056 - Solicitar participação na Live de um amigo](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cenário-Solicitar-participação-na-Live-de-um-amigo)
 - [C057 - Desativar notificação de início de uma Live](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cenário-Desativar-notificação-de-início-de-uma-Live)
 
----
-# Histórico de Versões
+## 5. Resultados
+Com a análise feita, foram descritos 57 cenários, fazendo com que as interações feitas entre os ambientes e o sistema fosse bem compreendida.
 
-Data|Autor(es)|Descrição|Versão
--|-|-|-
-07/04/2018|Andrew Lucas|Adicionado cenário “Editar foto ou vídeo”|--
-08/04/2018|Maria Luiza| Cenário "Postar foto ou vídeo", "Interação com Publicações" e "Tirar Foto ou Vídeo"|--
-08/04/2018|Kamilla Costa|Adicionando cenários: “Explorar”, “Pesquisar”, “Comentar”.|--
-08/04/2018|Natália Rodrigues|Adicionando cenários “Salvar”, “Cadastro”, “Explorar”, “Pesquisa”, “Postar Stories”, “Realizar Transmissão ao Vivo”|--
-08/04/2018|Gabriela Moraes|Adicionando cenário “Curtir” e "Compartilhar"|--
-08/04/2018|Natália Rodrigues|Refatorando cenários|1.0
-10/04/2018|Andrew Lucas|Adicionado Cenários: criar grupo no direct, responder story, verificar quem visualizou o story, Deletar Story, Compartilhar story como postagem, Salvar story no dispositivo antes de postar, Salvar story postado no dispositivo, Compartilhar um Story no Direct, Compartilhar o Story no Facebook, Reportar story e Enviar foto ou vídeo que desaparece|--
-10/04/2018|Kamilla Costa|Adicionado Cenários: adicionar story aos destaques, seguir outro usuário,Visualizar stories, adicionar uma bio ao perfil, alterar senha, alterar foto de perfil.|--
-10/04/2018|Natália Rodrigues|Refatorando cenários (contextos mobile e web)|--
-10/04/2018|Maria Luiza|Adicionando cenários: “Atualizar dados pessoais no perfil”,”Alterar privacidade do perfil”,”Sair do Instagram”,”Apagar histórico de busca”,”Excluir comentário”,”Deixar de seguir um usuário”,”Seguir Hashtag”,”Deixar de seguir hashtag”,”Enviar comentário ao Instagram”, “Relatar problema ao Instagram”, “Remover marcação”, “Ver fotos marcadas”, “Arquivar fotos ou vídeos”, “Ver fotos ou vídeos arquivados”, “Ver local original de foto ou vídeos arquivados”|--
-10/04/2018|Natália Rodrigues|Adicionando cenários “Encontrar Pessoas”, “Conectar ao Facebook”, “Conectar Contatos”, “Encontrar Amigos do Facebook”, “Encontrar Contatos”, “Editar Perfil”, “Adicionar Foto do Perfil”, “Alterar Nome de Usuário” e “Adicionar Número de Telefone”|--
-10/04/2018|Gabriela Moraes|Adicionando cenários|--
-
-
-
+## 6. Conclusão
+Ao decorrer da análise dos cenários foi possível elicitar a parte comportamental do software, sua dinâmica e seu fluxo. 
