@@ -28,7 +28,7 @@
 
 ## 1. Introdução
 ### 1.1 Propósito
-O propósito pretendido com a produção deste artefato é aplicar modelagem de requisitos. Um modelo facilita a simplificação de sistemas mais complexos e nos auxiliam a enxergar de forma abrangente as visões abstratas do RichPicture ou, até mesmo, de técnicas mais complexas como os Modelos de Argumentação e as técnicas de Elicitação de Requisitos.
+O propósito pretendido com a produção deste artefato é aplicar modelagem de requisitos. Um modelo facilita a simplificação de sistemas mais complexos e nos auxiliam a enxergar de forma abrangente as visões abstratas do [RichPicture](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/RichPicture) ou, até mesmo, de técnicas mais complexas como os [Modelos de Argumentação](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Argumentação) e as técnicas de Elicitação de Requisitos.
 
 ### 1.2 Escopo
 O presente documento indica os léxicos existentes no Instagram, de forma a apresentar sinônimos, noções e impactos sobre aplicação. 
@@ -202,35 +202,35 @@ Inicialmente, para elaboração deste documento foram discutidos todos os possí
 ### Perfil
 |||
 |--|--|
-|**Noção**|Local onde encontram-se as informações pessoais do [usuário](#usuario), como descrição e foto pessoal;<br />Local onde encontram-se as [postagens](#postagem) do [usuário](#usuario);<br /> Local onde encontram-se a quantidade de [postagens](#postagem) do [usuário](#usuario), de [seguidores](#seguidores) e de pessoas que o [usuário](#usuario) [segue](#seguir); <br />Local onde podem visualizar os [stories](#stories) do [usuário](#usuario);<br />Local onde podem visualizar [postagens](#postagem) marcadas do [usuário](#usuario) por outros [usuários](#usuario); <br /> O perfil pode ser um [perfil privado](#perfil_privado) ou um [perfil público](#perfil_publico) ou [perfil oficial](#perfil_oficial) ou um [blog pessoal](#blog_pessoal);<br />Local onde o [usuário](#usuario) pode visualizar [postagens](#postagem) salvas e arquivadas,essas opções são destinadas ao próprio [usuário](#usuario), outros [usuários](#usuario) não têm essa permissão;<br />Local onde o [usuário](#usuario) pode ver sugestões de [seguidores](#seguidores) vinculado com Facebook ou contatos do celular.|
-|**Impacto**|Os [usuários](#usuario) têm a opção de editar seu perfil e modificar configurações do aplicativo, no caso de seu próprio perfil;<br />Para [usuários](#usuario) que seguem, há as opções de enviar [mensagem](#direct), deixar de [seguir](#seguir) [usuário](#usuario), sugestões de [seguidores](#seguidores) relacionados com aquele [usuário](#usuario), bloquear [usuário](#usuario), [reportar](#reportar) [usuário](#usuario), esconder seus [stories](#stories), copiar URL do seu perfil, compartilhar perfil, ativar [postagens](#postagem) e [stories](#stories) do [usuário](#usuario); Para [usuários](#usuario) que não [seguem](#seguir), há a  opção de [seguir](#seguir) [usuário](#usuario), bloquear [usuário](#usuario), [reportar](#reportar) [usuário](#usuario), esconder seus [stories](#stories),  copiar URL do seu perfil, compartilhar perfil e enviar [mensagem](#direct); Para [perfis oficiais](#perfil_oficial) ou [blog pessoal](#blog_pessoal) ainda tem a opção de mandar e-mail ou realizar ligação.|
+|**Noção**|Local onde encontram-se as informações pessoais do [usuário](#usuario), como descrição e foto pessoal;<br />Local onde encontram-se as [postagens](#postagem) do [usuário](#usuario);<br /> Local onde encontram-se a quantidade de [postagens](#postagem) do [usuário](#usuario), de [seguidores](#seguidores) e de pessoas que o [usuário](#usuario) [segue](#seguir); <br />Local onde podem visualizar os [stories](#stories) do [usuário](#usuario);<br />Local onde podem visualizar [postagens](#postagem) marcadas do [usuário](#usuario) por outros [usuários](#usuario); <br /> Local onde o [usuário](#usuario) pode visualizar [postagens](#postagem) salvas e arquivadas,essas opções são destinadas ao próprio [usuário](#usuario), outros [usuários](#usuario) não têm essa permissão;<br />Local onde o [usuário](#usuario) pode ver sugestões de [seguidores](#seguidores) vinculado com Facebook ou contatos do celular.|
+|**Impacto**|O perfil pode ser um [perfil privado](#perfil_privado) ou um [perfil público](#perfil_publico) ou [perfil oficial](#perfil_oficial) ou um [blog pessoal](#blog_pessoal);<br />Os [usuários](#usuario) têm a opção de editar seu perfil e modificar configurações do aplicativo, no caso de seu próprio perfil;<br />Para [usuários](#usuario) que seguem, há as opções de enviar [mensagem](#direct), deixar de [seguir](#seguir) [usuário](#usuario), sugestões de [seguidores](#seguidores) relacionados com aquele [usuário](#usuario), bloquear [usuário](#usuario), [reportar](#reportar) [usuário](#usuario), esconder seus [stories](#stories), copiar URL do seu perfil, compartilhar perfil, ativar [postagens](#postagem) e [stories](#stories) do [usuário](#usuario); Para [usuários](#usuario) que não [seguem](#seguir), há a  opção de [seguir](#seguir) [usuário](#usuario), bloquear [usuário](#usuario), [reportar](#reportar) [usuário](#usuario), esconder seus [stories](#stories),  copiar URL do seu perfil, compartilhar perfil e enviar [mensagem](#direct); Para [perfis oficiais](#perfil_oficial) ou [blog pessoal](#blog_pessoal) ainda tem a opção de mandar e-mail ou realizar ligação.|
 |||
 
 ### Perfil_publico
 |||
 |--|--|
-|**Noção**|Qualquer [usuário](#usuario) pode visualizar o seu [perfil](#perfil), caso o [perfil](#perfil) do [usuário](#usuario) seja um perfil público|
+|**Noção**|Ocorre quando qualquer [usuário](#usuario) pode visualizar o [perfil](#perfil) de outro [usuário](#usuario)|
 |**Impacto**|Para um perfil público, qualquer [usuário](#usuario) pode [seguir](#seguir) sem precisar de solicitação|
 |||
 
 ### Perfil_privado
 |||
 |--|--|
-|**Noção**|Somente [seguidores](#seguidores) do [usuário](#usuario) podem visualizar o seu [perfil](#perfil), caso o [perfil](#perfil) dele seja um perfil privado|
+|**Noção**|Ocorre quando somente [seguidores](#seguidores) do [usuário](#usuario) podem visualizar o [perfil](#perfil) de outro [usuário](#usuario)|
 |**Impacto**|Para um perfil privado, os [usuários](#usuario) precisam solicitar permissão para [seguir](#seguir);<br />O [usuário](#usuario) precisa aceitar solicitação para que outros [usuários](#usuario) possam [segui-lo](#seguir) e visualizar seu [perfil](#perfil);<br />O [usuário](#usuario) tem a opção de recusar solicitação também.|
 |||
 
 ### Perfil_oficial
 |||
 |--|--|
-|**Noção**|São [perfis](#perfil) que facilitam a identificação de figuras públicas ou marcas ou empresas no Instagram|
+|**Noção**|Ocorre quando há a facilidade de identificação de figuras públicas ou marcas ou empresas no Instagram|
 |**Impacto**|Essa certificação de perfil oficial é feita pelo Instagram,portanto, o [usuário](#usuario) não tem essa opção|
 |||
 
 ### Blog_pessoal
 |||
 |--|--|
-|**Noção**|São [perfis](#perfil) associados à uma página comercial no Facebook|
+|**Noção**|Ocorre quando [perfis](#perfil) são associados à uma página comercial no Facebook|
 |**Impacto**|Com o blog pessoal é possível ver as [estatísticas](#estatisticas) do [perfil](#perfil) do [usuário](#usuario);<br />Nesse [perfil](#perfil), há as opções de colocar telefone para ligação, e-mail para contato e rotas de como uma pessoa pode chegar a um local comercial.|
 |||
 
