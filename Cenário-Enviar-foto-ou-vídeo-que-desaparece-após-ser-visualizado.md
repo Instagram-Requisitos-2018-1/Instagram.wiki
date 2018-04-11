@@ -1,17 +1,16 @@
-Enviar foto ou vídeo que desaparece após ser visualizado.
+## Enviar foto ou vídeo autodestrutivo.
 
-**Objetivo:** Descrever o processo para reportar um Story.  
+**Objetivo:** Descrever o processo para enviar foto ou vídeo autodestrutivo.  
+**Contexto:** O usuário deseja compartilhar uma foto ou vídeo que deixará de existir após ser visualizada.   
 **Ator(es):** Usuário.  
-**Contexto:** O usuário deseja reportar o story de outro usuário da aplicação.   
-**Recurso(s):** story ,dispositivo que possibilite a utilização da aplicação mobile.  
+**Recurso(s):** dispositivo que possibilite a utilização da aplicação mobile.  
 **Pré-condições:** estar com o aplicativo aberto e ter conexão à internet.  
+**Pós-condição:** O usuário que receber a foto ou vídeo, poderá visualizar somente uma vez, depois a foto ou vídeo não poderá ser vista novamente.  
 **Episódios:** 
-- Usuário VISUALIZA STORIES
-- Usuário visualiza algo que vai contra as regras do Instagram
-- Usuário decide denunciar o story
-- Usuário abre o story que deseja denunciar
-- Usuário seleciona as opções
-- Usuário clica em Denunciar
-- Usuário escolhe um motivo para denunciar
-- Usuário finaliza denúncia 
-- O Instagram agrade ao usuário pela denúncia feita
+- Usuário acessa conversa no Direct
+- Usuário seleciona enviar foto ou vídeo
+- Usuário TIRA FOTO OU VÍDEO
+- Usuário EDITA FOTO OU VÍDEO
+- Usuário seleciona a opção de visualização única
+- Usuário envia FOTO OU VÍDEO
+- Usuário será informado caso, alguém realize uma captura de tela da foto ou vídeo.
