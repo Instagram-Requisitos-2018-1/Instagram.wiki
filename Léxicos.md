@@ -78,6 +78,7 @@ Inicialmente, para elaboração deste documento foram discutidos todos os possí
 - [L35 - Atividade](#atividade)
 - [L36 - Stalkear](#stalkear)
 - [L37 - Localização](#localizacao)
+- [L38 - Alcance](#alcance)
 
 
 ### Usuario
@@ -245,7 +246,14 @@ Inicialmente, para elaboração deste documento foram discutidos todos os possí
 |||
 |--|--|
 |**Noção**|Mostra a quantidade de interação com o [perfil](#perfil);<br />São somente para perfis de [blog pessoal](#blog_pessoal)|
-|**Impacto**|É possível visualizar impressões, ou seja, número total de vezes que a foto foi visualizada;<br />É possível visualizar o alcance, ou seja, o número de [perfis](#perfil) únicos que visualizaram a [publicação](#postagem);<br /> É possível visualizar o envolvimento, ou seja, número de curtidas e comentários na [publicação](#postagem).|
+|**Impacto**|É possível visualizar impressões, ou seja, número total de vezes que a foto foi visualizada;<br />É possível visualizar o [alcance](#alcance) <br /> É possível visualizar o envolvimento, ou seja, número de curtidas e comentários na [publicação](#postagem).|
+||| 
+
+### Alcance
+|||
+|--|--|
+|**Noção**|É o número de [perfis](#perfil) únicos que visualizaram a [publicação](#postagem).|
+|**Impacto**|[Usuário](#usuario) consegue ver a quantidade de visualização em suas [publicações](#postagem) através de gráficos.|
 ||| 
 
 ### Atividade
@@ -352,4 +360,4 @@ Inicialmente, para elaboração deste documento foram discutidos todos os possí
 |||
 
 ## 5. Resultados
-Com o estudo realizado, foram identificados 41 símbolos, e a partir disso conseguimos detalhar seus significados e seus usos dentro da aplicação, tornando mais concreto e claro aquilo que pode ser um termo muito técnico ou até desconhecido.
+Com o estudo realizado, foram identificados 38 símbolos, e a partir disso conseguimos detalhar seus significados e seus usos dentro da aplicação, tornando mais concreto e claro aquilo que pode ser um termo muito técnico ou até desconhecido.
