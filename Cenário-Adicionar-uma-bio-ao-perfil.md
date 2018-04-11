@@ -1,6 +1,7 @@
 ## Adicionar uma bio ao perfil.
 
 **Objetivo:** Descrever o processo para uma bio ao perfil.  
+**Ator(es):** Usuário  
 **Contexto:** O usuário deseja adicionar uma bio ao perfil.   
 **Recurso(s):** Dispositivo que possibilite a utilização da aplicação mobile.  
 **Pré-condições:** Estar com o aplicativo aberto e ter conexão à internet.  
