@@ -238,8 +238,8 @@
 |||
 |--|--|
 |**Sinônimo**|Mensagem|
-|**Noção**|Canal de interação direta com outros [usuários](#usuario) do Instagram;<br />Local onde são organizados os chats individuais ou em grupo;Local onde o [usuário](#usuario) pode trocar mensagens, fotos e vídeos com outros [usuários](#usuario);<br />Local onde pode-se compartilhar [publicações](#postagem) visíveis no [Feed](#feed) e no [Stories](#stories) como uma mensagem;<br />Local onde é possível compartilhar [perfis](#perfil) com outros [usuários](#usuario);<br />Local onde é possível [compartilhar](#compartilhar) a [localização ](#localização) com outros [usuários](#usuario)|
-|**Impacto**|Compartilha mensagens, fotos, vídeos, [perfis](#perfil), [localização ](#localização) e [publicações](#postagem) com outros usuários|
+|**Noção**|Canal de interação direta com outros [usuários](#usuario) do Instagram;<br />Local onde são organizados os chats individuais ou em grupo;Local onde o [usuário](#usuario) pode trocar mensagens, fotos e vídeos com outros [usuários](#usuario);<br />Local onde pode-se compartilhar [publicações](#postagem) visíveis no [Feed](#feed) e no [Stories](#stories) como uma mensagem;<br />Local onde é possível compartilhar [perfis](#perfil) com outros [usuários](#usuario);<br />Local onde é possível [compartilhar](#compartilhar) a [localização ](#localizacao) com outros [usuários](#usuario)|
+|**Impacto**|Compartilha mensagens, fotos, vídeos, [perfis](#perfil), [localização ](#localizacao) e [publicações](#postagem) com outros usuários|
 |||
 
 ### Salvar
