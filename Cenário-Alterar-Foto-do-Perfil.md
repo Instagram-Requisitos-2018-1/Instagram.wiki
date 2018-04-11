@@ -13,5 +13,5 @@
 - Usuário escolhe entre “Nova foto do perfil”, “Importar do Facebook”, “Impostar do Twitter” e “Remover foto do perfil”
 - Usuário clica em “Nova foto do perfil”
 - Usuário é redirecionado para página onde pode tirar um foto para o perfil pela câmera do seu celular ou escolher da galeria
-- Depois de escolhida a foto, usuário pode [editar foto]()
+- Depois de escolhida a foto, usuário pode [editar foto](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cen%C3%A1rio-Editar-Foto-ou-V%C3%ADdeo)
 - Usuário clica em “Avançar” e sua foto do perfil é alterada
