@@ -43,7 +43,6 @@ ___
 - [Adicionar uma bio ao perfil](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cenário-Adicionar-uma-bio-ao-perfil)
 - [Alterar senha](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cenário-Alterar-senha)
 - [Alterar foto de perfil](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cenário-Alterar-foto-de-perfil)
-- [Atualizar dados pessoais no perfil](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cenário-Atualizar-dados-pessoais-no-perfil)
 - [Alterar privacidade do perfil ](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cenário-Alterar-privacidade-do-perfil)
 - [Sair do Instagram(logout) ](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cenário-Sair-do-Instagram)
 - [Apagar histórico de busca](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cenário-Apagar-histórico-de-busca)
