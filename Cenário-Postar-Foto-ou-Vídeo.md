@@ -12,9 +12,9 @@
 
 **Episódios:**
 - [Usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/L%C3%A9xicos#usuario) clica no ícone de [postagem](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Léxicos#postagem) (‘+’);
-- [Usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/L%C3%A9xicos#usuario) escolhe entre editar uma foto ou vídeo da [galeria](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Léxicos#galeria) ou [TIRAR UMA FOTO OU VÍDEO](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cen%C3%A1rio-Tirar-Foto-ou-V%C3%ADdeo);
+- [Usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/L%C3%A9xicos#usuario) escolhe entre editar uma foto ou vídeo da [galeria](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Léxicos#galeria) ou [tirar uma foto ou vídeo](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cen%C3%A1rio-Tirar-Foto-ou-V%C3%ADdeo);
 - [Usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/L%C3%A9xicos#usuario) tem a possibilidade de escolher mais de uma foto ou vídeo;
-- [Usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/L%C3%A9xicos#usuario) [EDITA FOTO OU VÍDEO](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cen%C3%A1rio-Editar-Foto-ou-V%C3%ADdeo);
+- [Usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/L%C3%A9xicos#usuario) [edita foto ou vídeo](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cen%C3%A1rio-Editar-Foto-ou-V%C3%ADdeo);
 - [Usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/L%C3%A9xicos#usuario) adiciona [legenda](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Léxicos#legenda) à foto;
 - [Usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/L%C3%A9xicos#usuario) [marca](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Léxicos#marcar) outros [usuários](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Léxicos#usuario) em sua foto ou vídeo;
 - [Usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/L%C3%A9xicos#usuario) adiciona [Localização](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Léxicos#localizacao)  relacionada à foto ou vídeo;
