@@ -72,7 +72,7 @@ Inicialmente, para elaboração deste documento foram discutidos todos os possí
 - [L29 - Marcar](#marcar)
 - [L30 - Marcação](#marcacao)
 - [L31 - Notificação](#notificacao)
-- [L32 - Instagram](#instagram)
+- [L32 - Instagram](#Instagram)
 - [L33 - Silenciar](#silenciar)
 - [L34 - Coleções](#colecoes)
 - [L35 - Atividade](#atividade)
