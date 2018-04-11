@@ -17,15 +17,15 @@
 - Não [usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Léxicos#usuario) é redirecionado a um formulário com campos de nome completo e senha
 - Não [usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Léxicos#usuario) preenche campos de forma válida e clica em avançar
 - [Instagram](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Léxicos#instagram) verifica e valida dados preenchidos e providencia um [nome de usuário]() válido (ainda não existente) para a conta.
-- Não [usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Léxicos#usuario) pode escolher entre avançar e [alterar nome de usuário]().
+- Não [usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Léxicos#usuario) pode escolher entre avançar e [alterar nome de usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cen%C3%A1rio-Alterar-Nome-de-Usu%C3%A1rio).
 - Não [usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Léxicos#usuario) clica em “Avançar”
-- Não [usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Léxicos#usuario) é redirecionado para página onde pode [encontrar amigos do facebook]() para seguir ou pular a etapa.
+- Não [usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Léxicos#usuario) é redirecionado para página onde pode [encontrar amigos do facebook](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cen%C3%A1rio-Encontrar-Amigos-do-Facebook) para seguir ou pular a etapa.
 - Não [usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Léxicos#usuario) clica em “Pular” e confirma a intenção de pular etapa
-- Não [usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Léxicos#usuario) é redirecionado para página [encontrar contatos]()
+- Não [usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Léxicos#usuario) é redirecionado para página [encontrar contatos](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cen%C3%A1rio-Encontrar-Contatos)
 - Não [usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Léxicos#usuario) clica em “Avançar”
-- Não [usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Léxicos#usuario) é redirecionado para página “Adicionar foto do perfil”, onde pode [alterar foto do perfil]() ou pular etapa
+- Não [usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Léxicos#usuario) é redirecionado para página “Adicionar foto do perfil”, onde pode [alterar foto do perfil](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cen%C3%A1rio-Alterar-Foto-do-Perfil) ou pular etapa
 - Não [usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Léxicos#usuario) clica em “Pular”
-- Não [usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Léxicos#usuario) é redirecionado para página onde pode [adicionar/alterar número de telefone]() ou pular etapa
+- Não [usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Léxicos#usuario) é redirecionado para página onde pode [adicionar/alterar número de telefone](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cen%C3%A1rio-Adicionar-Alterar-N%C3%BAmero-de-Telefone) ou pular etapa
 - Não [usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Léxicos#usuario) clica em “Pular”, para finalizar o cadastro
 - Conta no [Instagram](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Léxicos#instagram) é criada e não [usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Léxicos#usuario) passa a ser [usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Léxicos#usuario) da aplicação
 - [Usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Léxicos#usuario) é redirecionado para página inicial.
