@@ -13,7 +13,7 @@ Data|Autor(es)|Descrição|Versão
 10/04/2018|Natália Rodrigues|Refatorando cenários (contextos mobile e web)|--
 10/04/2018|Maria Luiza|Adicionando cenários: “Atualizar dados pessoais no perfil”,”Alterar privacidade do perfil”,”Sair do Instagram”,”Apagar histórico de busca”,”Excluir comentário”,”Deixar de seguir um usuário”,”Seguir Hashtag”,”Deixar de seguir hashtag”,”Enviar comentário ao Instagram”, “Relatar problema ao Instagram”, “Remover marcação”, “Ver fotos marcadas”, “Arquivar fotos ou vídeos”, “Ver fotos ou vídeos arquivados”, “Ver local original de foto ou vídeos arquivados”|--
 10/04/2018|Natália Rodrigues|Adicionando cenários “Encontrar Pessoas”, “Conectar ao Facebook”, “Conectar Contatos”, “Encontrar Amigos do Facebook”, “Encontrar Contatos”, “Editar Perfil”, “Adicionar Foto do Perfil”, “Alterar Nome de Usuário” e “Adicionar Número de Telefone”|--
-10/04/2018|Gabriela Moraes|Adicionando cenários|--
+10/04/2018|Gabriela Moraes|Adicionando cenários: "Iniciar Live", "Salvar Live na galeria", "Compartilhar Live nos stories", "Descartar Live", "Visualizar Live", "Comentar em uma Live", "Curtir uma Live", "Iniciar uma Live com um amigo", "Remover amigo da Live em conjunto", "Solicitar participação na Live de um amigo" e "Desativar notificação de início de uma Live"|--
 11/04/2018|Lucas Penido|Inserindo Introdução, propósito, escopo, objetivos, metodologia, resultados e conclusões|--
 
 
