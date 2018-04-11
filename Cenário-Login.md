@@ -4,9 +4,9 @@
 
 **Atore(s):** [Usuário.](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/L%C3%A9xicos#usuario)
 
-**Recurso(s):** Dispositivo que possibilite a utilização da aplicação mobile ou web, conexão com a internet.
+**Recurso(s):** Dispositivo que possibilite a utilização da aplicação mobile, conexão com a internet.
 
-**Pré-condições:** O [usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Léxicos#usuario) precisa ter conexão com a internet, ter acesso à plataforma mobile/web do [Instagram](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Léxicos#instagram) e estar cadastrado no sistema.
+**Pré-condições:** O [usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Léxicos#usuario) precisa ter conexão com a internet, ter acesso à plataforma mobile do [Instagram](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Léxicos#instagram) e estar cadastrado no sistema.
 
 **Pós-condições:** O [usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Léxicos#usuario) estará logado no sistema.
 
