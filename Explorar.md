@@ -1,6 +1,6 @@
 ## Explorar
 
-**Objetivo:** Descrever o processo realizado pelo [usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/L%C3%A9xicos#usuario)ao explorar no [Instagram](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Léxicos#instagram) 
+**Objetivo:** Descrever o processo realizado pelo [usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/L%C3%A9xicos#usuario) ao explorar no [Instagram](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Léxicos#instagram) 
 
 **Atore(s):** [Usuários](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/L%C3%A9xicos#usuario) .
 
