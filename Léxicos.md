@@ -28,13 +28,13 @@
 
 ## 1. Introdução
 ### 1.1 Propósito
-O documento presente tem a finalidade de apresentar e estabelecer uma visão ampla sobre os léxicos existentes no aplicativo Instagram.
+O propósito pretendido com a produção deste artefato é aplicar modelagem de requisitos. Um modelo facilita a simplificação de sistemas mais complexos e nos auxiliam a enxergar de forma abrangente as visões abstratas do RichPicture ou, até mesmo, de técnicas mais complexas como os Modelos de Argumentação e as técnicas de Elicitação de Requisitos.
 
 ### 1.2 Escopo
 O presente documento indica os léxicos existentes no Instagram, de forma a apresentar sinônimos, noções e impactos sobre aplicação. 
 
 ## 2. Objetivos
-O objetivo pretendido com a produção deste artefato é aplicar modelagem de requisitos que sejam capazes de representar características ou comportamentos do software estudado por meio da implementação de léxicos, técnica que procura descrever os símbolos de uma linguagem.
+Léxicos são palavras ou frases de termos inseridos em um determinado domínio, o Instagram, divididos em 3 tipos: verbo, objeto e estado. Tem o objetivo de expressar a linguagem do domínio levando em consideração o seu contexto.   
 
 ## 3. Metodologia
 Inicialmente, para elaboração deste documento foram discutidos todos os possíveis léxicos dispostos na aplicação que poderíamos estudar e modelar, em seguida nos dividimos para a realização dos mesmos de modo que todos fossem apresentados da forma mais clara possível.
@@ -352,4 +352,4 @@ Inicialmente, para elaboração deste documento foram discutidos todos os possí
 |||
 
 ## 5. Resultados
-Com o estudo realizado, foram identificados 41 símbolos, e a partir disso nós detalhamos seus significados e seus usos dentro da aplicação, tornando mais concreto e claro aquilo que pode ser um termo muito técnico ou até desconhecido.
+Com o estudo realizado, foram identificados 41 símbolos, e a partir disso conseguimos detalhar seus significados e seus usos dentro da aplicação, tornando mais concreto e claro aquilo que pode ser um termo muito técnico ou até desconhecido.
