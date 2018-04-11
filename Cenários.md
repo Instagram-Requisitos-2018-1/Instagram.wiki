@@ -41,6 +41,12 @@
 - [Deixar de seguir Hashtag](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cenário-Deixar-de-seguir-Hashtag)
 - [Enviar comentário ao Instagram](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cenário-Enviar-comentário-ao-Instagram)
 - [Relatar problema ao Instagram](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cenário-Relatar-problema-ao-Instagram)
+- [Remover marcação]()
+- []()
+- []()
+- []()
+- []()
+- []()
 
 ---
 # Histórico de Versões
