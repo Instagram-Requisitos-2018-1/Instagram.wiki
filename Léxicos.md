@@ -36,7 +36,6 @@
 - [Perfil Privado](#perfil_privado)
 - [Perfil Público](#perfil_publico)
 - [Direct](#direct)
-- [Localização](#localizacao)
 - [Hashtag](#hashtag) 
 - [Galeria](#galeria)
 - [Perfil Oficial](#perfil_oficial)
@@ -51,6 +50,9 @@
 - [Marcação](#marcacao)
 - [Notificação](#notificacao)
 - [Instagram](#instagram)
+- [Silenciar](#silenciar)
+- [Coleções](#colecoes)
+- [Localização](#localizacao)
 
 ### Usuario
 |||
@@ -238,8 +240,8 @@
 |||
 |--|--|
 |**Sinônimo**|Mensagem|
-|**Noção**|Canal de interação direta com outros [usuários](#usuario) do Instagram;<br />Local onde são organizados os chats individuais ou em grupo;Local onde o [usuário](#usuario) pode trocar mensagens, fotos e vídeos com outros [usuários](#usuario);<br />Local onde pode-se compartilhar [publicações](#postagem) visíveis no [Feed](#feed) e no [Stories](#stories) como uma mensagem;<br />Local onde é possível compartilhar [perfis](#perfil) com outros [usuários](#usuario);<br />Local onde é possível [compartilhar](#compartilhar) a [localização ](#localizacao) com outros [usuários](#usuario)|
-|**Impacto**|Compartilha mensagens, fotos, vídeos, [perfis](#perfil), [localização ](#localizacao) e [publicações](#postagem) com outros usuários|
+|**Noção**|Canal de interação direta com outros [usuários](#usuario) do Instagram;<br />Local onde são organizados os chats individuais ou em grupo;Local onde o [usuário](#usuario) pode trocar mensagens, fotos e vídeos com outros [usuários](#usuario);<br />Local onde pode-se compartilhar [publicações](#postagem) visíveis no [Feed](#feed) e no [Stories](#stories) como uma mensagem;<br />Local onde é possível compartilhar [perfis](#perfil) com outros [usuários](#usuario);<br />Local onde é possível [compartilhar](#compartilhar) a [localização](#localizacao) com outros [usuários](#usuario)|
+|**Impacto**|Compartilha mensagens, fotos, vídeos, [perfis](#perfil), [localização](#localizacao) e [publicações](#postagem) com outros usuários|
 |||
 
 ### Salvar
@@ -304,10 +306,10 @@
 |--|--|
 |**Sinônimo**|Omitir|
 |**Noção**|Ação realizada pelo [usuário](#usuario);<br />Ato no qual o [usuário](#usuario) decide deixar de ver os [stories](#stories) de outros [usuários](#usuario) sem deixar de [seguir](#seguir).|
-|**Impacto**|Os [stories](#stories) publicados pelos [usuários](#usuario)silenciados não aparecem mais para o [usuário](#usuario) que os silenciou.|
+|**Impacto**|Os [stories](#stories) publicados pelos [usuários](#usuario) silenciados não aparecem mais para o [usuário](#usuario) que os silenciou.|
 |||
 
-### Coleções
+### Colecoes
 |||
 |--|--|
 |**Sinônimo**|Coleção|
@@ -315,10 +317,10 @@
 |**Impacto**|Há necessidade de que se tenham [publicações](#postagem) salvas para colocá-las nas coleções;<br />É possível renomear, editar ou excluir coleções.|
 |||
 
-### Localização
+### Localizacao
 |||
 |--|--|
 |**Sinônimo**|Localizações|
 |**Noção**|Posição geográfica ou ponto de interesse que pode ser colocado nas [publicações](#postagem).|
-|**Impacto**|Um [usuário](#usuario)  pode adicionar uma localização nas [postagens](#postagem) que ele [publicar](#postar) publicar;<br />Os [stories](#stories) também podem ter marcadores com uma localização colocada pelo [usuário](#usuario).|
+|**Impacto**|Um [usuário](#usuario) pode adicionar uma localização nas [postagens](#postagem) que ele [publicar](#postar) publicar;<br />Os [stories](#stories) também podem ter marcadores com uma localização colocada pelo [usuário](#usuario).|
 |||
