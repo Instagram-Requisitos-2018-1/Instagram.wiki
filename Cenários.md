@@ -27,7 +27,7 @@ ___
 - [Mandar Direct](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cen%C3%A1rio-Mandar-Direct)
 - [Realizar transmissão ao vivo](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cen%C3%A1rio-Realizar-Transmiss%C3%A3o-ao-Vivo)
 - [Criar grupo no Direct](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cenário-Criar-grupo-no-Direct)
-- [Responder Sotry](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cenário-Responder-Story)
+- [Responder Story](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cenário-Responder-Story)
 - [Verificar quem visualizou o story](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cenário-Verificar-quem-visualizou-o-story)
 - [Deletar um story](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cenário-Deletar-um-story)
 - [Compartilhar story como postagem](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cenário-Compartilhar-story-como-postagem)
