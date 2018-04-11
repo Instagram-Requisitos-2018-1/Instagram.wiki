@@ -1,4 +1,4 @@
-### Histórico
+## Histórico
 
 |Data|Nome|Comentaŕio|
 |--|--|--|
@@ -15,8 +15,31 @@
 |10/04/2018|Kamilla Costa|Adicionando léxicos: stalkear, bio, curtidas|
 |10/04/2018|Maria Luiza|Adicionando léxicos: marcar, marcação, notificação e Instagram|
 |11/04/2018|Lucas Lermen|Adicionando léxicos: Silenciar, coleções, localização|
+|11/04/2018|Lucas Penido|Inserindo Introdução, propósito, escopo, objetivos, metodologia e resultados|
 
-### Índice
+# Sumário
+1. [Introdução](#1-introdução)  
+1.1. [Propósito](#11-propósito)  
+1.2. [Escopo](#12-escopo)  
+2. [Objetivos](#2-objetivos)  
+3. [Metodologia](#3-metodologia)  
+4. [Léxicos](#4-léxicos)  
+5. [Resultados](#5-resultados)  
+
+## 1. Introdução
+### 1.1 Propósito
+O documento presente tem a finalidade de apresentar e estabelecer uma visão ampla sobre os léxicos existentes no aplicativo Instagram.
+
+### 1.2 Escopo
+O presente documento indica os léxicos existentes no Instagram, de forma a apresentar sinônimos, noções e impactos sobre aplicação. 
+
+## 2. Objetivos
+O objetivo pretendido com a produção deste artefato é aplicar modelagem de requisitos que sejam capazes de representar características ou comportamentos do software estudado por meio da implementação de léxicos, técnica que procura descrever os símbolos de uma linguagem.
+
+## 3. Metodologia
+Inicialmente, para elaboração deste documento foram discutidos todos os possíveis léxicos dispostos na aplicação que poderíamos estudar e modelar, em seguida nos dividimos para a realização dos mesmos de modo que todos fossem apresentados da forma mais clara possível.
+
+## 4. Léxicos
 
 - [Usuario](#usuario)
 - [Postar](#postar)
@@ -324,3 +347,6 @@
 |**Noção**|Posição geográfica ou ponto de interesse que pode ser colocado nas [publicações](#postagem).|
 |**Impacto**|Um [usuário](#usuario) pode adicionar uma localização nas [postagens](#postagem) que ele [publicar](#postar) publicar;<br />Os [stories](#stories) também podem ter marcadores com uma localização colocada pelo [usuário](#usuario).|
 |||
+
+## 5. Resultados
+Com o estudo realizado, foram identificados 41 símbolos, e a partir disso nós detalhamos seus significados e seus usos dentro da aplicação, tornando mais concreto e claro aquilo que pode ser um termo muito técnico ou até desconhecido.
