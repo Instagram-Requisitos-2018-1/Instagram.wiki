@@ -75,7 +75,10 @@ Inicialmente, para elaboração deste documento foram discutidos todos os possí
 - [L32 - Instagram](#instagram)
 - [L33 - Silenciar](#silenciar)
 - [L34 - Coleções](#colecoes)
-- [L35 - Localização](#localizacao)
+- [L35 - Atividade](#atividade)
+- [L36 - Stalkear](#stalkear)
+- [L37 - Localização](#localizacao)
+
 
 ### Usuario
 |||
