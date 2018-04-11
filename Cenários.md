@@ -4,10 +4,18 @@ Data|Autor(es)|Descrição|Versão
 -|-|-|-
 07/04/2018|Andrew Lucas|Adicionado cenário “Editar foto ou vídeo”|--
 08/04/2018|Maria Luiza| Cenário "Postar foto ou vídeo", "Interação com Publicações" e "Tirar Foto ou Vídeo"|--
+08/04/2018|Kamilla Costa|Adicionando cenários: “Explorar”, “Pesquisar”, “Comentar”.|--
 08/04/2018|Natália Rodrigues|Adicionando cenários “Salvar”, “Cadastro”, “Explorar”, “Pesquisa”, “Postar Stories”, “Realizar Transmissão ao Vivo”|--
 08/04/2018|Gabriela Moraes|Adicionando cenário “Curtir” e "Compartilhar"|--
 08/04/2018|Natália Rodrigues|Refatorando cenários|1.0
+10/04/2018|Andrew Lucas|Adicionado Cenários: criar grupo no direct, responder story, verificar quem visualizou o story, Deletar Story, Compartilhar story como postagem, Salvar story no dispositivo antes de postar, Salvar story postado no dispositivo, Compartilhar um Story no Direct, Compartilhar o Story no Facebook, Reportar story e Enviar foto ou vídeo que desaparece|--
+10/04/2018|Kamilla Costa|Adicionado Cenários: adicionar story aos destaques, seguir outro usuário,Visualizar stories, adicionar uma bio ao perfil, alterar senha, alterar foto de perfil.|--
+10/04/2018|Natália Rodrigues|Refatorando cenários (contextos mobile e web)|--
+10/04/2018|Maria Luiza|Adicionando cenários: “Atualizar dados pessoais no perfil”,”Alterar privacidade do perfil”,”Sair do Instagram”,”Apagar histórico de busca”,”Excluir comentário”,”Deixar de seguir um usuário”,”Seguir Hashtag”,”Deixar de seguir hashtag”,”Enviar comentário ao Instagram”, “Relatar problema ao Instagram”, “Remover marcação”, “Ver fotos marcadas”, “Arquivar fotos ou vídeos”, “Ver fotos ou vídeos arquivados”, “Ver local original de foto ou vídeos arquivados”|--
+10/04/2018|Natália Rodrigues|Adicionando cenários “Encontrar Pessoas”, “Conectar ao Facebook”, “Conectar Contatos”, “Encontrar Amigos do Facebook”, “Encontrar Contatos”, “Editar Perfil”, “Adicionar Foto do Perfil”, “Alterar Nome de Usuário” e “Adicionar Número de Telefone”|--
+10/04/2018|Gabriela Moraes|Adicionando cenários|--
 ___
+
 
 # Cenários
 
