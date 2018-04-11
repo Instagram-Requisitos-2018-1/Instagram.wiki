@@ -16,6 +16,7 @@
 |10/04/2018|Maria Luiza|Adicionando léxicos: marcar, marcação, notificação e Instagram|
 |11/04/2018|Lucas Lermen|Adicionando léxicos: Silenciar, coleções, localização|
 |11/04/2018|Lucas Penido|Inserindo Introdução, propósito, escopo, objetivos, metodologia e resultados|
+|11/04/2018|Maria Luiza|Adicionando léxico: alcance|
 
 # Sumário
 1. [Introdução](#1-introdução)  
