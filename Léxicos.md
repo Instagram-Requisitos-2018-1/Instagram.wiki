@@ -8,7 +8,7 @@
 |08/04/2018|Lucas Lermen|Adicionando léxicos: feed, lives|
 |08/04/2018|Kamilla Costa|Adicionando léxicos: filtro, explorar, curtir, comentar, compartilhar|
 |08/04/2018|Maria Luiza|Adicionando léxicos: hashtag, galeria, perfil, perfil público, perfil privado, perfil oficial, blog pessoal e estatísticas|
-|08/04/2018|Kamilla Costa|Adicionando léxicos: legenda, bloquear, atividade|
+|08/04/2018|Kamilla Costa|Adicionando léxicos: legenda, atividade|
 |08/04/2018|Gabriela Moraes|Adicionando léxicos: efeitos, reportar|
 |08/04/2018|Lucas Lermen|Retirando léxico repetido de legenda e adicionando um link para ele|
 |08/04/2018|Lucas Penido| Adicionando léxicos: Direct, Salvar|
@@ -17,6 +17,7 @@
 |11/04/2018|Lucas Lermen|Adicionando léxicos: Silenciar, coleções, localização|
 |11/04/2018|Lucas Penido|Inserindo Introdução, propósito, escopo, objetivos, metodologia e resultados|
 |11/04/2018|Maria Luiza|Adicionando léxico: alcance|
+|11/04/2018|Lucas Penido|Adicionando léxico: bloquear|
 
 # Sumário
 1. [Introdução](#1-introdução)  
@@ -80,7 +81,7 @@ Inicialmente, para elaboração deste documento foram discutidos todos os possí
 - [L36 - Stalkear](#stalkear)
 - [L37 - Localização](#localizacao)
 - [L38 - Alcance](#alcance)
-
+- [L39 - Bloquear](#bloquear)
 
 ### Usuario
 |||
@@ -358,6 +359,13 @@ Inicialmente, para elaboração deste documento foram discutidos todos os possí
 |**Sinônimo**|Localizações|
 |**Noção**|Posição geográfica ou ponto de interesse que pode ser colocado nas [publicações](#postagem).|
 |**Impacto**|Um [usuário](#usuario) pode adicionar uma localização nas [postagens](#postagem) que ele [publicar](#postar) publicar;<br />Os [stories](#stories) também podem ter marcadores com uma localização colocada pelo [usuário](#usuario).|
+|||
+
+### Bloquear
+|||
+|--|--|
+|**Noção**|Impedir o acesso de determinados [usuários](#usuario) a informações e [postagens](#postagem) do usuário que realiza a ação.|
+|**Impacto**|O [usuário](#usuario) que recebe a ação fica impedido de ver [publicações](#postagem) assim como também de interagir com elas;<br />O [perfil](#perfil) do [usuário](#usuario) que realizou a ação fica como inexistente ao [usuário](#usuario) que recebeu a ação.|
 |||
 
 ## 5. Resultados
