@@ -14,6 +14,7 @@
 |08/04/2018|Lucas Penido| Adicionando léxicos: Direct, Salvar|
 |10/04/2018|Kamilla Costa|Adicionando léxicos: stalkear, bio, curtidas|
 |10/04/2018|Maria Luiza|Adicionando léxicos: marcar, marcação, notificação e Instagram|
+|11/04/2018|Lucas Lermen|Adicionando léxicos: Silenciar, coleções, localização|
 
 ### Índice
 
@@ -237,8 +238,8 @@
 |||
 |--|--|
 |**Sinônimo**|Mensagem|
-|**Noção**|Canal de interação direta com outros [usuários](#usuario) do Instagram;<br />Local onde são organizados os chats individuais ou em grupo;Local onde o [usuário](#usuario) pode trocar mensagens, fotos e vídeos com outros [usuários](#usuario);<br />Local onde pode-se compartilhar [publicações](#postagem) visíveis no [Feed](#feed) e no [Stories](#stories) como uma mensagem;<br />Local onde é possível compartilhar [perfis](#perfil) com outros [usuários](#usuario);<br />Local onde é possível [compartilhar](#compartilhar) a localização com outros [usuários](#usuario)|
-|**Impacto**|Compartilha mensagens, fotos, vídeos, [perfis](#perfil), localização e [publicações](#postagem) com outros usuários|
+|**Noção**|Canal de interação direta com outros [usuários](#usuario) do Instagram;<br />Local onde são organizados os chats individuais ou em grupo;Local onde o [usuário](#usuario) pode trocar mensagens, fotos e vídeos com outros [usuários](#usuario);<br />Local onde pode-se compartilhar [publicações](#postagem) visíveis no [Feed](#feed) e no [Stories](#stories) como uma mensagem;<br />Local onde é possível compartilhar [perfis](#perfil) com outros [usuários](#usuario);<br />Local onde é possível [compartilhar](#compartilhar) a [localização ](#localização) com outros [usuários](#usuario)|
+|**Impacto**|Compartilha mensagens, fotos, vídeos, [perfis](#perfil), [localização ](#localização) e [publicações](#postagem) com outros usuários|
 |||
 
 ### Salvar
@@ -296,4 +297,28 @@
 |**Sinônimo**|Insta|
 |**Noção**|Aplicativo disponibilizado para a plataforma web ou mobile classificado como rede social, o qual seus [usuários](#usuario) trocam fotos, vídeos e [mensagens](#direct) de maneiras diferentes;<br />Aplicativo de interação de [publicações](#postagem) e com outros [usuários](#usuario).|
 |**Impacto**|Através do Instagram há a possibilidade de [curtir](#curtir), [comentar](#comentar), [compartilhar](#compartilhar) e [salvar](#salvar) [postagens](#postagem) visualizadas pelos [usuários](#usuario);<br />Há a necessidade de um cadastro prévio para que o [usuário](#usuario) tenha acesso ao aplicativo;<br />Através do Instagram há a possibilidade de interagir com outros [usuários](#usuario), podendo [seguir](#seguir) e ser seguido por eles, além de trocar [mensagens](#direct);<br />Na página inicial, o [usuário](#usuario) poderá visualizar as [postagem](#postagem) e [stories](#stories) das pessoas que segue de acordo com o momento em que elas foram anexadas.|
+|||
+
+### Silenciar
+|||
+|--|--|
+|**Sinônimo**|Omitir|
+|**Noção**|Ação realizada pelo [usuário](#usuario);<br />Ato no qual o [usuário](#usuario) decide deixar de ver os [stories](#stories) de outros [usuários](#usuario) sem deixar de [seguir](#seguir).|
+|**Impacto**|Os [stories](#stories) publicados pelos [usuários](#usuario)silenciados não aparecem mais para o [usuário](#usuario) que os silenciou.|
+|||
+
+### Coleções
+|||
+|--|--|
+|**Sinônimo**|Coleção|
+|**Noção**|Local onde um [usuário](#usuario) pode armazenar um grupo de [postagens](#postagem) após ele [salvar](#salvar).|
+|**Impacto**|Há necessidade de que se tenham [publicações](#postagem) salvas para colocá-las nas coleções;<br />É possível renomear, editar ou excluir coleções.|
+|||
+
+### Localização
+|||
+|--|--|
+|**Sinônimo**|Localizações|
+|**Noção**|Posição geográfica ou ponto de interesse que pode ser colocado nas [publicações](#postagem).|
+|**Impacto**|Um [usuário](#usuario)  pode adicionar uma localização nas [postagens](#postagem) que ele [publicar](#postar) publicar;<br />Os [stories](#stories) também podem ter marcadores com uma localização colocada pelo [usuário](#usuario).|
 |||
