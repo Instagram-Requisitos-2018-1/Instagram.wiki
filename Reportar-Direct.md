@@ -1,4 +1,4 @@
-##  Visualizar os participantes de uma conversa no Direct
+##  Reportar Direct
 
 **Objetivo:** Descrever a ação de [reportar](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Léxicos#reportar) uma mensagem Direct [Direct](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Léxicos#direct).<br />
 **Ator(es):** [Usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Léxicos#usuario).  
