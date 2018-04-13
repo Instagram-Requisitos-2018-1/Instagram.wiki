@@ -2,19 +2,20 @@
 
 Data|Autor(es)|Descrição|Versão
 -|-|-|-
-07/04/2018|Andrew Lucas|Adicionado cenário “Editar foto ou vídeo”|--
-08/04/2018|Maria Luiza| Cenário "Postar foto ou vídeo", "Interação com Publicações" e "Tirar Foto ou Vídeo"|--
-08/04/2018|Kamilla Costa|Adicionando cenários: “Explorar”, “Pesquisar”, “Comentar”.|--
+07/04/2018|Andrew Lucas|<p align="justify">Adicionado cenário “Editar foto ou vídeo”|--
+08/04/2018|Maria Luiza|<p align="justify">Cenário "Postar foto ou vídeo", "Interação com Publicações" e "Tirar Foto ou Vídeo"|--
+08/04/2018|Kamilla Costa|<p align="justify">Adicionando cenários: “Explorar”, “Pesquisar”, “Comentar”.|--
 08/04/2018|Natália Rodrigues|Adicionando cenários “Salvar”, “Cadastro”, “Explorar”, “Pesquisa”, “Postar Stories”, “Realizar Transmissão ao Vivo”|--
-08/04/2018|Gabriela Moraes|Adicionando cenário “Curtir” e "Compartilhar"|--
+08/04/2018|Gabriela Moraes|<p align="justify">Adicionando cenário “Curtir” e "Compartilhar"|--
 08/04/2018|Natália Rodrigues|Refatorando cenários|1.0
-10/04/2018|Andrew Lucas|Adicionado Cenários: criar grupo no direct, responder story, verificar quem visualizou o story, Deletar Story, Compartilhar story como postagem, Salvar story no dispositivo antes de postar, Salvar story postado no dispositivo, Compartilhar um Story no Direct, Compartilhar o Story no Facebook, Reportar story e Enviar foto ou vídeo que desaparece|--
-10/04/2018|Kamilla Costa|Adicionado Cenários: adicionar story aos destaques, seguir outro usuário,Visualizar stories, adicionar uma bio ao perfil, alterar senha, alterar foto de perfil.|--
+10/04/2018|Andrew Lucas|<p align="justify">Adicionado Cenários: criar grupo no direct, responder story, verificar quem visualizou o story, Deletar Story, Compartilhar story como postagem, Salvar story no dispositivo antes de postar, Salvar story postado no dispositivo, Compartilhar um Story no Direct, Compartilhar o Story no Facebook, Reportar story e Enviar foto ou vídeo que desaparece|--
+10/04/2018|Kamilla Costa|<p align="justify">Adicionado Cenários: adicionar story aos destaques, seguir outro usuário,Visualizar stories, adicionar uma bio ao perfil, alterar senha, alterar foto de perfil.|--
 10/04/2018|Natália Rodrigues|Refatorando cenários (contextos mobile e web)|--
-10/04/2018|Maria Luiza|Adicionando cenários: “Atualizar dados pessoais no perfil”,”Alterar privacidade do perfil”,”Sair do Instagram”,”Apagar histórico de busca”,”Excluir comentário”,”Deixar de seguir um usuário”,”Seguir Hashtag”,”Deixar de seguir hashtag”,”Enviar comentário ao Instagram”, “Relatar problema ao Instagram”, “Remover marcação”, “Ver fotos marcadas”, “Arquivar fotos ou vídeos”, “Ver fotos ou vídeos arquivados”, “Ver local original de foto ou vídeos arquivados”|--
-10/04/2018|Natália Rodrigues|Adicionando cenários “Encontrar Pessoas”, “Conectar ao Facebook”, “Conectar Contatos”, “Encontrar Amigos do Facebook”, “Encontrar Contatos”, “Editar Perfil”, “Adicionar Foto do Perfil”, “Alterar Nome de Usuário” e “Adicionar Número de Telefone”|--
-10/04/2018|Gabriela Moraes|Adicionando cenários: "Iniciar Live", "Salvar Live na galeria", "Compartilhar Live nos stories", "Descartar Live", "Visualizar Live", "Comentar em uma Live", "Curtir uma Live", "Iniciar uma Live com um amigo", "Remover amigo da Live em conjunto", "Solicitar participação na Live de um amigo" e "Desativar notificação de início de uma Live"|--
-11/04/2018|Lucas Penido|Inserindo Introdução, propósito, escopo, objetivos, metodologia, resultados e conclusões|--
+10/04/2018|Maria Luiza|<p align="justify">Adicionando cenários: “Atualizar dados pessoais no perfil”,”Alterar privacidade do perfil”,”Sair do Instagram”,”Apagar histórico de busca”,”Excluir comentário”,”Deixar de seguir um usuário”,”Seguir Hashtag”,”Deixar de seguir hashtag”,”Enviar comentário ao Instagram”, “Relatar problema ao Instagram”, “Remover marcação”, “Ver fotos marcadas”, “Arquivar fotos ou vídeos”, “Ver fotos ou vídeos arquivados”, “Ver local original de foto ou vídeos arquivados”|--
+10/04/2018|Natália Rodrigues|<p align="justify">Adicionando cenários “Encontrar Pessoas”, “Conectar ao Facebook”, “Conectar Contatos”, “Encontrar Amigos do Facebook”, “Encontrar Contatos”, “Editar Perfil”, “Adicionar Foto do Perfil”, “Alterar Nome de Usuário” e “Adicionar Número de Telefone”|--
+10/04/2018|Gabriela Moraes|<p align="justify">Adicionando cenários: "Iniciar Live", "Salvar Live na galeria", "Compartilhar Live nos stories", "Descartar Live", "Visualizar Live", "Comentar em uma Live", "Curtir uma Live", "Iniciar uma Live com um amigo", "Remover amigo da Live em conjunto", "Solicitar participação na Live de um amigo" e "Desativar notificação de início de uma Live"|--
+11/04/2018|Lucas Penido|<p align="justify">Inserindo Introdução, propósito, escopo, objetivos, metodologia, resultados e conclusões|--
+13/04/2018|Lucas Lermen|<p align="justify">Adicionando cenários: “Silenciar Direct”, “Enviar imagem ou vídeo no Direct ”, “Ver se a mensagem no Direct foi visualizada”, “Visualizar os participantes de uma conversa no Direct”, “Reportar Direct”, “Visualizar notificação de stories no Direct”|--
 
 
 # Sumário
@@ -29,16 +30,16 @@ Data|Autor(es)|Descrição|Versão
 
 ## 1. Introdução
 ### 1.1. Propósito
-O documento presente tem a finalidade de apresentar e estabelecer uma visão ampla sobre os cenários existentes no aplicativo Instagram.
+<p align="justify">O documento presente tem a finalidade de apresentar e estabelecer uma visão ampla sobre os cenários existentes no aplicativo Instagram.
 
 ### 1.2. Escopo
-O presente documento indica os cenários existentes no Instagram, de forma a apresentar de maneira detalhada o objetivo, atores, recursos, pré-condições, pós-condições e os episódios ou seja o fluxo de uso da aplicação. 
+<p align="justify">O presente documento indica os cenários existentes no Instagram, de forma a apresentar de maneira detalhada o objetivo, atores, recursos, pré-condições, pós-condições e os episódios ou seja o fluxo de uso da aplicação. 
 
 ## 2. Objetivos
-O objetivo pretendido com a produção deste artefato é aplicar modelagem de requisitos que sejam capazes de representar características ou comportamentos do software estudado por meio da implementação de cenários, utilizados para elicitar a parte comportamental, sua dinâmica e seu fluxo.
+<p align="justify">O objetivo pretendido com a produção deste artefato é aplicar modelagem de requisitos que sejam capazes de representar características ou comportamentos do software estudado por meio da implementação de cenários, utilizados para elicitar a parte comportamental, sua dinâmica e seu fluxo.
 
 ## 3. Metodologia
-Inicialmente, para elaboração deste documento foram discutidos todos os possíveis cenários dispostos na aplicação que poderíamos estudar e modelar, em seguida nos dividimos para a realização dos mesmos de modo que todos fossem apresentados da forma mais clara possível.
+<p align="justify">Inicialmente, para elaboração deste documento foram discutidos todos os possíveis cenários dispostos na aplicação que poderíamos estudar e modelar, em seguida nos dividimos para a realização dos mesmos de modo que todos fossem apresentados da forma mais clara possível.
 
 ## 4. Cenários Mobile
 
@@ -109,9 +110,14 @@ Inicialmente, para elaboração deste documento foram discutidos todos os possí
 - [C065 - Solicitar participação na Live de um amigo](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cenário-Solicitar-participação-na-Live-de-um-amigo)
 - [C066 - Desativar notificação de início de uma Live](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cenário-Desativar-notificação-de-início-de-uma-Live)
 - [C067 - Silenciar Direct](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cen%C3%A1rio-Silenciar-Direct)
+- [C068 - Ver se a mensagem no Direct foi visualizada](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Ver-se-a-mensagem-no-Direct-foi-visualizada)
+- [C069 - Enviar imagem ou vídeo no Direct](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cen%C3%A1rio-Enviar-imagem-ou-v%C3%ADdeo-no-Direct)
+- [C070 - Reportar Direct](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cen%C3%A1rio-Reportar-Direct)
+- [C071 - Visualizar os participantes de uma conversa no Direct](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cen%C3%A1rio-Visualizar-os-participantes-de-uma-conversa-no-Direct)
+- [C072 - Visualizar notificação de stories no Direct](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cen%C3%A1rio-Visualizar-notifica%C3%A7%C3%A3o-de-stories-no-Direct)
 
 ## 5. Resultados
-Com a análise feita, foram descritos 57 cenários, fazendo com que as interações feitas entre os ambientes e o sistema fosse bem compreendida.
+<p align="justify">Com a análise feita, foram descritos 57 cenários, fazendo com que as interações feitas entre os ambientes e o sistema fosse bem compreendida.
 
 ## 6. Conclusão
-Ao decorrer da análise dos cenários foi possível elicitar a parte comportamental do software, sua dinâmica e seu fluxo. 
+<p align="justify">Ao decorrer da análise dos cenários foi possível elicitar a parte comportamental do software, sua dinâmica e seu fluxo. 
