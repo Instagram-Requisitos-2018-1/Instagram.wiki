@@ -108,6 +108,7 @@ Inicialmente, para elaboração deste documento foram discutidos todos os possí
 - [C064 - Remover amigo da Live em conjunto ](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cenário-Remover-amigo-da-Live-em-conjunto)
 - [C065 - Solicitar participação na Live de um amigo](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cenário-Solicitar-participação-na-Live-de-um-amigo)
 - [C066 - Desativar notificação de início de uma Live](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cenário-Desativar-notificação-de-início-de-uma-Live)
+- [C067 - Silenciar Direct](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cen%C3%A1rio-Silenciar-Direct)
 
 ## 5. Resultados
 Com a análise feita, foram descritos 57 cenários, fazendo com que as interações feitas entre os ambientes e o sistema fosse bem compreendida.
