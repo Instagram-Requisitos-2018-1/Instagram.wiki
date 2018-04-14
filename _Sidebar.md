@@ -12,7 +12,7 @@
 #### Módulo 4 - Modelagem
 - [Cenários](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cenários)
 - [Léxicos](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Léxicos)
-- [Diagramas de Casos de Uso]()
+- [Especificações de Casos de Uso]()
 #### Módulo 5 - Análise
 
 #### Módulo 6 - Pós-Rastreabilidade
