@@ -35,7 +35,7 @@
 |**Atores**|Usuário|
 |**Pré-condições**|O usuário deve estar logado na aplicação e ter conexão com a internet|
 |**Pós-condições**|O usuário deverá ter um stories publicado|
-|**Fluxo principal**|O usuário captura uma foto/vídeo [UC03]<br>O usuário clica em “Sua história”  no canto inferior esquerdo da página<br>Stories é publicado [FE01]|
+|**Fluxo principal**|1. O usuário captura uma foto/vídeo [UC03]<br>2. O usuário clica em “Sua história”  no canto inferior esquerdo da página<br>3. Stories é publicado [FE01]|
 |**Fluxo de exceção**|**FE01 - Conexão com a Internet**<br>Se não houver conexão com a internet, o sistema deverá mostrar uma mensagem de erro|
 
 ## UC02 - Enviar Stories
@@ -45,8 +45,7 @@
 |**Atores**|Usuário|
 |**Pré-condições**|O usuário deve estar logado na aplicação|
 |**Pós-condições**|O usuário deverá ter enviado um stories a outro(s) usuário(s)|
-|**Fluxo principal**|1. O usuário captura uma foto/vídeo [UC03]<br>2. O usuário clica em “Enviar para” no canto inferior direito da página<br>3. O usuário seleciona para quem ele deseja enviar o stories [FA01][FA02]<br>
-4. O usuário clica em “Concluir” [FE01]<br>5. Stories é enviado|
+|**Fluxo principal**|1. O usuário captura uma foto/vídeo [UC03]<br>2. O usuário clica em “Enviar para” no canto inferior direito da página<br>3. O usuário seleciona para quem ele deseja enviar o stories [FA01][FA02]<br>4. O usuário clica em “Concluir” [FE01]<br>5. Stories é enviado|
 
 
 ## UC03 - Capturar Foto/Vídeo
@@ -57,7 +56,7 @@
 |**Pré-condições**|O usuário deve estar logado na aplicação|
 |**Pós-condições**|O usuário deve ter capturado uma foto/vídeo|
 |**Fluxo principal**|1. O usuário entra na página de captura de foto/vídeo para stories<br>2. Usuário captura uma foto/vídeo [FA01][FA02][FA04]<br>3. Foto/vídeo capturado fica disponível para usuário [FA03][FA04]|
-|**Fluxos Alternativos**|<b>FA01 - Selecionar Foto/Vídeo da Galeria [UC04]<br>FA02 - Tirar Foto/Vídeo [UC05]<br>FA03 - Personalizar Foto/Vídeo [UC06]<br>FA04 - Salvar Foto/Vídeo na Galeria [UC07]</b>|
+|**Fluxos Alternativos**|**FA01 - Selecionar Foto/Vídeo da Galeria** [UC04]<br>**FA02 - Tirar Foto/Vídeo** [UC05]<br>**FA03 - Personalizar Foto/Vídeo** [UC06]<br>**FA04 - Salvar Foto/Vídeo na Galeria** [UC07]|
 
 ## UC04 - Selecionar Foto/Vídeo da Galeria
 |||
@@ -141,7 +140,6 @@
 |**Descrição**|Este caso de uso permite ao usuário excluir um stories publicado.|
 |**Atores**|Usuário|
 |**Pré-condições**|O usuário deve estar logado na aplicação, deve ter publicado um stories e deve ter conexão com a internet.
-|
 |**Pós-condições**|O usuário deverá ter o stories excluído.|
 |**Fluxo principal**|1. O usuário visualiza seus stories [UC13]<br>2. O usuário clica em “Mais” no canto inferior direito da página<br>3. O usuário clica em “Excluir”<br>4. O usuário confirma a exlcusão [FE01]<br>5. Stories é excluído|
 |**Fluxo de exceção**|**FE01 - Conexão com a Internet**<br>Se não houver conexão com a internet, o sistema deverá mostrar uma mensagem de erro|
