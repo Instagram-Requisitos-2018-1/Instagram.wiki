@@ -1,8 +1,8 @@
 ## Iniciar Live
 
 **Objetivo:** Descrever a ação de iniciar um vídeo ao vivo.  
-**Atore(s):** Usuário.  
-**Contexto:** O usuário deseja iniciar um vídeo ao vivo para seus seguidores  
+**Atore(s):** [Usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/L%C3%A9xicos#usuario).  
+**Contexto:** O [usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/L%C3%A9xicos#usuario). deseja iniciar um vídeo ao vivo para seus seguidores  
 **Recurso(s):** Dispositivo que possibilite a utilização da aplicação mobile.  
 **Pré-condições:** Estar com o aplicativo aberto e ter conexão à internet.  
 **Episódios:** 
