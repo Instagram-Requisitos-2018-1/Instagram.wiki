@@ -2,7 +2,7 @@
 
 ## Diagrama
 
-
+![](https://uploaddeimagens.com.br/images/001/379/064/original/direct.png?1524067053)
 
 ## Especificação de casos de uso
 #### Sumário
