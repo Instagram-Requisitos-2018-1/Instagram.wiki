@@ -84,7 +84,9 @@ O documento está organizado da seguinte maneira:
 <p align="justify">A linguagem de programação deve ser multiplataforma, a qual pode ser utilizada em qualquer sistema operacional.
 
 ## 6. Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line
-<p align="justify">A aplicação possui uma Central de Ajuda, online, ao usuário disponível no link https://pt-br.facebook.com/help/instagram/
+<p align="justify">A aplicação possui uma Central de Ajuda ao usuário disponível em:
+
+- [Central de Ajuda do Instagram](https://help.instagram.com/)
 
 ## 7. Interfaces
 ### 7.1. Interfaces de Usuário
