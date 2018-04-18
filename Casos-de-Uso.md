@@ -2,16 +2,29 @@
 
 Data|Autor(es)|Descrição|Versão
 -|-|-|-
-___
+13/04/2018|Gabriela Moraes|<p align="justify">Especificando casos de uso relacionados a transmissão ao vivo|0.1
+14/04/2018|Kamilla Costa|<p align="justify">Especificando casos de uso relacionados ao Direct|0.2
+14/04/2018|Natália Rodrigues|<p align="justify">Especificando casos de uso relacionados ao Stories|0.3
+14/04/2018|Maria Luiza|<p align="justify">Especificando casos de uso geral|0.4
+17/04/2018|Andrew Lucas|<p align="justify">Refatorando especificações|0.5
+17/04/2018|Lucas Penido|<p align="justify">Especificando Casos de Uso relacionados à interação com postagens|0.6
+17/04/2018|Natália Rodrigues|<p align="justify">Refatorando especificação de casos de uso relacionados ao Stories|0.7
+17/04/2018|Gabriela Moraes|<p align="justify">Refatorando especificação de casos de uso relacionados a transmissão ao vivo|0.8
+
 
 ## Sumário
-
-Se houver tópicos no documento, é bom referenciá-los com o índice, para uma maior organização do mesmo.
-___
+1. [Introdução](#1-introdução)  
+1.1. [Propósito](#11-propósito)  
+1.2. [Escopo](#12-escopo)  
+2. [Objetivos](#2-objetivos)  
+3. [Metodologia](#3-metodologia)  
+4. [Casos de uso](#4-casos-de-uso)  
+5. [Resultados](#5-resultados)  
+6. [Conclusão](#6-conclusão)  
 
 ## 1. Introdução
-
 ### 1.1. Propósito
+<p align="justify">O documento presente tem a finalidade de apresentar os diagramas e as especificações de caso de uso, que são as principais formas de modelar requisitos, com foco em requisitos funcionais.
 
 ### 1.2. Escopo
 ___
