@@ -39,7 +39,7 @@ Data|Autor(es)|Descrição|Versão
 - IOS - Sistema operacional móvel da Apple Inc.
 
 ### 1.4. Referências
-- [Instagram-Requisitos-2018-1/Casos de uso](#https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso)  
+- [Instagram-Requisitos-2018-1/Casos de uso](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso)  
 
 ### 1.5. Visão Geral
 O documento está organizado da seguinte maneira:
