@@ -13,6 +13,7 @@
 - [Cenários](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cenários)
 - [Léxicos](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Léxicos)
 - [Casos de Uso](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso)
+- [Especificação Suplementar](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Especifica%C3%A7%C3%A3o-suplementar)
 #### Módulo 5 - Análise
 
 #### Módulo 6 - Pós-Rastreabilidade
