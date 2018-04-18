@@ -100,7 +100,7 @@ O documento está organizado da seguinte maneira:
 - Computadores Desktop.
 
 ### 7.3. Interfaces de Software
-- Android
+- Android 2.2 ou superior
 - IOS 9.0 ou superior
 - Windows Phone
 - Navegadores Web
