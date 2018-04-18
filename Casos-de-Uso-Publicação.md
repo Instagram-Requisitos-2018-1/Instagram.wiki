@@ -37,7 +37,6 @@
 
 
 ## UC04 - Selecionar Foto/Vídeo da Galeria
-## UC03 - Tirar Foto/Vídeo
  |||
 |--|--|
 |**Descrição**|Este caso de uso permite ao usuário selecionar uma foto/vídeo para publicar foto/vídeo a partir da sua galeria.|
