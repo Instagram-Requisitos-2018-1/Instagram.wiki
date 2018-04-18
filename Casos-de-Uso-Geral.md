@@ -12,90 +12,179 @@
 - [UC04](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral#UC04)
 - [UC05](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral#UC05)
 - [UC06](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral#UC06)
-
+- [UC07](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral#UC07)
+- [UC08](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral#UC08)
+- [UC09](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral#UC09)
+- [UC10](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral#UC10)
+- [UC11](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral#UC11)
+- [UC12](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral#UC12)
+- [UC13](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral#UC13)
+- [UC14](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral#UC14)
+- [UC15](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral#UC15)
 ---
 
 ## UC01 - Realizar cadastro
-- **1. Descrição:** Esta funcionalidade é responsável por realizar cadastro na aplicação.
-- **2. Atores:** Usuário
-- **3. Condições:**
-   - **3.1 Pré-condições:**
-      - Usuário deve estar conectado à internet
-   - **3.2 Pós-condições:**
-      - Usuário estará cadastrado na aplicação
-      - Usuário terá acesso às funcionalidades da aplicação
-- **4. Fluxo de eventos:**
-   - **4.1 Fluxo principal:**
-      - [FP01] Este fluxo se inicia quando o usuário deseja realizar cadastro na aplicação:   
-           1. Usuário deve inserir o seu e-mail ou telefone
-           2. Usuário deve inserir seu nome completo  
-           3. Usuário deve inserir seu nome de usuário (username)  
-           4. Usuário deve inserir sua senha  
-           5. Usuário deve clicar “Cadastre-se”[FE01]	  
-
-   - **4.2 Fluxo alternativo:**	
-      - [FA01] Usuário pode associar com sua conta do Facebook
-           1. Usuário deve associar sua conta com o a do seu Facebook
-           2. Usuário deve inserir seu nome de usuário (username)
-           3. Usuário deve inserir sua senha
-           4. Usuário deve clicar “Cadastre-se”[FE01]	
-
-   - **4.3 Fluxo de exceção:**
-      - [FE01] Verificação de conexão à internet
-	    1. No passo 5 do fluxo principal e no 1 do fluxo alternativo, a aplicação verificará se o usuário está conectado a internet, se não, o sistema não permitirá o cadastro na aplicação
-
-
+|||
+|--|--|
+|**Descrição**|Esta funcionalidade é responsável por realizar cadastro na aplicação.|
+|**Atores**|Usuário|
+|**Pré-condições**|Usuário deve estar logado na aplicação <br> Usuário deve estar conectado à internet|
+|**Pós-condições**| Usuário estará cadastrado na aplicação<br>Usuário terá acesso às funcionalidades da aplicação|
+|**Fluxo principal**| **[FP01]** Este fluxo se inicia quando o usuário deseja realizar cadastro na aplicação:<br>Usuário deve inserir o seu e-mail ou telefone<br> Usuário deve inserir seu nome completo<br>Usuário deve inserir seu nome de usuário (username)<br>Usuário deve inserir sua senha<br>Usuário deve clicar “Cadastre-se”"**[FE01]**|
+|**Fluxo Alternativo**|**[FA01] Usuário pode associar com sua conta do Facebook[FE01]**<br>No passo 1 do fluxo principal o usuário tem a opção de associar sua conta com a conta do seu Facebook e retorna ao fluxo principal no passo 3.|
+|**Fluxo de exceção**|**[FE01] Verificação de conexão à internet**<br>No passo 5 do fluxo principal e no 1 do fluxo alternativo, a aplicação verificará se o usuário está conectado a internet, se não, o sistema não permitirá o cadastro na aplicação|
 
 ## UC02 - Realizar login
-- **1. Descrição:** Esta funcionalidade é responsável por realizar login na aplicação.
-- **2. Atores:** Usuário
-- **3. Condições**
-   - **3.1 Pré - condições:**
-      1. Usuário deve estar conectado à internet
-   - **3.2 Pós - condições:**
-      1. Usuário estará logado na aplicação
-      2. Usuário terá acesso às funcionalidades da aplicação
-- **4. Fluxo de eventos**
-   - **4.1 Fluxo principal:**
-      - [FP01] Este fluxo se inicia quando o usuário deseja realizar login na aplicação:  
-           1. Usuário deve inserir o seu e-mail  
-           2. Usuário deve inserir sua senha  
-           3. Usuário deve clicar “Entrar”[FE01]	  	
+|||
+|--|--|
+|**Descrição**|Esta funcionalidade é responsável por realizar login na aplicação.|
+|**Atores**|Usuário|
+|**Pré-condições**|Usuário deve estar logado na aplicação <br> Usuário deve estar conectado à internet|
+|**Pós-condições**|Usuário estará logado na aplicação<br>Usuário terá acesso às funcionalidades da aplicação|
+|**Fluxo principal**| **[FP01]**Este fluxo se inicia quando o usuário deseja realizar login na aplicação:<br> Usuário deve inserir o seu e-mail<br>Usuário deve inserir sua senha<br>Usuário deve clicar “Entrar”**[FE01]**|
+|**Fluxo Alternativo**|**[FA01] Usuário pode entrar com sua conta do Facebook [FE01]**<br>No passo 1 do fluxo principal o usuário tem a opção de entrar com a conta do seu Facebook.|
+|**Fluxo de exceção**|**[FE01] Verificação de conexão à internet**<br>No passo 5 do fluxo principal e no 1 do fluxo alternativo, a aplicação verificará se o usuário está conectado a internet, se não, o sistema não permitirá o login|	  	
 
-   - **4.2 Fluxo alternativo:**
-       - [FA01] Usuário pode entrar com sua conta do Facebook [FE01]  
-           1. Usuário deve clicar “Entrar com Facebook”[FE01].
-    - **4.3 Fluxo de exceção:**
-         - [FE01] Verificação de conexão à internet  
-           1. No passo 3 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se não, o sistema não permitirá o login
+## UC03 - Editar perfil
+|||
+|--|--|
+|**Descrição**|Esta funcionalidade é responsável por editar o perfil do usuário.|
+|**Atores**|Usuário|
+|**Pré-condições**|Usuário deve estar logado na aplicação <br> Usuário deve estar conectado à internet<br>Usuário deve estar em seu perfil|
+|**Pós-condições**|Usuário terá seus dados atualizados|
+|**Fluxo principal**| **[FP01]Este fluxo se inicia quando o usuário deseja editar seu perfil:**<br>1.Usuário clica em “Editar Perfil”<br>2.Usuário é redirecionado para página de informações do seu perfil<br>3.Usuário pode alterar foto do seu perfil<br>4.Usuário pode alterar seu nome<br>5.Usuário pode alterar nome de usuário<br>6.Usuário pode adicionar/alterar site e biografia<br>7.Usuário pode alterar endereço de e-mail<br>8.Usuário pode adicionar/alterar número de telefone<br>9.Usuário pode alterar gênero e escolher entre “Feminino”, “Masculino” e “Não especificado”<br>10.Usuário deve clicar “Enviar”**[FE01]**|
+|**Fluxo Alternativo**|**[FA01] Usuário pode entrar com sua conta do Facebook [FE01]**<br>No passo 1 do fluxo principal o usuário tem a opção de entrar com a conta do seu Facebook.|
+|**Fluxo de exceção**|**[FE01] Verificação de conexão à internet**<br>No passo 10 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se não, o sistema não permitirá a edição do perfil do usuário|
 
-UC03 - Editar perfil
-1 - Descrição
-	Esta funcionalidade é responsável por editar o perfil do usuário.
-2 - Atores
-	Usuário
-3 - Condições
-3.1 Pré - condições
-1.Usuário deve estar conectado à internet
-2. Usuário deve estar logado na aplicação
-3. Usuário deve estar em seu perfil
-3.2 Pós - condições
-Usuário terá seus dados atualizados
-4 - Fluxo de eventos
-4.1 Fluxo principal
-		[FP01]Este fluxo se inicia quando o usuário deseja editar seu perfil:
-Usuário clica em “Editar Perfil”
-Usuário é redirecionado para página de informações do seu perfil
-Usuário pode alterar foto do seu perfil
-Usuário pode alterar seu nome
-Usuário pode alterar nome de usuário
-Usuário pode adicionar/alterar site e biografia
-Usuário pode alterar endereço de e-mail
-Usuário pode adicionar/alterar número de telefone
-Usuário pode alterar gênero e escolher entre “Feminino”, “Masculino” e “Não especificado”
-Usuário deve clicar “Enviar”[FE01]
+## UC04 - Seguir usuário
+|||
+|--|--|
+|**Descrição**|Esta funcionalidade é responsável por seguir usuário.|
+|**Atores**|Usuário|
+|**Pré-condições**|Usuário deve estar logado na aplicação <br> Usuário deve estar conectado à internet|
+|**Pós-condições**|Usuário estará seguindo o usuário que deseja, caso este seja um perfil público, e caso seja um perfil privado, uma solicitação será enviada|
+|**Fluxo principal**| **[FP01]Este fluxo se inicia quando o usuário deseja seguir outro usuário:**<br>1.Usuário deve entrar no perfil do usuário que deseja seguir<br>2.Usuário clica em “Seguir”**[FE01]**|
+|**Fluxo Alternativo**|**[FA01] Usuário pode seguir a partir das sugestões**<br>No passo 1 do fluxo principal o usuário tem a opção de seguir usuário a partir das sugestões dadas ao usuário quando segue um outro usuário e retorna ao fluxo principal no passo 2.<br>**[FA02] Usuário que começa a te seguir ou um contato que entrou no Instagram**<br>No passo 1 do fluxo principal o usuário tem a opção de seguir usuário a partir das sugestões dadas ao usuário quando um contato entra no Instagram e retorna ao fluxo principal no passo 2.|
+|**Fluxo de exceção**|**[FE01] Verificação de conexão à internet**<br>No passo 2 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se não, o sistema não permitirá que um usuário siga outro usuário|
 
-4.2 Fluxo de exceção
-		[FE01] Verificação de conexão à internet
-		No passo 10 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se não, o sistema não permitirá a edição do perfil do usuário
+## UC05 - Deixar de seguir usuário
+ |||
+|--|--|
+|**Descrição**|Este caso de uso descreve o fluxo seguido pelo usuário para deixar de seguir um outro usuário.|
+|**Atores**|Usuário|
+|**Pré-condições**|Usuário deve estar logado na aplicação <br> Usuário deve estar conectado à internet<br>Usuário deve estar em seu perfil<br>Usuário deve seguir o usuário que deseja deixar de seguir<br>Usuário deve estar no perfil do usuário que quer deixar de seguir|
+|**Pós-condições**|O usuário não seguirá mais aquele usuário.|
+|**Fluxo principal**|**[FP01] Este fluxo se inicia quando o usuário deseja deixar de seguir outro usuário:**<br>1.Usuário clica no ícone que se encontra ao lado de mensagem<br>2.Usuário clica em “Deixar de seguir”**[FE01]**|
+|**Fluxo de exceção**|**[FE01] Verificação de conexão à internet**<br>No passo 5 do fluxo principal e no 1 do fluxo alternativo, a aplicação verificará se o usuário está conectado a internet, se não, o sistema não permitirá que um usuário deixe de seguir outro usuário|
 
+
+## UC06 - Postar fotos ou vídeos 
+ |||
+|--|--|
+|**Descrição**|Este caso de uso descreve o fluxo seguido pelo usuário para postar uma foto ou vídeo.|
+|**Atores**|Usuário|
+|**Pré-condições**|Usuário deve estar logado na aplicação <br> Usuário deve estar conectado à internet|
+|**Pós-condições**|O usuário terá sua foto ou vídeo publicada em seu feed.|
+|**Fluxo principal**|**[FP01] Este fluxo se inicia quando o usuário deseja deixar de seguir outro usuário:**<br>1.Usuário clica no ‘+’ na página principal<br>2.Usuário escolhe uma foto ou vídeo de sua galeria<br>3.Usuário edita foto escolhendo filtros e efeitos<br>Usuário clica em “Postar”**[FE01]**|
+|**Fluxo Alternativo**|**[FA01]Usuário tira foto ou grava um vídeo**<br>No passo 2 do fluxo principal o usuário tem a opção de tirar uma foto ou gravar um vídeo e retorna ao fluxo principal no passo 3.<br>**[FA02] Usuário adiciona uma legenda**<br>No passo 4 do fluxo principal o usuário tem a opção de adicionar uma legenda e retorna ao fluxo principal no passo 4 para finalizar a postagem.<br>**[FA03] Usuário marca pessoas ou lugares**<br>No passo 4 do fluxo principal o usuário tem a opção de marcar uma pessoa ou um lugar associado aquela postagem e retorna ao fluxo principal no passo 4 para finalizar a postagem.<br>**[FA04] Usuário compartilha com outras redes sociais (Facebook, Tumblr e Twitter)**<br>No passo 4 do fluxo principal o usuário tem a opção de compartilhar a postagem com outras redes sociais (Facebook, Tumblr e Twitter) e retorna ao fluxo principal no passo 4 para finalizar a postagem.|
+|**Fluxo de exceção**|**[FE01] Verificação de conexão à internet**<br>No passo 3 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se não, o sistema não permitirá que um usuário poste uma foto ou vídeo|
+
+## UC07 - Salvar publicação
+ |||
+|--|--|
+|**Descrição**|Este caso de uso descreve o fluxo seguido pelo usuário para salvar uma publicação.|
+|**Atores**|Usuário|
+|**Pré-condições**|Usuário deve estar logado na aplicação <br> Usuário deve estar conectado à internet<br>Deve haver uma postagem para salvar e receber o idPostagem|
+|**Pós-condições**|O usuário terá salvo uma postagem.|
+|**Fluxo principal**|**[FP01]Este fluxo se inicia quando o usuário deseja salvar uma publicação:**<br>1.Usuário deve clicar no ícone de salvar abaixo da postagem do lado direito **[FE01]**|
+|**Fluxo de exceção**|**[FE01] Verificação de conexão à internet**<br>No passo 1 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se não, o sistema não permitirá que um usuário consiga salvar uma publicação|
+
+
+
+## UC08 - Compartilhar publicação
+ |||
+|--|--|
+|**Descrição**|Este caso de uso descreve o fluxo seguido pelo usuário para compartilhar uma publicação.|
+|**Atores**|Usuário|
+|**Pré-condições**|Usuário deve estar logado na aplicação <br> Usuário deve estar conectado à internet<br>Deve haver uma postagem para compartilhar e receber o idPostagem|
+|**Pós-condições**|O usuário terá compartilhado uma postagem.|
+|**Fluxo principal**|**[FP01] Este fluxo se inicia quando o usuário deseja compartilhar uma publicação:**<br>1. Usuário deve clicar no ícone ‘papel’ abaixo da postagem **[FE01]**|
+|**Fluxo de exceção**|**[FE01] Verificação de conexão à internet**<br>No passo 1 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se não, o sistema não permitirá que um usuário possa compartilhar uma publicação| 
+
+## UC09 - Comentar publicação 
+ |||
+|--|--|
+|**Descrição**|Este caso de uso descreve o fluxo seguido pelo usuário para comentar uma publicação.|
+|**Atores**|Usuário|
+|**Pré-condições**|Usuário deve estar logado na aplicação <br> Usuário deve estar conectado à internet<br>Deve haver uma postagem para comentar e receber o idPostagem|
+|**Pós-condições**|O usuário terá comentado uma postagem.|
+|**Fluxo principal**|**[FP01] Este fluxo se inicia quando o usuário deseja comentar uma publicação:**<br>1. Usuário deve clicar no ícone de conversa abaixo da postagem **[FE01]**|
+|**Fluxo de exceção**|**[FE01] Verificação de conexão à internet**<br>No passo 1 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se não, o sistema não permitirá que um usuário possa comentar uma publicação| 
+
+## UC10 - Curtir publicação 
+ |||
+|--|--|
+|**Descrição**|Este caso de uso descreve o fluxo seguido pelo usuário para curtir uma publicação.|
+|**Atores**|Usuário|
+|**Pré-condições**|Usuário deve estar logado na aplicação <br> Usuário deve estar conectado à internet<br>Deve haver uma postagem para curtir e receber o idPostagem|
+|**Pós-condições**|O usuário terá curtido uma postagem.|
+|**Fluxo principal**|**[FP01] Este fluxo se inicia quando o usuário deseja curtir uma publicação:**<br>1. Usuário deve clicar no ícone de coração abaixo da postagem **[FE01]**|
+|**Fluxo de exceção**|**[FE01] Verificação de conexão à internet**<br>No passo 1 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se não, o sistema não permitirá que um usuário possa curtir uma publicação| 
+
+
+## UC11 - Mandar Direct
+ |||
+|--|--|
+|**Descrição**|Este caso de uso descreve o fluxo seguido pelo usuário para mandar uma mensagem a outro usuário pela aplicação.|
+|**Atores**|Usuário|
+|**Pré-condições**|Usuário deve estar logado na aplicação <br> Usuário deve estar conectado à internet|
+|**Pós-condições**|O usuário terá mandado um direct.|
+|**Fluxo principal**|**[FP01]Este fluxo se inicia quando o usuário deseja mandar um direct:**<br>1. O Usuário deve clicar no ícone do direct<br>2.O Usuário deve pesquisar pelo usuário que deseja enviar mensagem<br>3.O Usuário digita e envia a mensagem a outro usuário **[FE01]**|
+|**Fluxo Alternativo**|**[FA01] Usuário clica em um outro usuário que deseja enviar mensagem**<br>No passo 2 do fluxo principal o usuário tem a opção de clicar em um outro usuário para enviar uma mensagem e retorna ao fluxo principal no passo 3.<br>**[FA02] Usuário deve deslizar para a esquerda quando se encontra no feed**<br>No passo 1 do fluxo principal o usuário tem a opção de deslizar para a esquerda para enviar uma mensagem e retorna ao fluxo principal no passo 2.|
+|**Fluxo de exceção**|**[FE01] Verificação de conexão à internet**<br>No passo 3 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se não, o sistema não permitirá que um usuário possa enviar uma mensagem a outro usuário.|
+		
+## UC12 - Postar stories
+ |||
+|--|--|
+|**Descrição**|Este caso de uso descreve o fluxo seguido pelo usuário para postar um stories.|
+|**Atores**|Usuário|
+|**Pré-condições**|Usuário deve estar logado na aplicação <br> Usuário deve estar conectado à internet|
+|**Pós-condições**|O usuário terá um stories publicado na parte superior do feed.|
+|**Fluxo principal**|**[FP01]Este fluxo se inicia quando o usuário deseja pesquisar por um usuário/hashtag/lugar:**<br>1.O usuário captura uma foto/vídeo<br>2.O usuário clica em “Sua história”  no canto inferior esquerdo da página
+Stories é publicado **[FE01]**|
+|**Fluxo de exceção**|**[FE01] Verificação de conexão à internet**<br>No passo 3 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se não, o sistema não terá um stories publicado.|
+
+
+## UC13 - Realizar transmissão ao vivo
+ |||
+|--|--|
+|**Descrição**|Este caso de uso descreve o fluxo seguido pelo usuário para realizar uma transmissão ao vivo.|
+|**Atores**|Usuário|
+|**Pré-condições**|Usuário deve estar logado na aplicação <br> Usuário deve estar conectado à internet|
+|**Pós-condições**|Transmissão é iniciada<br>Seguidores são notificados<br>Transmissão aparece na parte superior do feed|
+|**Fluxo principal**|**[FP01] Este fluxo se inicia quando o usuário deseja iniciar uma transmissão ao vivo:**<br>1.O Usuário deve clicar no ícone da câmera no canto superior esquerdo<br>2.Usuário deve escolher a opção “Live”
+Usuário deve clicar em “Iniciar vídeo ao vivo” **[FE01]**|
+|**Fluxo Alternativo**|**[FA01] Usuário deve deslizar para a direita quando se encontra no feed**<br>No passo 1 do fluxo principal o usuário tem a opção de deslizar para a direita e retorna ao fluxo principal no passo 2.|
+|**Fluxo de exceção**|**[FE01] Verificação de conexão à internet**<br>No passo 3 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se não, o sistema não realizará uma transmissão ao vivo.|		
+
+
+## UC14 - Pesquisar usuário/hashtag/lugar
+ |||
+|--|--|
+|**Descrição**|Este caso de uso descreve o fluxo seguido pelo usuário para pesquisar um usuário/hashtag/lugar.|
+|**Atores**|Usuário|
+|**Pré-condições**|Usuário deve estar logado na aplicação <br> Usuário deve estar conectado à internet|
+|**Pós-condições**|O usuário irá visualizar os resultados da pesquisa.|
+|**Fluxo principal**|**[FP01] Este fluxo se inicia quando o usuário deseja pesquisar por um usuário/hashtag/lugar:**<br>1.Usuário deve clicar no ícone de pesquisar na barra inferior do aplicativo<br>2.Usuário deve digitar na caixa de pesquisa o que ele deseja buscar **[FE01]**<br>3.Usuário pode navegar entre os resultados|
+|**Fluxo de exceção**|**[FE01] Verificação de conexão à internet**<br>No passo 2 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se não, o sistema não carregará os resultados|		
+
+
+## UC15 - Visualizar atividades
+ |||
+|--|--|
+|**Descrição**|Este caso de uso descreve o fluxo seguido pelo usuário para visualizar a suas notificações ou atividades dos usuários que ela segue.|
+|**Atores**|Usuário|
+|**Pré-condições**|Usuário deve estar logado na aplicação <br> Usuário deve estar conectado à internet|
+|**Pós-condições**|O usuário irá visualizar as atividades|
+|**Fluxo principal**|**[FP01]Este fluxo se inicia quando o usuário deseja visualizar suas atividades ou a dos usuários que ele segue:**<br>1. Usuário deve clicar no ícone de coração na barra inferior do aplicativo.<br>2.Usuário pode navegar entre a suas atividades recentes, e a dos usuários que ele segue **[FE01]**|
+|**Fluxo de exceção**|**[FE01] Verificação de conexão à internet**<br>No passo 2 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se não, o sistema não carregará as atividades|
