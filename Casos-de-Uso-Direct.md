@@ -326,32 +326,6 @@
            de pesquisa superior.
            2.  É aberta uma aba de chat entre os dois usuários.
 
-
-## UC14 - Enviar foto pelo direct.
-- **1. Descrição:** Esta funcionalidade é responsável por enviar foto para outro usuário no direct da aplicação.
-- **2. Atores:** Usuário
-- **3. Condições:**
-   - **3.1 Pré-condições:**
-      - Usuário deve estar logado na aplicação
-      - Usuário deve estar conectado à internet
-   - **3.2 Pós-condições:**
-      - Usuário consegue enviar foto a outro usuário no chat do direct.
-- **4. Fluxo de eventos:**
-
-   - **4.1 Fluxo principal:**
-      -  [FP01]Este fluxo se inicia quando o usuário deseja enviar foto a outro usuário no chat do direct:
-           1. O Usuário deve procurar pelo usuário que deseja enviar a foto.
-           2. Antes mesmo de clicar no usuário,ao lado do nome é apresentado um ícone de foto que permite o 
-           envio direto.[FE01]
-
-   - **4.3 Fluxo de exceção:**
-      - [FE01] Verificação de conexão à internet
-		No passo 3 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se 
-                não, o usuário não envia a foto a outro usuário no chat.
-
- 
- 
-
 ## UC13 - Silenciar notificação.
 - **1. Descrição:** Esta funcionalidade é responsável por silenciar notificação de outro usuário no direct da aplicação.
 - **2. Atores:** Usuário
@@ -374,3 +348,26 @@
 		No passo 3 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se 
                 não, o usuário não conseguirá denunciar outro usuário no chat. 
  
+
+
+## UC14 - Enviar foto pelo direct.
+- **1. Descrição:** Esta funcionalidade é responsável por enviar foto para outro usuário no direct da aplicação.
+- **2. Atores:** Usuário
+- **3. Condições:**
+   - **3.1 Pré-condições:**
+      - Usuário deve estar logado na aplicação
+      - Usuário deve estar conectado à internet
+   - **3.2 Pós-condições:**
+      - Usuário consegue enviar foto a outro usuário no chat do direct.
+- **4. Fluxo de eventos:**
+
+   - **4.1 Fluxo principal:**
+      -  [FP01]Este fluxo se inicia quando o usuário deseja enviar foto a outro usuário no chat do direct:
+           1. O Usuário deve procurar pelo usuário que deseja enviar a foto.
+           2. Antes mesmo de clicar no usuário,ao lado do nome é apresentado um ícone de foto que permite o 
+           envio direto.[FE01]
+
+   - **4.3 Fluxo de exceção:**
+      - [FE01] Verificação de conexão à internet
+		No passo 3 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se 
+                não, o usuário não envia a foto a outro usuário no chat.
