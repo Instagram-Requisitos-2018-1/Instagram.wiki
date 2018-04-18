@@ -45,4 +45,44 @@
 |**Pós-condições**|O usuário deve ter uma foto/vídeo da sua galeria disponível.|
 |**Fluxo principal**|**[FP01] Este fluxo se inicia quando o usuário deseja deixar de seguir outro usuário:**<br>1.Usuário clica no ‘+’ na página principal<br>2.Usuário escolhe a sua foto ou o seu vídeo para publicar|
 
+## UC05 - Editar Foto/Vídeo
+ |||
+|--|--|
+|**Descrição**|Este caso de uso permite ao usuário editar uma foto/vídeo|
+|**Atores**|Usuário|
+|**Pré-condições**|O usuário deve estar logado na aplicação e deve ter ao menos uma foto/vídeo.|
+|**Pós-condições**|O usuário deve ter uma foto/vídeo editada, para compartilhar ou salvar.|
+|**Fluxo principal**|**FP01 - Fluxo Principal**<br>Usuário clica no ‘+’ na página principal <br>Usuário clica em foto/vídeo<br>Usuário tira foto ou grava um vídeo<br>Usuário pode aplicar efeitos na foto/vídeo<br>Usuário pode aplicar filtros na foto/vídeo<br>Usuário finaliza edição|
+|**Fluxo Alternativo**|**FA01 - Fluxo Alternativo**<br>No passo 2 o usuário pode escolher uma foto da galeria, e retorna ao fluxo no passo 4.|
 
+## UC06 - Adicionar legenda
+ |||
+|--|--|
+|**Descrição**|Este caso de uso permite ao usuário adicionar legenda a uma foto/vídeo|
+|**Atores**|Usuário|
+|**Pré-condições**|O usuário deve estar logado na aplicação e deve ter ao menos uma foto/vídeo.<br>O usuário deve estar na tela de edição de foto|
+|**Pós-condições**|O usuário deve ter uma foto/vídeo publicado com legenda.|
+|**Fluxo principal**|**FP01 - Fluxo Principal**<br>Usuário avança para próxima etapa<br>Usuário digita a legenda que deseja<br>Usuário publica a foto|
+|**Fluxo de exceção**|**[FE01] Verificação de conexão à internet**<br>No passo 3 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se não, o sistema não permitirá que um usuário poste uma foto ou vídeo.|
+
+## UC07 - Marcar usuário/lugares
+ |||
+|--|--|
+|**Descrição**|Este caso de uso permite ao usuário referenciar usuários/lugares em uma foto/vídeo|
+|**Atores**|Usuário|
+|**Pré-condições**|O usuário deve estar logado na aplicação e deve ter ao menos uma foto/vídeo.<br>O usuário deve estar na tela de edição de foto|
+|**Pós-condições**|O usuário deve ter uma foto/vídeo publicado com marcação de pessoas e/ou lugar|
+|**Fluxo principal**|**FP01 - Fluxo Principal**<br>Usuário avança para próxima etapa<br>Usuário pode selecionar adicionar localização<br>Usuário digita o nome do local<br>Usuário  pode selecionar “Marcar Pessoas”<br>Usuário seleciona o local da foto onde se encontra a pessoa<br>Usuário digita quem é aquela pessoa<br>Usuário compartilhar foto/vídeo|
+|**Fluxo alternativos**|**FA01 - Fluxo Alternativo**<br>No passo 2 e 3 o usuário pode escolher não adicionar um local, e retornar ao fluxo principal no passo 4.<br>**FA02 - Fluxo Alternativo**<br>No passo 2 e 3 o usuário pode escolher não marcar uma pessoa, e retornar ao fluxo no passo 7.|
+|**Fluxo de exceção**|**[FE01] Verificação de conexão à internet**<br>No passo 3 e 6 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se não, o sistema não permitirá que um usuário localize o local ou pessoa.<br>**[FE02] Verificação de conexão à internet**<br>No passo 7 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se não, o sistema não permitirá que um usuário publique a foto ou vídeo|
+
+## UC08 - Compartilhar com outras redes sociais
+ |||
+|--|--|
+|**Descrição**|Este caso de uso permite ao usuário compartilhar  uma foto/vídeo em suas outras redes sociais|
+|**Atores**|Usuário|
+|**Pré-condições**|O usuário deve estar logado na aplicação e deve ter ao menos uma foto/vídeo.<br>O usuário deve estar na tela de edição de foto|
+|**Pós-condições**|O usuário deve ter uma foto/vídeo publicado em suas outras redes sociais|
+|**Fluxo principal**|**FP01 - Fluxo Principal**<br>Usuário avança para próxima etapa<br>Usuário clica nas redes sociais que deseja compartilhar a foto/vídeo<br>Usuário compartilha foto/vídeo|
+|**Fluxo alternativos**|**FA01 - Fluxo Alternativo**<br>No passo 2 caso o usuário ainda não tenha vinculado sua conta instagram aquela rede social selecionada, uma tela de autorização/vinculação será exibida para o usuário se autorizar, e retornar ao fluxo principal no passo 3.|
+|**Fluxo de exceção**|**[FE01] Verificação de conexão à internet**<br>No passo 3 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se não, o sistema não permitirá que um usuário poste uma foto ou vídeo.|
