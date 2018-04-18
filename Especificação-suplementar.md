@@ -101,7 +101,7 @@ O documento está organizado da seguinte maneira:
 
 ### 7.3. Interfaces de Software
 - Android
-- IOS
+- IOS 9.0 ou superior
 - Windows Phone
 - Navegadores Web
 
