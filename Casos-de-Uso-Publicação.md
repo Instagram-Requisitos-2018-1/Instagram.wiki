@@ -1,4 +1,4 @@
-![Diagrama](https://uploaddeimagens.com.br/images/001/379/007/original/CasoDeUso_Postagem_%281%29.png?1524064187)
+![Diagrama](http://uploaddeimagens.com.br/images/001/379/021/original/CasoDeUso_Postagem.jpg?1524064863)
 
 
 
