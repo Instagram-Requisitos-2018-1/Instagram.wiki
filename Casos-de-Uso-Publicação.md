@@ -6,8 +6,12 @@
 
 ## Especificação de casos de uso
 #### Sumário
-- [UC01 - Realizar cadastro]()
-
+- [UC01 - Ativar/Desativar notificação de publicação](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Publica%C3%A7%C3%A3o#uc01---ativardesativar-notifica%C3%A7%C3%A3o-de-publica%C3%A7%C3%A3o)
+- [UC02 - Copiar link da publicação](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Publica%C3%A7%C3%A3o#uc02---copiar-link-da-publica%C3%A7%C3%A3o)
+- [UC03 - Curtir um comentário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Publica%C3%A7%C3%A3o#uc03---curtir-um-coment%C3%A1rio)
+- [UC04 - Denunciar publicação](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Publica%C3%A7%C3%A3o#uc04---denunciar-publica%C3%A7%C3%A3o)
+- [UC05 - Arquivar publicação](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Publica%C3%A7%C3%A3o#uc05---arquivar-publica%C3%A7%C3%A3o)
+- [UC06 - Compartilhar Publicação](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Publica%C3%A7%C3%A3o#uc06---compartilhar-publica%C3%A7%C3%A3o)
 
 ---
 
