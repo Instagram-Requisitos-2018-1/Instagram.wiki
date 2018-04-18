@@ -4,7 +4,7 @@
 ![Imagem]()
 
 ## Especificação de casos de uso
-#### **UC01 - Realizar transmissão ao vivo**
+### **UC01 - Realizar transmissão ao vivo**
 
 **1 - Descrição**
 
@@ -50,7 +50,7 @@
 
 No passo 3 de ambos os fluxos, a aplicação verificará se o usuário está conectado a internet, se não, o sistema não permitirá o início da transmissão ao vivo
 
-#### **UC02 - Visualizar transmissão ao vivo**
+### **UC02 - Visualizar transmissão ao vivo**
 
 **1 - Descrição**
 
@@ -92,7 +92,7 @@ No passo 3 de ambos os fluxos, a aplicação verificará se o usuário está con
 **[FE01] Verificação de conexão à internet**  
 No passo 2 de ambos os fluxos, a aplicação verificará se o usuário está conectado a internet, se não, o sistema não permitirá a visualização da transmissão ao vivo
 
-#### **UC03 - Reagir (dar like)**
+### **UC03 - Reagir (dar like)**
 
 **1 - Descrição**
 
@@ -122,7 +122,7 @@ No passo 2 de ambos os fluxos, a aplicação verificará se o usuário está con
 
 1.  Usuário deve clicar no ícone de coração na parte inferior da tela
 
-#### **UC04 - Comentar transmissão ao vivo**
+### **UC04 - Comentar transmissão ao vivo**
 
 **1 - Descrição**
 
@@ -162,7 +162,7 @@ No passo 2 de ambos os fluxos, a aplicação verificará se o usuário está con
 
 
 
-#### **UC05 -  Solicitar participação na transmissão ao vivo**
+### **UC05 -  Solicitar participação na transmissão ao vivo**
 
 **1 - Descrição**
 
@@ -201,7 +201,7 @@ No passo 3 do fluxo principal, se o pedido não for aceito, o usuário será inf
 
 
 
-#### **UC06 -  Desativar notificação de início de transmissão ao vivo**
+### **UC06 -  Desativar notificação de início de transmissão ao vivo**
 
 **1 - Descrição**
 
@@ -234,7 +234,7 @@ Este fluxo se inicia quando o usuário que está iniciando uma transmissão ao v
 
 
 
-#### **UC07 -  Compartilhar transmissão ao vivo nos stories**
+### **UC07 -  Compartilhar transmissão ao vivo nos stories**
 
 **1 - Descrição**
 
@@ -265,7 +265,7 @@ Este fluxo se inicia quando o usuário que realizou uma transmissão ao vivo des
 1.  Usuário deve terminar sua transmissão ao vivo
 2.  Usuário deve clicar em &quot;Compartilhar&quot; na parte inferior da tela
 
-#### **UC08 -  Descartar transmissão ao vivo**
+### **UC08 -  Descartar transmissão ao vivo**
 
 **1 - Descrição**
 
@@ -297,7 +297,7 @@ Este fluxo se inicia quando o usuário que realizou uma transmissão ao vivo des
 2.  Usuário deve clicar no ícone de rolagem
 3.  Usuário deve selecionar a opção &quot;Descartar&quot;
 
-#### **UC09 -  Salvar transmissão ao vivo na galeria**
+### **UC09 -  Salvar transmissão ao vivo na galeria**
 
 **1 - Descrição**
 
@@ -330,7 +330,7 @@ Este fluxo se inicia quando o usuário que realizou uma transmissão ao vivo des
 
 
 
-#### **UC10 -  Fazer transmissão compartilhada com outros usuários**
+### **UC10 -  Fazer transmissão compartilhada com outros usuários**
 
 **1 - Descrição**
 
@@ -385,9 +385,9 @@ Este fluxo se inicia quando o usuário deseja iniciar uma transmissão ao vivo c
 
 No passo 3 de ambos os fluxos, a aplicação verificará se o usuário está conectado a internet, se não, o sistema não permitirá o início da transmissão ao vivo
 
-#### **UC11 - Remover usuário da transmissão compartilhada**
+### **UC11 - Remover usuário da transmissão compartilhada**
 
-#### **UC12 - Notificar seguidores**
+### **UC12 - Notificar seguidores**
 
 **1 - Descrição**
 
@@ -424,7 +424,7 @@ No passo 3 de ambos os fluxos, a aplicação verificará se o usuário está con
 
 No passo 3, a aplicação verificará se o usuário está conectado a internet, se não, a notificação fica pendente.
 
-#### **UC13 - Permitir visualização dentro de 24h**
+### **UC13 - Permitir visualização dentro de 24h**
 
 **1 - Descrição**
 
@@ -453,7 +453,7 @@ No passo 3, a aplicação verificará se o usuário está conectado a internet, 
 1.  Instagram verifica o horário que o usuário postou a transmissão
 2.  Após 24 horas, o Instagram retira a publicação, não podendo ser mais vista pelos seguidores
 
-#### **UC14 - Mostrar quem está assistindo a transmissão ao vivo**
+### **UC14 - Mostrar quem está assistindo a transmissão ao vivo**
 
 **1 - Descrição**
 
@@ -482,7 +482,7 @@ Este fluxo se inicia quando o Instagram mostra para o usuário que está transmi
 1.  Instagram verifica quem começou a assistir a transmissão ao vivo
 2.  Instagram mostra o nome do usuário que começou a assistir
 
-#### **UC15 - Mostrar total de pessoas que estão assistindo**
+### **UC15 - Mostrar total de pessoas que estão assistindo**
 
 **1 - Descrição**
 
