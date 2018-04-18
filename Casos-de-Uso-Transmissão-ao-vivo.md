@@ -3,17 +3,6 @@
 
 ![]()
 
-|||
-|--|--|
-|**Descrição**| |
-|**Atores**|Usuário|
-|**Pré-condições**||
-|**Pós-condições**||
-|**Fluxo principal**||
-|**Fluxo Alternativo**||
-|**Fluxo de exceção**||
-
-
 ## Especificação de caso de uso
 
 ### **UC01 - Realizar transmissão ao vivo**
