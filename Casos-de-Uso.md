@@ -33,9 +33,7 @@ Data|Autor(es)|Descrição|Versão
 <p align="justify">O objetivo pretendido com a produção deste artefato é aplicar modelagem de requisitos que sejam capazes de representar características ou comportamentos do software estudado por meio da implementação de casos de uso, utilizados para elicitar requisitos funcionais. 
 
 ## 3. Metodologia
-
-Aqui é colocada a forma como foi construído o artefato em questão, de modo a atingir os objetvos pré estabelecidos.
-___
+<p align="justify">Inicialmente, para elaboração deste documento, os cenários foram separados em tópicos, analisados, em seguida nos dividimos para a realização dos mesmos de modo que todos fossem apresentados da forma mais clara possível. 
 
 ## 4. Casos de Uso
 
