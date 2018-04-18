@@ -30,8 +30,8 @@
 |**Atores**|Usuário|
 |**Pré-condições**|Usuário deve estar logado na aplicação <br> Usuário deve estar conectado à internet|
 |**Pós-condições**|Grupo é criado <br> Usuário e outros usuários podem conversar em uma mesma aba de conversa|
-|**Fluxo principal**|**[FP01]Este fluxo se inicia quando o usuário deseja criar um grupo no direct**<br>1. O Usuário deve clicar no ícone do direct<br>2. Usuário deve clicar no ícone de adicionar usuários ( + )<br>3. Usuário seleciona os usuários que deseja que façam parte do grupo<br>4. Usuário escreve a mensagem que deseja e envia ao grupo criado **[FE01]**|
-|**Fluxo Alternativo**|**[FA01]Usuário deve deslizar para a esquerda quando se encontra no feed**<br>O próximo passo é retornado ao passo 2 do fluxo principal.|
+|**Fluxo principal**|**[FP01] Este fluxo se inicia quando o usuário deseja criar um grupo no direct**<br>1. O Usuário deve clicar no ícone do direct<br>2. Usuário deve clicar no ícone de adicionar usuários ( + )<br>3. Usuário seleciona os usuários que deseja que façam parte do grupo<br>4. Usuário escreve a mensagem que deseja e envia ao grupo criado **[FE01]**|
+|**Fluxo Alternativo**|**[FA01] Usuário deve deslizar para a esquerda quando se encontra no feed**<br>O próximo passo é retornado ao passo 2 do fluxo principal.|
 |**Fluxo de exceção**|**[FE01] Verificação de conexão à internet**<br>No passo 4 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se não, a mensagem não é enviada e o grupo não é criado|
 
 ## UC02 - Alterar nome do grupo
@@ -41,7 +41,7 @@
 |**Atores**|Usuário|
 |**Pré-condições**|Usuário deve estar logado na aplicação <br> Usuário deve estar conectado à internet|
 |**Pós-condições**|Nome do grupo é alterado|
-|**Fluxo principal**|**[FP01]Este fluxo se inicia quando o usuário deseja alterar nome do grupo no direct:**<br>1. O Usuário deve clicar no ícone de configurações de grupo (i)<br>2. Usuário deve inserir novo nome referente ao grupo na primeira linha existente na página de configurações **[FE01]**|
+|**Fluxo principal**|**[FP01] Este fluxo se inicia quando o usuário deseja alterar nome do grupo no direct:**<br>1. O Usuário deve clicar no ícone de configurações de grupo (i)<br>2. Usuário deve inserir novo nome referente ao grupo na primeira linha existente na página de configurações **[FE01]**|
 |**Fluxo de exceção**|**[FE01] Verificação de conexão à internet**<br>No passo 2 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se não, o nome do grupo só poderá ser alterado no momento em que o usuário obtiver conexão com a internet.|
 
 ## UC03 - Adicionar pessoas
@@ -51,7 +51,7 @@
 |**Atores**|Usuário|
 |**Pré-condições**|Usuário deve estar logado na aplicação <br> Usuário deve estar conectado à internet <br> Usuário deve estar inserido em um grupo na aplicação|
 |**Pós-condições**|Pessoas são adicionadas ao grupo<br>Usuário e outras pessoas podem conversar na mesma aba do chat|
-|**Fluxo principal**|**[FP01]Este fluxo se inicia quando o usuário deseja adicionar pessoas ao grupo no direct:**<br>1. O Usuário deve clicar no ícone do direct<br>2. O Usuário deve clicar no ícone de configurações de grupo (i)<br>3. Usuário seleciona os usuários que deseja que façam parte do grupo<br>4. Usuário é notificado antes de concluir a ação de que o novo usuário inserido poderá ter acesso a todas as mensagens anteriores<br>5. Usuário adiciona novas pessoas ao grupo **[FE01]**|
+|**Fluxo principal**|**[FP01] Este fluxo se inicia quando o usuário deseja adicionar pessoas ao grupo no direct:**<br>1. O Usuário deve clicar no ícone do direct<br>2. O Usuário deve clicar no ícone de configurações de grupo (i)<br>3. Usuário seleciona os usuários que deseja que façam parte do grupo<br>4. Usuário é notificado antes de concluir a ação de que o novo usuário inserido poderá ter acesso a todas as mensagens anteriores<br>5. Usuário adiciona novas pessoas ao grupo **[FE01]**|
 |**Fluxo Alternativo**|**[FA01]Usuário deve deslizar para a esquerda quando se encontra no feed**<br>O próximo passo é retornado ao passo 2 do fluxo principal|
 |**Fluxo de exceção**|**[FE01] Verificação de conexão à internet**<br>No passo 2 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se não, o nome do grupo só poderá ser alterado no momento em que o usuário obtiver conexão com a internet.|
 
@@ -62,116 +62,53 @@
 |**Atores**|Usuário|
 |**Pré-condições**|Usuário deve estar logado na aplicação <br> Usuário deve estar conectado à internet <br> Usuário deve estar inserido em um grupo na aplicação|
 |**Pós-condições**|Usuário sai do grupo|
-|**Fluxo principal**|**[FP01]Este fluxo se inicia quando o usuário deseja sair de um grupo no direct:**<br>1. O Usuário deve clicar no ícone do direct<br>2. Usuário entra na aba de conversa<br>3. Usuário deve clicar no ícone de configurações de grupo (i)<br>4. O Usuário deve clicar no botão ‘Sair da conversa’**[FE01]**|
-|**Fluxo Alternativo**|**[FA01]Usuário deve deslizar para a esquerda quando se encontra no feed**<br>O próximo passo é retornado ao passo 2 do fluxo principal|
+|**Fluxo principal**|**[FP01] Este fluxo se inicia quando o usuário deseja sair de um grupo no direct:**<br>1. O Usuário deve clicar no ícone do direct<br>2. Usuário entra na aba de conversa<br>3. Usuário deve clicar no ícone de configurações de grupo (i)<br>4. O Usuário deve clicar no botão ‘Sair da conversa’**[FE01]**|
+|**Fluxo Alternativo**|**[FA01] Usuário deve deslizar para a esquerda quando se encontra no feed**<br>O próximo passo é retornado ao passo 2 do fluxo principal|
 |**Fluxo de exceção**|**[FE01] Verificação de conexão à internet:**<br>No passo 4 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se não, a ação de sair do grupo não será realizada.|
 
 ## UC05 - Mandar Direct
-- **1. Descrição:** Esta funcionalidade é responsável por mandar mensagens a outro usuário da aplicação.
-- **2. Atores:** Usuário
-- **3. Condições:**
-   - **3.1 Pré-condições:**
-      - Usuário deve estar logado na aplicação
-      - Usuário deve estar conectado à internet
-   - **3.2 Pós-condições:**
-      - Usuário consegue se comunicar com outro usuário.
-- **4. Fluxo de eventos:**
-
-   - **4.1 Fluxo principal:**
-      - [FP01]Este fluxo se inicia quando o usuário deseja enviar uma mensagem no direct:
-           1. O Usuário deve clicar no ícone do direct.
-           2. O Usuário deve clicar na conversa do usuário no qual possui conversas anteriores.
-           3. O Usuário digita e envia a mensagem a outro usuário. [FE01]
-
-   - **4.2 Fluxo alternativo:**	
-      - [FA01] Este fluxo se inicia quando o usuário deseja enviar uma mensagem no direct:
-           1. Usuário deve deslizar para a esquerda quando se encontra no feed.
-           O próximo passo retorna ao passo 2 do Fluxo Principal.
-      - [FA02] Este fluxo se inicia quando o usuário deseja enviar uma mensagem no direct:
-           1. O Usuário deve clicar no ícone do direct.
-           2. Usuário pesquisa pelo usuário que deseja iniciar conversa.
-
-   - **4.3 Fluxo de exceção:**
-      - [FE01] Verificação de conexão à internet
-		No passo 3 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se 
-                não, a mensagem só será enviada a outro usuário quando o mesmo estiver conectado à internet.
-
+ |||
+|--|--|
+|**Descrição**|Esta funcionalidade é responsável por mandar mensagens a outro usuário da aplicação|
+|**Atores**|Usuário|
+|**Pré-condições**|Usuário deve estar logado na aplicação <br> Usuário deve estar conectado à internet <br> Usuário deve estar inserido em um grupo na aplicação|
+|**Pós-condições**|Usuário consegue se comunicar com outro usuário|
+|**Fluxo principal**|**[FP01] Este fluxo se inicia quando o usuário deseja enviar uma mensagem no direct:**<br>1. O Usuário deve clicar no ícone do direct<br>2. O Usuário deve clicar na conversa do usuário no qual possui conversas anteriores<br>3. O Usuário digita e envia a mensagem a outro usuário **[FE01]**|
+|**Fluxo Alternativo**|**[FA01] Este fluxo se inicia quando o usuário deseja enviar uma mensagem no direct:**<br>1. Usuário deve deslizar para a esquerda quando se encontra no feed<br>O próximo passo retorna ao passo 2 do Fluxo Principal<br>**[FA02] Este fluxo se inicia quando o usuário deseja enviar uma mensagem no direct:**<br>1. O Usuário deve clicar no ícone do direct<br>2. Usuário pesquisa pelo usuário que deseja iniciar conversa|
+|**Fluxo de exceção**|**[FE01] Verificação de conexão à internet:**<br>No passo 3 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se não, a mensagem só será enviada a outro usuário quando o mesmo estiver conectado à internet|
 
 ## UC06 -  Enviar foto
-- **1. Descrição:** Esta funcionalidade é responsável por enviar foto a outro usuário por meio do direct na aplicação.
-- **2. Atores:** Usuário
-- **3. Condições:**
-   - **3.1 Pré-condições:**
-      - Usuário deve estar logado na aplicação
-      - Usuário deve estar conectado à internet
-   - **3.2 Pós-condições:**
-      - Usuário consegue enviar uma foto a outro usuário.
-- **4. Fluxo de eventos:**
-
-   - **4.1 Fluxo principal:**
-      - [FP01]Este fluxo se inicia quando o usuário deseja enviar uma foto a outro usuário  pelo direct:
-           1. O Usuário deve clicar ou pesquisar pelo usuário que deseja enviar a foto na página do direct.
-           2. O Usuário clica no ícone de foto. 
-           3. O Usuário tira a foto e envia diretamente ao usuário escolhido [FE01]
-
-   - **4.2 Fluxo alternativo:**	
-      - [FA01] Este fluxo se inicia quando o usuário deseja enviar uma foto a outro usuário  pelo direct:
-           1. Usuário entra na aba de direct.
-           2. Usuário clica no ícone de enviar foto ao lado do nome do usuário que deseja encaminhar foto.
-           O próximo passo retorna ao passo 3 do fluxo principal.
-
-   - **4.3 Fluxo de exceção:**
-      - [FE01] Verificação de conexão à internet
-		No passo 3 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se 
-                não, a foto não será enviada.
-
+|||
+|--|--|
+|**Descrição**|Esta funcionalidade é responsável por enviar foto a outro usuário por meio do direct na aplicação|
+|**Atores**|Usuário|
+|**Pré-condições**|Usuário deve estar logado na aplicação <br> Usuário deve estar conectado à internet|
+|**Pós-condições**|Usuário consegue enviar uma foto a outro usuário|
+|**Fluxo principal**|**[FP01] Este fluxo se inicia quando o usuário deseja enviar uma foto a outro usuário  pelo direct:**<br>1. O Usuário deve clicar ou pesquisar pelo usuário que deseja enviar a foto na página do direct<br>2. O Usuário clica no ícone de foto<br>3. O Usuário tira a foto e envia diretamente ao usuário escolhido **[FE01]**|
+|**Fluxo Alternativo**|**[FA01] Este fluxo se inicia usuário deseja enviar uma foto a outro usuário  pelo direct:**<br>1. Usuário entra na aba de direct<br>2. Usuário clica no ícone de enviar foto ao lado do nome do usuário que deseja encaminhar foto<br>O próximo passo retorna ao passo 3 do fluxo principal|
+|**Fluxo de exceção**|**[FE01] Verificação de conexão à internet:**<br>No passo 3 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se não, a foto não será enviada.|
 
 ## UC07 -  Enviar mensagem pela foto
-- **1. Descrição:** Esta funcionalidade é responsável por enviar mensagem em uma foto a outro usuário da aplicação no direct.
-- **2. Atores:** Usuário
-- **3. Condições:**
-   - **3.1 Pré-condições:**
-      - Usuário deve estar logado na aplicação
-      - Usuário deve estar conectado à internet
-   - **3.2 Pós-condições:**
-      - Usuário consegue enviar mensagem em uma foto a outro usuário.
-- **4. Fluxo de eventos:**
-
-   - **4.1 Fluxo principal:**
-      - [FP01]Este fluxo se inicia quando o usuário deseja enviar mensagem em  uma foto a outro usuário  pelo 
-      direct:
-           1. O Usuário deve clicar ou pesquisar pelo usuário que deseja enviar mensagem em uma foto na página 
-           do direct.
-           2. O Usuário clica no ícone de foto com texto.
-           3. O Usuário tira a foto e envia diretamente ao usuário escolhido [FE01]
-
-   - **4.3 Fluxo de exceção:**
-      - [FE01] Verificação de conexão à internet
-		No passo 3 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se 
-                não, a foto com texto não será enviada.
+|||
+|--|--|
+|**Descrição**|Esta funcionalidade é responsável por enviar mensagem em uma foto a outro usuário da aplicação no direct|
+|**Atores**|Usuário|
+|**Pré-condições**|Usuário deve estar logado na aplicação <br> Usuário deve estar conectado à internet|
+|**Pós-condições**|Usuário consegue enviar mensagem em uma foto a outro usuário|
+|**Fluxo principal**|**[FP01] Este fluxo se inicia quando o usuário deseja enviar mensagem em  uma foto a outro usuário  pelo direct:**<br>1. O Usuário deve clicar ou pesquisar pelo usuário que deseja enviar mensagem em uma foto na página do direct<br>2. O Usuário clica no ícone de foto com texto<br>3. O Usuário tira a foto e envia diretamente ao usuário escolhido **[FE01]**|
+|**Fluxo Alternativo**|**[FA01] Este fluxo se inicia usuário deseja enviar uma foto a outro usuário  pelo direct:**<br>1. Usuário entra na aba de direct<br>2. Usuário clica no ícone de enviar foto ao lado do nome do usuário que deseja encaminhar foto<br>O próximo passo retorna ao passo 3 do fluxo principal|
+|**Fluxo de exceção**|**[FE01] Verificação de conexão à internet:**<br>No passo 3 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se não, a foto com texto não será enviada|
 
 ## UC08 - Enviar imagem da galeria
-- **1. Descrição:** Esta funcionalidade é responsável por enviar imagem da galeria a outro usuário da aplicação no direct.
-- **2. Atores:** Usuário
-- **3. Condições:**
-   - **3.1 Pré-condições:**
-      - Usuário deve estar logado na aplicação
-      - Usuário deve estar conectado à internet
-   - **3.2 Pós-condições:**
-      - Usuário consegue enviar imagem de sua galeria a outro usuário.
-- **4. Fluxo de eventos:**
-
-   - **4.1 Fluxo principal:**
-      -  [FP01]Este fluxo se inicia quando o usuário deseja enviar imagem de sua galeria a outro usuário  pelo direct:
-           1. O Usuário deve clicar ou pesquisar pelo usuário que deseja enviar mensagem em uma foto na página 
-           do direct.
-           2. O Usuário clica no ícone de imagem.
-           3. O Usuário escolhe imagem que deseja enviar e encaminha [FE01]
-
-   - **4.3 Fluxo de exceção:**
-      - [FE01] Verificação de conexão à internet
-		No passo 3 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se 
-                não, a imagem não será enviada.
+|||
+|--|--|
+|**Descrição**|Esta funcionalidade é responsável por enviar imagem da galeria a outro usuário da aplicação no direct|
+|**Atores**|Usuário|
+|**Pré-condições**|Usuário deve estar logado na aplicação <br> Usuário deve estar conectado à internet|
+|**Pós-condições**|Usuário consegue enviar imagem de sua galeria a outro usuário|
+|**Fluxo principal**|**[FP01]Este fluxo se inicia quando o usuário deseja enviar imagem de sua galeria a outro usuário  pelo direct:**<br>1. O Usuário deve clicar ou pesquisar pelo usuário que deseja enviar mensagem em uma foto na página do direct<br>2. O Usuário clica no ícone de imagem<br>3. O Usuário escolhe imagem que deseja enviar e encaminha**[FE01]**|
+|**Fluxo Alternativo**|**[FA01] Este fluxo se inicia usuário deseja enviar uma foto a outro usuário  pelo direct:**<br>1. Usuário entra na aba de direct<br>2. Usuário clica no ícone de enviar foto ao lado do nome do usuário que deseja encaminhar foto<br>O próximo passo retorna ao passo 3 do fluxo principal|
+|**Fluxo de exceção**|**[FE01] Verificação de conexão à internet:**<br>	No passo 3 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se não, a imagem não será enviada|
 
 ## UC09 - Curtir mensagem no direct
 - **1. Descrição:** Esta funcionalidade é responsável por curtir comentário de outro usuário da aplicação no direct.
