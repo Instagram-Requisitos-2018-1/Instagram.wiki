@@ -17,6 +17,10 @@
 - [UC09 - Comentar publicação](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral#uc09---comentar-publicação)
 - [UC10 - Curtir publicação](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral#uc10---curtir-publicação)
 - [UC11 - Mandar Direct](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral#uc11---mandar-direct)
+- [UC12 - Postar stories](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral#uc12---postar-stories)
+- [UC13 - Realizar transmissão ao vivo](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral#uc13---realizar-transmissao-ao-vivo)
+- [UC14 - Pesquisar usuário/hashtag/lugar](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral#uc14---pesquisar-usuario/hashtag/lugar)
+- [UC15 - Visualizar atividade](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral#uc15---visualizar-atividade)
 
 ---
 
