@@ -31,7 +31,7 @@
 |**Pré-condições**|Usuário deve estar logado na aplicação <br> Usuário deve estar conectado à internet|
 |**Pós-condições**|Grupo é criado <br> Usuário e outros usuários podem conversar em uma mesma aba de conversa|
 |**Fluxo principal**|**[FP01]Este fluxo se inicia quando o usuário deseja criar um grupo no direct**<br>1. O Usuário deve clicar no ícone do direct<br>2. Usuário deve clicar no ícone de adicionar usuários ( + )<br>3. Usuário seleciona os usuários que deseja que façam parte do grupo<br>4. Usuário escreve a mensagem que deseja e envia ao grupo criado **[FE01]**|
-|**Fluxo Alternativo**|**[FA01]Este fluxo se inicia quando o usuário deseja criar um grupo no direct:**<br>1. Usuário deve deslizar para a esquerda quando se encontra no feed;<br>O próximo passo é retornado ao passo 2 do fluxo principal.|
+|**Fluxo Alternativo**|**[FA01]Usuário deve deslizar para a esquerda quando se encontra no feed**<br>O próximo passo é retornado ao passo 2 do fluxo principal.|
 |**Fluxo de exceção**|**[FE01] Verificação de conexão à internet**<br>No passo 4 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se não, a mensagem não é enviada e o grupo não é criado|
 
 ## UC02 - Alterar nome do grupo
@@ -52,7 +52,7 @@
 |**Pré-condições**|Usuário deve estar logado na aplicação <br> Usuário deve estar conectado à internet <br> Usuário deve estar inserido em um grupo na aplicação|
 |**Pós-condições**|Pessoas são adicionadas ao grupo<br>Usuário e outras pessoas podem conversar na mesma aba do chat|
 |**Fluxo principal**|**[FP01]Este fluxo se inicia quando o usuário deseja adicionar pessoas ao grupo no direct:**<br>1. O Usuário deve clicar no ícone do direct<br>2. O Usuário deve clicar no ícone de configurações de grupo (i)<br>3. Usuário seleciona os usuários que deseja que façam parte do grupo<br>4. Usuário é notificado antes de concluir a ação de que o novo usuário inserido poderá ter acesso a todas as mensagens anteriores<br>5. Usuário adiciona novas pessoas ao grupo **[FE01]**|
-|**Fluxo Alternativo**|**[FA01]Este fluxo se inicia quando o deseja adicionar pessoas ao grupo no direct:**<br>1. Usuário deve deslizar para a esquerda quando se encontra no feed<br>O próximo passo é retornado ao passo 2 do fluxo principal|
+|**Fluxo Alternativo**|**[FA01]Usuário deve deslizar para a esquerda quando se encontra no feed**<br>O próximo passo é retornado ao passo 2 do fluxo principal|
 |**Fluxo de exceção**|**[FE01] Verificação de conexão à internet**<br>No passo 2 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se não, o nome do grupo só poderá ser alterado no momento em que o usuário obtiver conexão com a internet.|
 
 ## UC04 - Sair da conversa
@@ -63,7 +63,7 @@
 |**Pré-condições**|Usuário deve estar logado na aplicação <br> Usuário deve estar conectado à internet <br> Usuário deve estar inserido em um grupo na aplicação|
 |**Pós-condições**|Usuário sai do grupo|
 |**Fluxo principal**|**[FP01]Este fluxo se inicia quando o usuário deseja sair de um grupo no direct:**<br>1. O Usuário deve clicar no ícone do direct<br>2. Usuário entra na aba de conversa<br>3. Usuário deve clicar no ícone de configurações de grupo (i)<br>4. O Usuário deve clicar no botão ‘Sair da conversa’**[FE01]**|
-|**Fluxo Alternativo**|**[FA01]Este fluxo se inicia quando o usuário deseja sair de um grupo no direct:**<br>1. Usuário deve deslizar para a esquerda quando se encontra no feed<br>O próximo passo é retornado ao passo 2 do fluxo principal|
+|**Fluxo Alternativo**|**[FA01]Usuário deve deslizar para a esquerda quando se encontra no feed**<br>O próximo passo é retornado ao passo 2 do fluxo principal|
 |**Fluxo de exceção**|**[FE01] Verificação de conexão à internet:**<br>No passo 4 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se não, a ação de sair do grupo não será realizada.|
 
 ## UC05 - Mandar Direct
