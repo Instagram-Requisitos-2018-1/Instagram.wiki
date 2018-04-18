@@ -106,141 +106,65 @@
 |**Atores**|Usuário|
 |**Pré-condições**|Usuário deve estar logado na aplicação <br> Usuário deve estar conectado à internet|
 |**Pós-condições**|Usuário consegue enviar imagem de sua galeria a outro usuário|
-|**Fluxo principal**|**[FP01]Este fluxo se inicia quando o usuário deseja enviar imagem de sua galeria a outro usuário  pelo direct:**<br>1. O Usuário deve clicar ou pesquisar pelo usuário que deseja enviar mensagem em uma foto na página do direct<br>2. O Usuário clica no ícone de imagem<br>3. O Usuário escolhe imagem que deseja enviar e encaminha**[FE01]**|
-|**Fluxo Alternativo**|**[FA01] Este fluxo se inicia usuário deseja enviar uma foto a outro usuário  pelo direct:**<br>1. Usuário entra na aba de direct<br>2. Usuário clica no ícone de enviar foto ao lado do nome do usuário que deseja encaminhar foto<br>O próximo passo retorna ao passo 3 do fluxo principal|
+|**Fluxo principal**|**[FP01]Este fluxo se inicia quando o usuário deseja enviar imagem de sua galeria a outro usuário  pelo direct:**<br>1. O Usuário deve clicar ou pesquisar pelo usuário que deseja enviar uma imagem de sua galeria <br>2. O Usuário clica no ícone da galeria<br>3. O Usuário escolhe imagem que deseja enviar e encaminha **[FE01]**|
 |**Fluxo de exceção**|**[FE01] Verificação de conexão à internet:**<br>	No passo 3 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se não, a imagem não será enviada|
 
 ## UC09 - Curtir mensagem no direct
-- **1. Descrição:** Esta funcionalidade é responsável por curtir comentário de outro usuário da aplicação no direct.
-- **2. Atores:** Usuário
-- **3. Condições:**
-   - **3.1 Pré-condições:**
-      - Usuário deve estar logado na aplicação
-      - Usuário deve estar conectado à internet
-   - **3.2 Pós-condições:**
-      - Usuário consegue curtir o comentário de outro usuário.
-- **4. Fluxo de eventos:**
-
-   - **4.1 Fluxo principal:**
-      -  [FP01]Este fluxo se inicia quando o usuário deseja curtir o comentário de outro usuário  no chat do direct:
-           1. O Usuário deve estar conversando com outro usuário pelo direct.
-           2. O Usuário clica no ícone de curtir que possui a forma de um coração e interage com o comentário do 
-           outro usuário [FE01]
-
-   - **4.3 Fluxo de exceção:**
-      - [FE01] Verificação de conexão à internet
-		No passo 2 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se 
-                não, o usuário não conseguirá curtir o comentário do outro usuário no chat. 
-
+|||
+|--|--|
+|**Descrição**|Esta funcionalidade é responsável por curtir comentário de outro usuário da aplicação no direct|
+|**Atores**|Usuário|
+|**Pré-condições**|Usuário deve estar logado na aplicação <br> Usuário deve estar conectado à internet|
+|**Pós-condições**|Usuário consegue curtir o comentário de outro usuário|
+|**Fluxo principal**|**[FP01] Este fluxo se inicia quando o usuário deseja curtir o comentário de outro usuário  no chat do direct:**<br>1. O Usuário deve estar conversando com outro usuário pelo direct<br>2. O Usuário clica no ícone de curtir que possui a forma de um coração e interage com o comentário do outro usuário **[FE01]**|
+|**Fluxo de exceção**|**[FE01] Verificação de conexão à internet:**<br>	No passo 2 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se não, o usuário não conseguirá curtir o comentário do outro usuário no chat|
+		
 ## UC10 - Bloquear usuário.
-- **1. Descrição:** Esta funcionalidade é responsável por bloquear outro usuário no direct da aplicação.
-- **2. Atores:** Usuário
-- **3. Condições:**
-   - **3.1 Pré-condições:**
-      - Usuário deve estar logado na aplicação
-      - Usuário deve estar conectado à internet
-   - **3.2 Pós-condições:**
-      - Usuário consegue bloquear outro usuário no direct.
-- **4. Fluxo de eventos:**
-
-   - **4.1 Fluxo principal:**
-      -  [FP01]Este fluxo se inicia quando o usuário deseja bloquear outro usuário  no chat do direct:
-           1. O Usuário deve entrar no chat do usuário que deseja bloquear.
-           2. O Usuário deve clicar no ícone de configurações (i).
-           3. Em seguida o usuário deve clicar em ‘Bloquear usuário’. Logo o usuário estará bloqueado. [FE01]
-
-   - **4.3 Fluxo de exceção:**
-      - [FE01] Verificação de conexão à internet
-		No passo 3 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se 
-                não, o usuário não conseguirá bloquear outro usuário no chat. 
-
+|||
+|--|--|
+|**Descrição**|Esta funcionalidade é responsável por bloquear outro usuário no direct da aplicação|
+|**Atores**|Usuário|
+|**Pré-condições**|Usuário deve estar logado na aplicação <br> Usuário deve estar conectado à internet|
+|**Pós-condições**|Usuário consegue bloquear outro usuário no direct|
+|**Fluxo principal**|**[FP01] Este fluxo se inicia quando o usuário deseja bloquear outro usuário  no chat do direct:**<br>1. O Usuário deve entrar no chat do usuário que deseja bloquear<br>2. O Usuário deve clicar no ícone de configurações (i)<br>3. Em seguida o usuário deve clicar em ‘Bloquear usuário’. Logo o usuário estará bloqueado **[FE01]**|
+|**Fluxo de exceção**|**[FE01] Verificação de conexão à internet:**<br>No passo 3 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se não, o usuário não conseguirá bloquear outro usuário no chat|
 
 ## UC11 - Denunciar Usuário.
-- **1. Descrição:** Esta funcionalidade é responsável por denunciar outro usuário no direct da aplicação.
-- **2. Atores:** Usuário
-- **3. Condições:**
-   - **3.1 Pré-condições:**
-      - Usuário deve estar logado na aplicação
-      - Usuário deve estar conectado à internet
-   - **3.2 Pós-condições:**
-      - Usuário recebe uma notificação perguntando se é Spam ou Impróprio.
-      - Usuário denuncia outro usuário.
-- **4. Fluxo de eventos:**
-
-   - **4.1 Fluxo principal:**
-      -  [FP01]Este fluxo se inicia quando o usuário deseja denunciar outro usuário no chat do direct:
-           1. O Usuário deve entrar no chat do usuário que deseja denunciar.
-           2. O Usuário deve clicar no ícone de configurações de grupo (i).
-           3. Em seguida o usuário deve clicar em ‘Denunciar...’. 
-           4. Usuário é notificado perguntando se a denúncia é em relação a spam ou conteúdo impróprio.
-           5. Denuncia é realizada  [FE01]
-
-   - **4.3 Fluxo de exceção:**
-      - [FE01] Verificação de conexão à internet
-		No passo 5 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se 
-                não, o usuário não conseguirá denunciar outro usuário no chat. 
-
+|||
+|--|--|
+|**Descrição**|Esta funcionalidade é responsável por denunciar outro usuário no direct da aplicação|
+|**Atores**|Usuário|
+|**Pré-condições**|Usuário deve estar logado na aplicação <br> Usuário deve estar conectado à internet|
+|**Pós-condições**|Usuário recebe uma notificação perguntando se é Spam ou Impróprio<br>Usuário denuncia outro usuário|
+|**Fluxo principal**|**[FP01]Este fluxo se inicia quando o usuário deseja denunciar outro usuário no chat do direct:**<br>1. O Usuário deve entrar no chat do usuário que deseja denunciar<br>2. O Usuário deve clicar no ícone de configurações de grupo (i)<br>3. Em seguida o usuário deve clicar em ‘Denunciar...’<br>4. Usuário é notificado perguntando se a denúncia é em relação a spam ou conteúdo impróprio<br>5. Denuncia é realizada **[FE01]**|
+|**Fluxo de exceção**|**[FE01] Verificação de conexão à internet:**<br>No passo 5 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se não, o usuário não conseguirá denunciar outro usuário no chat.|
 
 ## UC12 - Selecionar usuário para iniciar chat.
-- **1. Descrição:** Esta funcionalidade é responsável selecionar usuário no direct da aplicação para iniciar conversa.
-- **2. Atores:** Usuário
-- **3. Condições:**
-   - **3.1 Pré-condições:**
-      - Usuário deve estar logado na aplicação
-      - Usuário deve estar conectado à internet
-   - **3.2 Pós-condições:**
-      - É aberta uma aba de chat entre os dois usuários.
-- **4. Fluxo de eventos:**
-
-   - **4.1 Fluxo principal:**
-      -  [FP01]Este fluxo se inicia quando o usuário deseja selecionar outro usuário no chat do direct para iniciar conversa:
-           1. O Usuário deve selecionar uma das opções de usuários ou realizar uma pesquisa de usuário na barra 
-           de pesquisa superior.
-           2.  É aberta uma aba de chat entre os dois usuários.
+|||
+|--|--|
+|**Descrição**|Esta funcionalidade é responsável selecionar usuário no direct da aplicação para iniciar conversa|
+|**Atores**|Usuário|
+|**Pré-condições**|Usuário deve estar logado na aplicação <br> Usuário deve estar conectado à internet|
+|**Pós-condições**|É aberta uma aba de chat entre os dois usuários|
+|**Fluxo principal**|**[FP01] Este fluxo se inicia quando o usuário deseja selecionar outro usuário no chat do direct para iniciar conversa::**<br>1. O Usuário deve selecionar uma das opções de usuários ou realizar uma pesquisa de usuário na barra de pesquisa superior<br>2. É aberta uma aba de chat entre os dois usuários **[FE01]**|
 
 ## UC13 - Silenciar notificação.
-- **1. Descrição:** Esta funcionalidade é responsável por silenciar notificação de outro usuário no direct da aplicação.
-- **2. Atores:** Usuário
-- **3. Condições:**
-   - **3.1 Pré-condições:**
-      - Usuário deve estar logado na aplicação
-      - Usuário deve estar conectado à internet
-   - **3.2 Pós-condições:**
-      - Usuário consegue silenciar notificações de outro usuário no chat do direct.
-- **4. Fluxo de eventos:**
-
-   - **4.1 Fluxo principal:**
-      -  [FP01]Este fluxo se inicia quando o usuário deseja silenciar notificações de outro usuário no chat do direct:
-           1. O Usuário deve entrar no chat do usuário que deseja silenciar notificações.
-           2. O Usuário deve clicar no ícone de configurações de grupo (i).
-           3. Em seguida deve ativar a barra ‘Silenciar notificações’ e assim a ação é concluída [FE01]
-
-   - **4.3 Fluxo de exceção:**
-      - [FE01] Verificação de conexão à internet
-		No passo 3 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se 
-                não, o usuário não conseguirá denunciar outro usuário no chat. 
- 
-
+|||
+|--|--|
+|**Descrição**|Esta funcionalidade é responsável por silenciar notificação de outro usuário no direct da aplicação|
+|**Atores**|Usuário|
+|**Pré-condições**|Usuário deve estar logado na aplicação <br> Usuário deve estar conectado à internet|
+|**Pós-condições**|Usuário consegue silenciar notificações de outro usuário no chat do direct|
+|**Fluxo principal**|**[FP01] Este fluxo se inicia quando o usuário deseja silenciar notificações de outro usuário no chat do direct:**<br>1. O Usuário deve entrar no chat do usuário que deseja silenciar notificações<br>2. O Usuário deve clicar no ícone de configurações de grupo (i)<br>3. Em seguida deve ativar a barra ‘Silenciar notificações’ e assim a ação é concluída **[FE01]**|
+|**Fluxo de exceção**|**[FE01] Verificação de conexão à internet:**<br>No passo 3 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se não, o usuário não conseguirá denunciar outro usuário no chat|
 
 ## UC14 - Compartilhar Publicação
-- **1. Descrição:** Esta funcionalidade é responsável por compartilhar publicação com outro usuário pelo direct da aplicação.
-- **2. Atores:** Usuário
-- **3. Condições:**
-   - **3.1 Pré-condições:**
-      - Usuário deve estar logado na aplicação
-      - Usuário deve estar conectado à internet
-   - **3.2 Pós-condições:**
-      - Usuário consegue compartilhar publicação com outro usuário no chat do direct.
-- **4. Fluxo de eventos:**
-
-   - **4.1 Fluxo principal:**
-      -  [FP01]Este fluxo se inicia quando o usuário deseja compartilhar publicação com outro usuário no chat do direct:
-           1. O Usuário deve clicar no ícone de encaminhamento de publicação.
-           2. Usuário seleciona o usuário para quem deseja enviar publicação.
-           3. Usuário pode escolher escrever ou não uma mensagem antes de encaminhar publicação.
-           4. Usuário envia publicação.[FE01]
-
-   - **4.3 Fluxo de exceção:**
-      - [FE01] Verificação de conexão à internet
-		No passo 4 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se 
-                não, o usuário não compartilha publicação com outro usuário no chat.
+|||
+|--|--|
+|**Descrição**|Esta funcionalidade é responsável por compartilhar publicação com outro usuário pelo direct da aplicação|
+|**Atores**|Usuário|
+|**Pré-condições**|Usuário deve estar logado na aplicação <br> Usuário deve estar conectado à internet|
+|**Pós-condições**|Usuário consegue compartilhar publicação com outro usuário no chat do direct|
+|**Fluxo principal**|**[FP01]Este fluxo se inicia quando o usuário deseja compartilhar publicação com outro usuário no chat do direct:**<br>1. O Usuário deve clicar no ícone de encaminhamento de publicação<br>2. Usuário seleciona o usuário para quem deseja enviar publicação<br>3. Usuário pode escolher escrever ou não uma mensagem antes de encaminhar publicação<br>4. Usuário envia publicação **[FE01]**|
+|**Fluxo de exceção**|**[FE01] Verificação de conexão à internet:**<br>No passo 3 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se não, o usuário não conseguirá denunciar outro usuário no chat|
+partilha publicação com outro usuário no chat.
