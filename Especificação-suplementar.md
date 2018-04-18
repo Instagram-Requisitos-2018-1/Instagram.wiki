@@ -78,7 +78,7 @@ O documento está organizado da seguinte maneira:
 <p align="justify">Quando inseridos dados pessoais do usuário, o sistema deve mantê-los protegidos de qualquer influência externa.
 
 ## 5. Suportabilidade
-<p align="justify">O usuário conseguirá utilizar o aplicativo em várias plataformas, como dispositivos móveis IOS e Android, Tablets e plataformas computacionais, na versão Web.
+<p align="justify">O usuário conseguirá utilizar o aplicativo em várias plataformas, como dispositivos móveis IOS, Android, Windows phone e plataformas computacionais, na versão Web.
 
 ### 5.1. Requisito de Suportabilidade Um
 <p align="justify">A linguagem de programação deve ser multiplataforma, a qual pode ser utilizada em qualquer sistema operacional.
@@ -102,5 +102,6 @@ O documento está organizado da seguinte maneira:
 ### 7.3. Interfaces de Software
 - Android
 - IOS
+- Windows Phone
 - Navegadores Web
 
