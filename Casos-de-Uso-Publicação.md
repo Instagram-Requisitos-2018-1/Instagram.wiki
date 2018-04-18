@@ -1,7 +1,18 @@
+# Diagrama
 ![Diagrama](http://uploaddeimagens.com.br/images/001/379/021/original/CasoDeUso_Postagem.jpg?1524064863)
 
 
 
+
+# Especificações de casos de uso
+- [UC01 - Publicar foto/vídeo](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Publica%C3%A7%C3%A3o#uc01---publicar-fotov%C3%ADdeo)
+- [UC02 - Escolher Foto/Vídeo](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Publica%C3%A7%C3%A3o#uc02---escolher-fotov%C3%ADdeo)
+- [UC03 - Tirar Foto/Vídeo](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Publica%C3%A7%C3%A3o#uc03---tirar-fotov%C3%ADdeo)
+- [UC04 - Selecionar Foto/Vídeo da Galeria](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Publica%C3%A7%C3%A3o#uc04---selecionar-fotov%C3%ADdeo-da-galeria)
+- [UC05 - Editar Foto/Vídeo](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Publica%C3%A7%C3%A3o#uc05---editar-fotov%C3%ADdeo)
+- [UC06 - Adicionar legenda](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Publica%C3%A7%C3%A3o#uc06---adicionar-legenda)
+- [UC07 - Marcar usuário/lugares](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Publica%C3%A7%C3%A3o#uc07---marcar-usu%C3%A1riolugares)
+- [UC08 - Compartilhar com outras redes sociais](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Publica%C3%A7%C3%A3o#uc08---compartilhar-com-outras-redes-sociais)
 
 
 ## UC01 - Publicar foto/vídeo
