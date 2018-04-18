@@ -2,8 +2,8 @@
 
 Data|Autor(es)|Descrição|Versão
 -|-|-|-
-18/04/2018|Lucas Lermen|<p align="justify">Iniciando documento”|0.1
-18/04/2018|Gabriela Moraes, Lucas Lermen, Maria Luiza |<p align="justify">Elaborando documento”|0.2
+18/04/2018|Lucas Lermen|<p align="justify">Iniciando documento|0.1
+18/04/2018|Gabriela Moraes, Lucas Lermen, Maria Luiza |<p align="justify">Elaborando documento|0.2
 
 1. [Introdução](#1-introdução)    
 1.1. [Finalidade](#11-finalidade)    
