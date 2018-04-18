@@ -45,8 +45,8 @@
 |**Atores**|Usuário|
 |**Pré-condições**|O usuário deve estar logado na aplicação|
 |**Pós-condições**|O usuário deverá ter enviado um stories a outro(s) usuário(s)|
-|**Fluxo principal**|O usuário captura uma foto/vídeo [UC03]<br>O usuário clica em “Enviar para” no canto inferior direito da página<br>O usuário seleciona para quem ele deseja enviar o stories [FA01][FA02]<br>
-O usuário clica em “Concluir” [FE01]<br>Stories é enviado|
+|**Fluxo principal**|1. O usuário captura uma foto/vídeo [UC03]<br>2. O usuário clica em “Enviar para” no canto inferior direito da página<br>3. O usuário seleciona para quem ele deseja enviar o stories [FA01][FA02]<br>
+4. O usuário clica em “Concluir” [FE01]<br>5. Stories é enviado|
 
 
 ## UC03 - Capturar Foto/Vídeo
@@ -56,8 +56,8 @@ O usuário clica em “Concluir” [FE01]<br>Stories é enviado|
 |**Atores**|Usuário|
 |**Pré-condições**|O usuário deve estar logado na aplicação|
 |**Pós-condições**|O usuário deve ter capturado uma foto/vídeo|
-|**Fluxo principal**|O usuário entra na página de captura de foto/vídeo para stories<br>Usuário captura uma foto/vídeo [FA01][FA02][FA04]<br>Foto/vídeo capturado fica disponível para usuário [FA03][FA04]|
-|**Fluxo Alternativo**|<b>FA01 - Selecionar Foto/Vídeo da Galeria [UC04]<br>FA02 - Tirar Foto/Vídeo<br>FA03 - Personalizar Foto/Vídeo<br>FA04 - Salvar Foto/Vídeo na Galeria</b>|
+|**Fluxo principal**|1. O usuário entra na página de captura de foto/vídeo para stories<br>2. Usuário captura uma foto/vídeo [FA01][FA02][FA04]<br>3. Foto/vídeo capturado fica disponível para usuário [FA03][FA04]|
+|**Fluxos Alternativos**|<b>FA01 - Selecionar Foto/Vídeo da Galeria [UC04]<br>FA02 - Tirar Foto/Vídeo [UC05]<br>FA03 - Personalizar Foto/Vídeo [UC06]<br>FA04 - Salvar Foto/Vídeo na Galeria [UC07]</b>|
 
 ## UC04 - Selecionar Foto/Vídeo da Galeria
 |||
@@ -66,7 +66,7 @@ O usuário clica em “Concluir” [FE01]<br>Stories é enviado|
 |**Atores**|Usuário|
 |**Pré-condições**|O usuário deve estar logado na aplicação e deve ter ao menos uma foto/vídeo na galeria para ser selecionada|
 |**Pós-condições**|O usuário deve ter uma foto/vídeo da sua galeria disponível|
-|**Fluxo principal**|O usuário clica no ícone de galeria no canto inferior esquerdo da página<br>O usuário seleciona pasta onde deseja procurar foto/vídeo<br>O usuário seleciona foto/vídeo<br>Foto/Vídeo fica disponível para usuário|
+|**Fluxo principal**|1. O usuário clica no ícone de galeria no canto inferior esquerdo da página<br>2. O usuário seleciona pasta onde deseja procurar foto/vídeo<br>3. O usuário seleciona foto/vídeo<br>4. Foto/Vídeo fica disponível para usuário|
 
 ## UC05 - Tirar Foto/Vídeo
 |||
@@ -75,7 +75,7 @@ O usuário clica em “Concluir” [FE01]<br>Stories é enviado|
 |**Atores**|Usuário|
 |**Pré-condições**|O usuário deve estar logado na aplicação|
 |**Pós-condições**|O usuário deve ter uma foto/vídeo disponível|
-|**Fluxo principal**|O usuário clica no botão redondo na parte inferior da página para tirar uma foto ou pressiona o mesmo para gravar um vídeo<br>Foto/vídeo fica disponível para usuário|
+|**Fluxo principal**|1. O usuário clica no botão redondo na parte inferior da página para tirar uma foto ou pressiona o mesmo para gravar um vídeo<br>2. Foto/vídeo fica disponível para usuário|
 
 ## UC06 - Personalizar Foto/Vídeo
 |||
@@ -84,7 +84,7 @@ O usuário clica em “Concluir” [FE01]<br>Stories é enviado|
 |**Atores**|Usuário|
 |**Pré-condições**|O usuário deve estar logado na aplicação e deve ter capturado uma foto/vídeo|
 |**Pós-condições**|O usuário deverá ter personalizado a foto/vídeo capturado|
-|**Fluxo principal**|O usuário pode clicar no ícone de adesivos para adicionar à foto/vídeo adesivos, localizações, enquetes, gifs, hashtags, datas, temperaturas e/ou fotos<br>O usuário pode clicar no ícone de texto ou em qualquer parte da foto/vídeo para adicionar textos<br>O usuário pode escolher uma cor para o texto<br>O usuário pode aumentar ou diminuir o texto<br>O usuário pode mudar o estilo do texto<br>O usuário pode escolher o posicionamento do texto<br>O usuário pode adicionar o texto<br>O usuário pode mover e redimensionar itens adicionados na foto/vídeo<br>O usuário pode mover itens adicionados para a lixeira para removê-los<br>O usuário pode escolher um efeito para a foto/vídeo<br>O usuário conclui e personalização|
+|**Fluxo principal**|1. O usuário pode clicar no ícone de adesivos para adicionar à foto/vídeo adesivos, localizações, enquetes, gifs, hashtags, datas, temperaturas e/ou fotos<br>2. O usuário pode clicar no ícone de texto ou em qualquer parte da foto/vídeo para adicionar textos<br>3. O usuário pode escolher uma cor para o texto<br>4. O usuário pode aumentar ou diminuir o texto<br>5. O usuário pode mudar o estilo do texto<br>6. O usuário pode escolher o posicionamento do texto<br>7. O usuário pode adicionar o texto<br>8. O usuário pode mover e redimensionar itens adicionados na foto/vídeo<br>9. O usuário pode mover itens adicionados para a lixeira para removê-los<br>10. O usuário pode escolher um efeito para a foto/vídeo<br>11. O usuário conclui e personalização|
 
 ## UC07 - Salvar Foto/Vídeo na Galeria
 |||
@@ -93,7 +93,7 @@ O usuário clica em “Concluir” [FE01]<br>Stories é enviado|
 |**Atores**|Usuário|
 |**Pré-condições**|O usuário deve estar logado na aplicação e deve ter capturado uma foto/vídeo|
 |**Pós-condições**|O usuário deverá a foto/vídeo capturado salvo na sua galeria|
-|**Fluxo principal**|O usuário clica em “Salvar” no canto inferior esquerdo da página<br>Foto/vídeo é salvo na galeria|
+|**Fluxo principal**|1. O usuário clica em “Salvar” no canto inferior esquerdo da página<br>2. Foto/vídeo é salvo na galeria|
 
 ## UC08 - Ver Quem Visualizou Stories Publicado
 |||
@@ -102,7 +102,7 @@ O usuário clica em “Concluir” [FE01]<br>Stories é enviado|
 |**Atores**|Usuário|
 |**Pré-condições**|O usuário deve estar logado na aplicação e deve ter publicado um stories|
 |**Pós-condições**|O usuário deverá ter visto quem visualizou seu stories|
-|**Fluxo principal**|O usuário visualiza seus stories [UC13]<br>O usuário navega até stories desejado<br>O usuário clica em “Visualizado por…” no canto inferior esquerdo da página<br>O usuário vê quem visualizou seu stories|
+|**Fluxo principal**|1. O usuário visualiza seus stories [UC13]<br>2. O usuário navega até stories desejado<br>3. O usuário clica em “Visualizado por…” no canto inferior esquerdo da página<br>4. O usuário vê quem visualizou seu stories|
 
 
 ## UC09 - Destacar Stories Publicado
@@ -112,8 +112,8 @@ O usuário clica em “Concluir” [FE01]<br>Stories é enviado|
 |**Atores**|Usuário|
 |**Pré-condições**|O usuário deve estar logado na aplicação, deve ter publicado um stories e deve ter conexão com a internet|
 |**Pós-condições**|O usuário deverá ter o stories destacado, visível no seu perfil pelo tempo desejado por ele|
-|**Fluxo principal**|O usuário visualiza seus stories [UC13]<br>O usuário clica em “Destacar” no canto inferior esquerdo da página<br>O usuário seleciona o destaque que quer colocar o stories ou cria um novo destaque [FE01]<br>O stories é colocado no destaque selecionado<br>O stories fica disponível no perfil do usuário|
-|**Fluxo de exceção**|Se não houver conexão com a Internet, o sistema exibe uma mensagem de erro|
+|**Fluxo principal**|1. O usuário visualiza seus stories [UC13]<br>2. O usuário clica em “Destacar” no canto inferior esquerdo da página<br>3. O usuário seleciona o destaque que quer colocar o stories ou cria um novo destaque [FE01]<br>4. O stories é colocado no destaque selecionado<br>5. O stories fica disponível no perfil do usuário|
+|**Fluxo de exceção**|**FE01 - Conexão com a Internet**<br>Se não houver conexão com a internet, o sistema deverá mostrar uma mensagem de erro|
 
 ## UC10 - Compartilhar Stories Publicado Como Publicação
 |||
@@ -122,8 +122,8 @@ O usuário clica em “Concluir” [FE01]<br>Stories é enviado|
 |**Atores**|Usuário|
 |**Pré-condições**|O usuário deve estar logado na aplicação, deve ter publicado um stories e deve ter conexão com a internet.|
 |**Pós-condições**|O usuário deverá ter o stories compartilhado como uma publicação no seu perfil|
-|**Fluxo principal**|O usuário visualiza seu stories [UC13]<br>O usuário clica em “Mais” no canto inferior direito da página<br>O usuário clica em “Compartilhar como publicação…” [FE01]<br>O usuário publica stories em seu perfil|
-|**Fluxo de exceção**|Se não houver conexão com a Internet, o sistema exibe uma mensagem de erro.|
+|**Fluxo principal**|1. O usuário visualiza seu stories [UC13]<br>2. O usuário clica em “Mais” no canto inferior direito da página<br>3. O usuário clica em “Compartilhar como publicação…” [FE01]<br>4. O usuário publica stories em seu perfil|
+|**Fluxo de exceção**|**FE01 - Conexão com a Internet**<br>Se não houver conexão com a internet, o sistema deverá mostrar uma mensagem de erro|
 
 ## UC11 - Enviar Stories Publicado
 |||
@@ -132,8 +132,8 @@ O usuário clica em “Concluir” [FE01]<br>Stories é enviado|
 |**Atores**|Usuário|
 |**Pré-condições**|O usuário deve estar logado na aplicação, deve ter publicado um stories e deve ter conexão com a internet|
 |**Pós-condições**|O usuário deverá ter o enviado aos usuários que ele selecionar como mensagem no chat do direct|
-|**Fluxo principal**|O usuário visualiza seus stories [UC13]<br>O usuário clica em “Mais” no canto inferior direito da página<br>O usuário clica em “Enviar para…”<br>O usuário seleciona para quem ele deseja enviar stories<br>O usuário clica em “Enviar” [FE01]<br>Stories é enviado como mensagem no chat do direct para usuários selecionados|
-|**Fluxo de exceção**|Se não houver conexão com a Internet, o sistema exibe uma mensagem de erro|
+|**Fluxo principal**|1. O usuário visualiza seus stories [UC13]<br>2. O usuário clica em “Mais” no canto inferior direito da página<br>3. O usuário clica em “Enviar para…”<br>4. O usuário seleciona para quem ele deseja enviar stories<br>5. O usuário clica em “Enviar” [FE01]<br>6. Stories é enviado como mensagem no chat do direct para usuários selecionados|
+|**Fluxo de exceção**|**FE01 - Conexão com a Internet**<br>Se não houver conexão com a internet, o sistema deverá mostrar uma mensagem de erro|
 
 ## UC12 - Excluir Stories Publicado
 |||
@@ -143,8 +143,8 @@ O usuário clica em “Concluir” [FE01]<br>Stories é enviado|
 |**Pré-condições**|O usuário deve estar logado na aplicação, deve ter publicado um stories e deve ter conexão com a internet.
 |
 |**Pós-condições**|O usuário deverá ter o stories excluído.|
-|**Fluxo principal**|O usuário visualiza seus stories [UC13]<br>O usuário clica em “Mais” no canto inferior direito da página<br>O usuário clica em “Excluir”<br>O usuário confirma a exlcusão [FE01]<br>Stories é excluído|
-|**Fluxo de exceção**|Se não houver conexão com a Internet, o sistema exibe uma mensagem de erro|
+|**Fluxo principal**|1. O usuário visualiza seus stories [UC13]<br>2. O usuário clica em “Mais” no canto inferior direito da página<br>3. O usuário clica em “Excluir”<br>4. O usuário confirma a exlcusão [FE01]<br>5. Stories é excluído|
+|**Fluxo de exceção**|**FE01 - Conexão com a Internet**<br>Se não houver conexão com a internet, o sistema deverá mostrar uma mensagem de erro|
 
 ## UC13 - Visualizar Stories Publicado
 |||
@@ -153,7 +153,7 @@ O usuário clica em “Concluir” [FE01]<br>Stories é enviado|
 |**Atores**|Usuário|
 |**Pré-condições**|O usuário deve estar logado na aplicação e deve ter publicado um stories|
 |**Pós-condições**|O usuário deverá ter visualizado os stories publicados nas últimas 24h|
-|**Fluxo principal**|O usuário clica no ícone de stories, na página inicial ou no seu perfil<br>O usuário visualiza seus stories publicados nas últimas 24h|
+|**Fluxo principal**|1. O usuário clica no ícone de stories, na página inicial ou no seu perfil<br>2. O usuário visualiza seus stories publicados nas últimas 24h|
 
 ## UC14 - Compartilhar Stories (Via Direct)
 |||
@@ -162,8 +162,8 @@ O usuário clica em “Concluir” [FE01]<br>Stories é enviado|
 |**Atores**|Usuário|
 |**Pré-condições**|O usuário deve estar logado na aplicação e deve ter conexão com a internet|
 |**Pós-condições**|O usuário deverá ter compartilhado stories com outro(s) usuário(s) como mensagem pelo direct|
-|**Fluxo principal**|O usuário visualiza stories [UC17]<br>O usuário clica no ícone de compartilhar<br>O usuário seleciona com quem ele deseja compartilhar stories<br>O usuário clica em “Enviar” [FE01]<br>Stories é compartilhado como mensagem no chat do direct|
-|**Fluxo Alternativo**|||**Fluxo de exceção**|Se não houver conexão com a Internet, o sistema exibe uma mensagem de erro|
+|**Fluxo principal**|1. O usuário visualiza stories [UC17]<br>2. O usuário clica no ícone de compartilhar<br>3. O usuário seleciona com quem ele deseja compartilhar stories<br>4. O usuário clica em “Enviar” [FE01]<br>5. Stories é compartilhado como mensagem no chat do direct|
+|**Fluxo de exceção**|**FE01 - Conexão com a Internet**<br>Se não houver conexão com a internet, o sistema deverá mostrar uma mensagem de erro|
 
 ## UC15 - Responder Stories (Via Direct)
 |||
@@ -172,8 +172,8 @@ O usuário clica em “Concluir” [FE01]<br>Stories é enviado|
 |**Atores**|Usuário|
 |**Pré-condições**|O usuário deve estar logado na aplicação e deve ter conexão com a internet|
 |**Pós-condições**|O usuário deverá ter respondido o stories do outro usuário como mensagem pelo direct|
-|**Fluxo principal**|O usuário visualiza stories [UC17]<br>O usuário clica em “Escrever uma mensagem...”<br>O usuário escreve a mensagem<br>O usuário clica em “Enviar” para responder stories [FE01]<br>Stories é respondido e mensagem é enviada no direct do usuário autor do stories|
-|**Fluxo Alternativo**|||**Fluxo de exceção**|Se não houver conexão com a Internet, o sistema exibe uma mensagem de erro.|
+|**Fluxo principal**|1. O usuário visualiza stories [UC17]<br>2. O usuário clica em “Escrever uma mensagem...”<br>3. O usuário escreve a mensagem<br>4. O usuário clica em “Enviar” para responder stories [FE01]<br>5. Stories é respondido e mensagem é enviada no direct do usuário autor do stories|
+|**Fluxo de exceção**|**FE01 - Conexão com a Internet**<br>Se não houver conexão com a internet, o sistema deverá mostrar uma mensagem de erro|
 
 ## UC16 - Denunciar Stories
 |||
@@ -182,8 +182,8 @@ O usuário clica em “Concluir” [FE01]<br>Stories é enviado|
 |**Atores**|Usuário|
 |**Pré-condições**|O usuário deve estar logado na aplicação e deve ter conexão com a internet.|
 |**Pós-condições**|O usuário deverá ter denunciado o stories de outro usuário|
-|**Fluxo principal**|O usuário visualiza stories [UC17]<br>O usuário clica no ícone de opções no canto inferior direito da página<br>O usuário clica em “Denunciar...” [FE01]<br>O usuário seleciona motivo da denúncia<br>Stories é denunciado|
-|**Fluxo de exceção**|	Se não houver conexão com a Internet, o sistema exibe uma mensagem de erro.|
+|**Fluxo principal**|1. O usuário visualiza stories [UC17]<br>2. O usuário clica no ícone de opções no canto inferior direito da página<br>3. O usuário clica em “Denunciar...” [FE01]<br>4. O usuário seleciona motivo da denúncia<br>5. Stories é denunciado|
+|**Fluxo de exceção**|**FE01 - Conexão com a Internet**<br>Se não houver conexão com a internet, o sistema deverá mostrar uma mensagem de erro|
 
 ## UC17 - Visualizar Stories
 |||
@@ -192,8 +192,8 @@ O usuário clica em “Concluir” [FE01]<br>Stories é enviado|
 |**Atores**|Usuário|
 |**Pré-condições**|O usuário deve estar logado na aplicação e deve ter conexão com a internet|
 |**Pós-condições**|O usuário deverá ter denunciado o stories de outro usuário|
-|**Fluxo principal**|O usuário clica no ícone de stories do outro usuário<br>O usuário visualiza stories [FE01]|
-|**Fluxo de exceção**|	Se não houver conexão com a Internet, o sistema exibe uma mensagem de erro.|
+|**Fluxo principal**|1. O usuário clica no ícone de stories do outro usuário<br>2. O usuário visualiza stories [FE01]|
+|**Fluxo de exceção**|**FE01 - Conexão com a Internet**<br>Se não houver conexão com a internet, o sistema deverá mostrar uma mensagem de erro|
 
 ## UC18 - Visualizar Arquivo de Stories
 |||
@@ -202,8 +202,8 @@ O usuário clica em “Concluir” [FE01]<br>Stories é enviado|
 |**Atores**|Usuário|
 |**Pré-condições**|O usuário deve estar logado na aplicação e deve ter conexão com a internet|
 |**Pós-condições**|O usuário deverá ter visualizado seu arquivo de stories publicados|
-|**Fluxo principal**|O usuário clica no ícone de arquivo (relógio) na parte superior da página do seu perfil<br>O usuário é redirecionado para a página de arquivos<br>O usuário seleciona a opção “Arquivo de histórias” na parte superior da página<br>O usuário visualiza todos os seus stories já publicados [FE01]|
-|**Fluxo de exceção**|	Se não houver conexão com a Internet, o sistema exibe uma mensagem de erro.|
+|**Fluxo principal**|1. O usuário clica no ícone de arquivo (relógio) na parte superior da página do seu perfil<br>2. O usuário é redirecionado para a página de arquivos<br>3. O usuário seleciona a opção “Arquivo de histórias” na parte superior da página<br>4. O usuário visualiza todos os seus stories já publicados [FE01]|
+|**Fluxo de exceção**|**FE01 - Conexão com a Internet**<br>Se não houver conexão com a internet, o sistema deverá mostrar uma mensagem de erro|
 
 ## UC19 - Permitir Respostas aos Stories
 |||
@@ -212,8 +212,8 @@ O usuário clica em “Concluir” [FE01]<br>Stories é enviado|
 |**Atores**|Usuário|
 |**Pré-condições**|O usuário deve estar logado na aplicação e deve ter conexão com a internet|
 |**Pós-condições**|O usuário deverá ter permitido respostas aos seus stories.|
-|**Fluxo principal**|O usuário entra nas configurações de stories<br>O usuário seleciona opção de permissão de respostas aos stories (seus seguidores, seguidores que ele também segue e desativado) [FE01]|
-|**Fluxo de exceção**|Se não houver conexão com a Internet, o sistema exibe uma mensagem de erro.|
+|**Fluxo principal**|1. O usuário entra nas configurações de stories<br>2. O usuário seleciona opção de permissão de respostas aos stories (seus seguidores, seguidores que ele também segue e desativado) [FE01]|
+|**Fluxo de exceção**|**FE01 - Conexão com a Internet**<br>Se não houver conexão com a internet, o sistema deverá mostrar uma mensagem de erro|
 
 ## UC20 - Ocultar Stories Para Usuários
 |||
@@ -222,5 +222,5 @@ O usuário clica em “Concluir” [FE01]<br>Stories é enviado|
 |**Atores**|Usuário|
 |**Pré-condições**|O usuário deve estar logado na aplicação e deve ter conexão com a internet|
 |**Pós-condições**|O usuário deverá ter ocultado seus stories para outro(s) usuário(s), selecionado(s) por ele|
-|**Fluxo principal**|O usuário entra nas configurações de stories<br>O usuário clica em “Ocultar história de” [FE01]<br>O usuário seleciona para quem ele quer ocultar seus stories.|
-|**Fluxo de exceção**|Se não houver conexão com a Internet, o sistema exibe uma mensagem de erro|
+|**Fluxo principal**|1. O usuário entra nas configurações de stories<br>2. O usuário clica em “Ocultar história de” [FE01]<br>3. O usuário seleciona para quem ele quer ocultar seus stories|
+|**Fluxo de exceção**|**FE01 - Conexão com a Internet**<br>Se não houver conexão com a internet, o sistema deverá mostrar uma mensagem de erro|
