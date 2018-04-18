@@ -150,8 +150,7 @@
 |**Atores**|Usuário|
 |**Pré-condições**|Usuário deve estar logado na aplicação <br> Usuário deve estar conectado à internet|
 |**Pós-condições**|O usuário terá um stories publicado na parte superior do feed.|
-|**Fluxo principal**|**[FP01]Este fluxo se inicia quando o usuário deseja pesquisar por um usuário/hashtag/lugar:**<br>1.O usuário captura uma foto/vídeo<br>2.O usuário clica em “Sua história”  no canto inferior esquerdo da página
-Stories é publicado **[FE01]**|
+|**Fluxo principal**|**[FP01]Este fluxo se inicia quando o usuário deseja pesquisar por um usuário/hashtag/lugar:**<br>1.O usuário captura uma foto/vídeo<br>2.O usuário clica em “Sua história”  no canto inferior esquerdo da página<br>3.Stories é publicado **[FE01]**|
 |**Fluxo de exceção**|**[FE01] Verificação de conexão à internet**<br>No passo 3 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se não, o sistema não terá um stories publicado.|
 
 
@@ -162,8 +161,7 @@ Stories é publicado **[FE01]**|
 |**Atores**|Usuário|
 |**Pré-condições**|Usuário deve estar logado na aplicação <br> Usuário deve estar conectado à internet|
 |**Pós-condições**|Transmissão é iniciada<br>Seguidores são notificados<br>Transmissão aparece na parte superior do feed|
-|**Fluxo principal**|**[FP01] Este fluxo se inicia quando o usuário deseja iniciar uma transmissão ao vivo:**<br>1.O Usuário deve clicar no ícone da câmera no canto superior esquerdo<br>2.Usuário deve escolher a opção “Live”
-Usuário deve clicar em “Iniciar vídeo ao vivo” **[FE01]**|
+|**Fluxo principal**|**[FP01] Este fluxo se inicia quando o usuário deseja iniciar uma transmissão ao vivo:**<br>1.O Usuário deve clicar no ícone da câmera no canto superior esquerdo<br>2.Usuário deve escolher a opção “Live”<br>3.Usuário deve clicar em “Iniciar vídeo ao vivo” **[FE01]**|
 |**Fluxo Alternativo**|**[FA01] Usuário deve deslizar para a direita quando se encontra no feed**<br>No passo 1 do fluxo principal o usuário tem a opção de deslizar para a direita e retorna ao fluxo principal no passo 2.|
 |**Fluxo de exceção**|**[FE01] Verificação de conexão à internet**<br>No passo 3 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se não, o sistema não realizará uma transmissão ao vivo.|		
 
