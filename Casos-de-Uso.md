@@ -15,6 +15,7 @@ Data|Autor(es)|Descrição|Versão
 17/04/2018|Lucas Lermen|<p align="justify">Adicionando casos de uso relacionados a publicação|1.1
 17/04/2018|Natália Rodrigues|<p align="justify">Refatorando casos de uso relacionados a publicação|1.2
 17/04/2018|Maria Luiza|<p align="justify"> Refatorando caso de uso geral|1.3
+18/04/2018|Kamilla Costa|<p align="justify">Refatorando caso de uso relacionado ao Direct|1.4
 
 
 ## Sumário
