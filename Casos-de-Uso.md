@@ -24,10 +24,10 @@ Data|Autor(es)|Descrição|Versão
 
 ## 1. Introdução
 ### 1.1. Propósito
-<p align="justify">O documento presente tem a finalidade de apresentar os diagramas e as especificações de caso de uso, que são as principais formas de modelar requisitos, com foco em requisitos funcionais.
+<p align="justify">O documento presente tem a finalidade de apresentar os diagramas e as especificações de caso de uso que são as principais formas de modelar requisitos, com foco em requisitos funcionais.
 
 ### 1.2. Escopo
-___
+<p align="justify">O presente documento indica os diagramas e especificações de caso de uso existentes no Instagram, de forma a apresentar de maneira detalhada a descrição, atores, pré-condições, pós-condições e os fluxos de eventos que podem ser divididos em principal, alternativo e de exceção. 
 
 ## 2. Objetivos
 
