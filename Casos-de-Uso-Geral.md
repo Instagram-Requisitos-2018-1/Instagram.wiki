@@ -42,7 +42,7 @@
 |**Atores**|Usuário|
 |**Pré-condições**|Usuário deve estar logado na aplicação <br> Usuário deve estar conectado à internet|
 |**Pós-condições**|Usuário estará logado na aplicação<br>Usuário terá acesso às funcionalidades da aplicação|
-|**Fluxo principal**| **[FP01]**Este fluxo se inicia quando o usuário deseja realizar login na aplicação:<br> Usuário deve inserir o seu e-mail<br>Usuário deve inserir sua senha<br>Usuário deve clicar “Entrar”**[FE01]**|
+|**Fluxo principal**| **[FP01]** Este fluxo se inicia quando o usuário deseja realizar login na aplicação:<br>1. Usuário deve inserir o seu e-mail<br>2. Usuário deve inserir sua senha<br>3. Usuário deve clicar “Entrar” **[FE01]**|
 |**Fluxo Alternativo**|**[FA01] Usuário pode entrar com sua conta do Facebook [FE01]**<br>No passo 1 do fluxo principal o usuário tem a opção de entrar com a conta do seu Facebook.|
 |**Fluxo de exceção**|**[FE01] Verificação de conexão à internet**<br>No passo 5 do fluxo principal e no 1 do fluxo alternativo, a aplicação verificará se o usuário está conectado a internet, se não, o sistema não permitirá o login|	  	
 
@@ -53,7 +53,7 @@
 |**Atores**|Usuário|
 |**Pré-condições**|Usuário deve estar logado na aplicação <br> Usuário deve estar conectado à internet<br>Usuário deve estar em seu perfil|
 |**Pós-condições**|Usuário terá seus dados atualizados|
-|**Fluxo principal**| **[FP01]Este fluxo se inicia quando o usuário deseja editar seu perfil:**<br>1.Usuário clica em “Editar Perfil”<br>2.Usuário é redirecionado para página de informações do seu perfil<br>3.Usuário pode alterar foto do seu perfil<br>4.Usuário pode alterar seu nome<br>5.Usuário pode alterar nome de usuário<br>6.Usuário pode adicionar/alterar site e biografia<br>7.Usuário pode alterar endereço de e-mail<br>8.Usuário pode adicionar/alterar número de telefone<br>9.Usuário pode alterar gênero e escolher entre “Feminino”, “Masculino” e “Não especificado”<br>10.Usuário deve clicar “Enviar”**[FE01]**|
+|**Fluxo principal**| **[FP01]Este fluxo se inicia quando o usuário deseja editar seu perfil:**<br>1. Usuário clica em “Editar Perfil”<br>2. Usuário é redirecionado para página de informações do seu perfil<br>3. Usuário pode alterar foto do seu perfil<br>4. Usuário pode alterar seu nome<br>5. Usuário pode alterar nome de usuário<br>6. Usuário pode adicionar/alterar site e biografia<br>7. Usuário pode alterar endereço de e-mail<br>8. Usuário pode adicionar/alterar número de telefone<br>9. Usuário pode alterar gênero e escolher entre “Feminino”, “Masculino” e “Não especificado”<br>10. Usuário deve clicar “Enviar”**[FE01]**|
 |**Fluxo Alternativo**|**[FA01] Usuário pode entrar com sua conta do Facebook [FE01]**<br>No passo 1 do fluxo principal o usuário tem a opção de entrar com a conta do seu Facebook.|
 |**Fluxo de exceção**|**[FE01] Verificação de conexão à internet**<br>No passo 10 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se não, o sistema não permitirá a edição do perfil do usuário|
 
@@ -64,7 +64,7 @@
 |**Atores**|Usuário|
 |**Pré-condições**|Usuário deve estar logado na aplicação <br> Usuário deve estar conectado à internet|
 |**Pós-condições**|Usuário estará seguindo o usuário que deseja, caso este seja um perfil público, e caso seja um perfil privado, uma solicitação será enviada|
-|**Fluxo principal**| **[FP01]Este fluxo se inicia quando o usuário deseja seguir outro usuário:**<br>1.Usuário deve entrar no perfil do usuário que deseja seguir<br>2.Usuário clica em “Seguir”**[FE01]**|
+|**Fluxo principal**| **[FP01]Este fluxo se inicia quando o usuário deseja seguir outro usuário:**<br>1. Usuário deve entrar no perfil do usuário que deseja seguir<br>2. Usuário clica em “Seguir”**[FE01]**|
 |**Fluxo Alternativo**|**[FA01] Usuário pode seguir a partir das sugestões**<br>No passo 1 do fluxo principal o usuário tem a opção de seguir usuário a partir das sugestões dadas ao usuário quando segue um outro usuário e retorna ao fluxo principal no passo 2.<br>**[FA02] Usuário que começa a te seguir ou um contato que entrou no Instagram**<br>No passo 1 do fluxo principal o usuário tem a opção de seguir usuário a partir das sugestões dadas ao usuário quando um contato entra no Instagram e retorna ao fluxo principal no passo 2.|
 |**Fluxo de exceção**|**[FE01] Verificação de conexão à internet**<br>No passo 2 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se não, o sistema não permitirá que um usuário siga outro usuário|
 
@@ -75,7 +75,7 @@
 |**Atores**|Usuário|
 |**Pré-condições**|Usuário deve estar logado na aplicação <br> Usuário deve estar conectado à internet<br>Usuário deve estar em seu perfil<br>Usuário deve seguir o usuário que deseja deixar de seguir<br>Usuário deve estar no perfil do usuário que quer deixar de seguir|
 |**Pós-condições**|O usuário não seguirá mais aquele usuário.|
-|**Fluxo principal**|**[FP01] Este fluxo se inicia quando o usuário deseja deixar de seguir outro usuário:**<br>1.Usuário clica no ícone que se encontra ao lado de mensagem<br>2.Usuário clica em “Deixar de seguir”**[FE01]**|
+|**Fluxo principal**|**[FP01] Este fluxo se inicia quando o usuário deseja deixar de seguir outro usuário:**<br>1. Usuário clica no ícone que se encontra ao lado de mensagem<br>2. Usuário clica em “Deixar de seguir”**[FE01]**|
 |**Fluxo de exceção**|**[FE01] Verificação de conexão à internet**<br>No passo 5 do fluxo principal e no 1 do fluxo alternativo, a aplicação verificará se o usuário está conectado a internet, se não, o sistema não permitirá que um usuário deixe de seguir outro usuário|
 
 
@@ -86,7 +86,7 @@
 |**Atores**|Usuário|
 |**Pré-condições**|Usuário deve estar logado na aplicação <br> Usuário deve estar conectado à internet|
 |**Pós-condições**|O usuário terá sua foto ou vídeo publicada em seu feed.|
-|**Fluxo principal**|**[FP01] Este fluxo se inicia quando o usuário deseja deixar de seguir outro usuário:**<br>1.Usuário clica no ‘+’ na página principal<br>2.Usuário escolhe uma foto ou vídeo de sua galeria<br>3.Usuário edita foto escolhendo filtros e efeitos<br>Usuário clica em “Postar”**[FE01]**|
+|**Fluxo principal**|**[FP01] Este fluxo se inicia quando o usuário deseja deixar de seguir outro usuário:**<br>1. Usuário clica no ‘+’ na página principal<br>2. Usuário escolhe uma foto ou vídeo de sua galeria<br>3. Usuário edita foto escolhendo filtros e efeitos<br>Usuário clica em “Postar”**[FE01]**|
 |**Fluxo Alternativo**|**[FA01]Usuário tira foto ou grava um vídeo**<br>No passo 2 do fluxo principal o usuário tem a opção de tirar uma foto ou gravar um vídeo e retorna ao fluxo principal no passo 3.<br>**[FA02] Usuário adiciona uma legenda**<br>No passo 4 do fluxo principal o usuário tem a opção de adicionar uma legenda e retorna ao fluxo principal no passo 4 para finalizar a postagem.<br>**[FA03] Usuário marca pessoas ou lugares**<br>No passo 4 do fluxo principal o usuário tem a opção de marcar uma pessoa ou um lugar associado aquela postagem e retorna ao fluxo principal no passo 4 para finalizar a postagem.<br>**[FA04] Usuário compartilha com outras redes sociais (Facebook, Tumblr e Twitter)**<br>No passo 4 do fluxo principal o usuário tem a opção de compartilhar a postagem com outras redes sociais (Facebook, Tumblr e Twitter) e retorna ao fluxo principal no passo 4 para finalizar a postagem.|
 |**Fluxo de exceção**|**[FE01] Verificação de conexão à internet**<br>No passo 3 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se não, o sistema não permitirá que um usuário poste uma foto ou vídeo|
 
@@ -97,7 +97,7 @@
 |**Atores**|Usuário|
 |**Pré-condições**|Usuário deve estar logado na aplicação <br> Usuário deve estar conectado à internet<br>Deve haver uma postagem para salvar e receber o idPostagem|
 |**Pós-condições**|O usuário terá salvo uma postagem.|
-|**Fluxo principal**|**[FP01]Este fluxo se inicia quando o usuário deseja salvar uma publicação:**<br>1.Usuário deve clicar no ícone de salvar abaixo da postagem do lado direito **[FE01]**|
+|**Fluxo principal**|**[FP01]Este fluxo se inicia quando o usuário deseja salvar uma publicação:**<br>1. Usuário deve clicar no ícone de salvar abaixo da postagem do lado direito **[FE01]**|
 |**Fluxo de exceção**|**[FE01] Verificação de conexão à internet**<br>No passo 1 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se não, o sistema não permitirá que um usuário consiga salvar uma publicação|
 
 
@@ -185,5 +185,5 @@
 |**Atores**|Usuário|
 |**Pré-condições**|Usuário deve estar logado na aplicação <br> Usuário deve estar conectado à internet|
 |**Pós-condições**|O usuário irá visualizar as atividades|
-|**Fluxo principal**|**[FP01]Este fluxo se inicia quando o usuário deseja visualizar suas atividades ou a dos usuários que ele segue:**<br>1. Usuário deve clicar no ícone de coração na barra inferior do aplicativo.<br>2.Usuário pode navegar entre a suas atividades recentes, e a dos usuários que ele segue **[FE01]**|
+|**Fluxo principal**|**[FP01]Este fluxo se inicia quando o usuário deseja visualizar suas atividades ou a dos usuários que ele segue:**<br>1. Usuário deve clicar no ícone de coração na barra inferior do aplicativo.<br>2. Usuário pode navegar entre a suas atividades recentes, e a dos usuários que ele segue **[FE01]**|
 |**Fluxo de exceção**|**[FE01] Verificação de conexão à internet**<br>No passo 2 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se não, o sistema não carregará as atividades|
