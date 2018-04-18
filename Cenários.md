@@ -117,7 +117,7 @@ Data|Autor(es)|Descrição|Versão
 - [C072 - Visualizar notificação de stories no Direct](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cen%C3%A1rio-Visualizar-notifica%C3%A7%C3%A3o-de-stories-no-Direct)
 
 ## 5. Resultados
-<p align="justify">Com a análise feita, foram descritos 57 cenários, fazendo com que as interações feitas entre os ambientes e o sistema fosse bem compreendida.
+<p align="justify">Com a análise feita, foram descritos 72 cenários, fazendo com que as interações feitas entre os ambientes e o sistema fosse bem compreendida.
 
 ## 6. Conclusão
 <p align="justify">Ao decorrer da análise dos cenários foi possível elicitar a parte comportamental do software, sua dinâmica e seu fluxo. 
