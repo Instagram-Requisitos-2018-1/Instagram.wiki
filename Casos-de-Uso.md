@@ -30,9 +30,7 @@ Data|Autor(es)|Descrição|Versão
 <p align="justify">O presente documento indica os diagramas e especificações de caso de uso existentes no Instagram, de forma a apresentar de maneira detalhada a descrição, atores, pré-condições, pós-condições e os fluxos de eventos que podem ser divididos em principal, alternativo e de exceção. 
 
 ## 2. Objetivos
-
-Aqui são colocados os objetivos pretendidos com a produção do artefato em questão.
-___
+<p align="justify">O objetivo pretendido com a produção deste artefato é aplicar modelagem de requisitos que sejam capazes de representar características ou comportamentos do software estudado por meio da implementação de casos de uso, utilizados para elicitar requisitos funcionais. 
 
 ## 3. Metodologia
 
