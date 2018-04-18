@@ -24,9 +24,7 @@
 |**Pré-condições**|Usuário deve estar logado na aplicação<br> Usuário deve estar conectado à internet|
 |**Pós-condições**|O usuário conseguirá assistir a transmissão ao vivo de outro usuário|
 |**Fluxo principal**|  Este fluxo se inicia quando o usuário deseja visualizar uma transmissão ao vivo:<br> Usuário visualiza na parte superior do feed que algum usuário está realizando uma transmissão ao vivo<br> Usuário clica na foto do perfil do usuário que está realizando a transmissão**[FE01]**<br> Usuário começa a assistir a transmissão ao vivo|
-|**Fluxo Alternativo**[FA01] Usuário recebe notificação de início de transmissão ao vivo
-No passo 1 do fluxo principal o usuário recebe notificação de início de transmissão ao vivo de um usuário que ele segue, clica nessa notificação e é direcionado para transmissão ao vivo retornando para o fluxo principal no passo 3
-|
+|**Fluxo Alternativo**|<b>[FA01] Usuário recebe notificação de início de transmissão ao vivo</b><br>No passo 1 do fluxo principal o usuário recebe notificação de início de transmissão ao vivo de um usuário que ele segue, clica nessa notificação e é direcionado para transmissão ao vivo retornando para o fluxo principal no passo 3|
 |**Fluxo de exceção**|**[FE01] Verificação de conexão à internet** <br>No passo 2 de ambos os fluxos, a aplicação verificará se o usuário está conectado a internet, se não, o sistema não permitirá a visualização da transmissão ao vivo|
 
 
