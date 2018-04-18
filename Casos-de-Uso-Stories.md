@@ -8,7 +8,7 @@
 #### Sumário
 - [UC01 - Publicar Stories](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Stories#uc01---publicar-stories)
 - [UC02 - Enviar Stories](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Stories#uc02---enviar-stories)
-- [UC03 - Capturar Foto/Vídeo](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Stories/_edit#uc03---capturar-fotov%C3%ADdeo)
+- [UC03 - Capturar Foto/Vídeo](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Stories#uc03---capturar-fotov%C3%ADdeo)
 - [UC04 - Selecionar Foto/Vídeo da Galeria](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Stories#uc04---selecionar-fotov%C3%ADdeo-da-galeria)
 - [UC05 - Tirar Foto/Vídeo](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Stories#uc05---tirar-fotov%C3%ADdeo)
 - [UC06 - Personalizar Foto/Vídeo](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Stories#uc06---personalizar-fotov%C3%ADdeo)
