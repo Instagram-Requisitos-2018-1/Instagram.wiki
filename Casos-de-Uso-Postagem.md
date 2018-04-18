@@ -1,1 +1,1 @@
-![Diagrama](http://uploaddeimagens.com.br/imagens/casodeuso_postagem-png-5f94238a-60e0-4bfc-b99d-c3067482d3ac)
+![Diagrama](http://uploaddeimagens.com.br/images/001/378/817/original/CasoDeUso_Postagem.png?1524055848)
