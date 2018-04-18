@@ -100,7 +100,7 @@
            5. Usuário adiciona novas pessoas ao grupo [FE01]
 
    - **4.2 Fluxo alternativo:**	
-      - [FA01]Este fluxo se inicia quando o usuário deseja criar um grupo no direct:
+      - [FA01]Este fluxo se inicia quando o usuário deseja adicionar pessoas ao grupo no direct:
            1. Usuário deve deslizar para a esquerda quando se encontra no feed.
            O próximo passo é retornado ao passo 2 do fluxo principal.
 
