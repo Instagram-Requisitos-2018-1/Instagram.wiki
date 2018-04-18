@@ -12,8 +12,9 @@ Data|Autor(es)|Descrição|Versão
 17/04/2018|Gabriela Moraes|<p align="justify">Refatorando especificação de casos de uso relacionados a transmissão ao vivo|0.8
 17/04/2018|Gabriela Moraes|<p align="justify">Adicionando Introdução, Objetivos e Metodologia|0.9
 17/04/2018|Natália Rodrigues|<p align="justify">Adicionando Resultados e Conclusão|1.0
-17/04/2018|Natália Rodrigues|<p align="justify">Adicionando casos de uos relacionados a publicação|1.1
-17/04/2018|Maria Luiza|<p align="justify"> Refatorando caso de uso geral|1.2
+17/04/2018|Lucas Lermen|<p align="justify">Adicionando casos de uso relacionados a publicação|1.1
+17/04/2018|Natália Rodrigues|<p align="justify">Refatorando casos de uso relacionados a publicação|1.2
+17/04/2018|Maria Luiza|<p align="justify"> Refatorando caso de uso geral|1.3
 
 
 ## Sumário
