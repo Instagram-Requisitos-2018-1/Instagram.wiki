@@ -45,13 +45,11 @@ Data|Autor(es)|Descrição|Versão
 - [Postagem](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Postagem)
 - [Publicação](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Publicação)
 - [Transmissão ao vivo](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Transmissão-ao-vivo)
-___
 
 ## 5. Resultados
 
-<p align="justify"> A produção do documento nos conduziu a identificar e especificar casos de uso específicos do software em questão. Pudemos, assim, modelar funcionalidades e comportamentos de forma a esclarecer o funcionamento do sistema analisado. 
-___
+<p align="justify">A produção do documento nos conduziu a identificar e especificar casos de uso específicos do software em questão. Pudemos, assim, modelar funcionalidades e comportamentos de forma a esclarecer o funcionamento do sistema analisado.
 
 ## 6. Conclusões
 
-A partir da construção de todos os diagramas e especificações, conclui-se que a identificação, diagramação e especificação de casos de uso são, dentro da modelagem de requisitos, fatores importantes, que auxiliam no entendimento do sistema como um todo, assim como comportamentos específicos do mesmo.
+<p align="justify">A partir da construção de todos os diagramas e especificações, conclui-se que a identificação, diagramação e especificação de casos de uso são, dentro da modelagem de requisitos, fatores importantes, que auxiliam no entendimento do sistema como um todo, assim como comportamentos específicos do mesmo.
