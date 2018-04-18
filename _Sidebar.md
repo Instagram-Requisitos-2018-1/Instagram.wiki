@@ -21,7 +21,6 @@
 
 
 #### Reuniões
-- [:clipboard: 11/04/2018](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/ata-de-reunião-11042018)
 
 #### Modelos
 - [:book: Modelo de Ata de Reunião](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Modelo-ata-de-reunião)
