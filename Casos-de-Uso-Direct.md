@@ -146,7 +146,7 @@
 |**Atores**|Usuário|
 |**Pré-condições**|Usuário deve estar logado na aplicação <br> Usuário deve estar conectado à internet|
 |**Pós-condições**|É aberta uma aba de chat entre os dois usuários|
-|**Fluxo principal**|**[FP01] Este fluxo se inicia quando o usuário deseja selecionar outro usuário no chat do direct para iniciar conversa::**<br>1. O Usuário deve selecionar uma das opções de usuários ou realizar uma pesquisa de usuário na barra de pesquisa superior<br>2. É aberta uma aba de chat entre os dois usuários **[FE01]**|
+|**Fluxo principal**|**[FP01] Este fluxo se inicia quando o usuário deseja selecionar outro usuário no chat do direct para iniciar conversa::**<br>1. O Usuário deve selecionar uma das opções de usuários ou realizar uma pesquisa de usuário na barra de pesquisa superior<br>2. É aberta uma aba de chat entre os dois usuários|
 
 ## UC13 - Silenciar notificação.
 |||
@@ -166,5 +166,4 @@
 |**Pré-condições**|Usuário deve estar logado na aplicação <br> Usuário deve estar conectado à internet|
 |**Pós-condições**|Usuário consegue compartilhar publicação com outro usuário no chat do direct|
 |**Fluxo principal**|**[FP01]Este fluxo se inicia quando o usuário deseja compartilhar publicação com outro usuário no chat do direct:**<br>1. O Usuário deve clicar no ícone de encaminhamento de publicação<br>2. Usuário seleciona o usuário para quem deseja enviar publicação<br>3. Usuário pode escolher escrever ou não uma mensagem antes de encaminhar publicação<br>4. Usuário envia publicação **[FE01]**|
-|**Fluxo de exceção**|**[FE01] Verificação de conexão à internet:**<br>No passo 3 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se não, o usuário não conseguirá denunciar outro usuário no chat|
-partilha publicação com outro usuário no chat.
+|**Fluxo de exceção**|**[FE01] Verificação de conexão à internet:**<br>No passo 4 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se não, o usuário não conseguirá denunciar outro usuário no chat|
