@@ -7,5 +7,5 @@
 **Pré-condições:** Estar com o aplicativo aberto, ter conexão à internet e estar visualizando uma [Live](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/L%C3%A9xicos#lives).  
 **Episódios:** 
 - [Usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/L%C3%A9xicos#usuario) deve clicar na barra de “Escreva sua mensagem”
-- [Usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/L%C3%A9xicos#usuario) deve digitar a mensagem
+- [Usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/L%C3%A9xicos#usuario) deve digitar o texto
 - Para enviar, o [usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/L%C3%A9xicos#usuario) deve clicar em “Enviar”
