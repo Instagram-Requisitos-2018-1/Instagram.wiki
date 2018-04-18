@@ -8,9 +8,9 @@ Data|Autor(es)|Descrição|Versão
 1. [Introdução](#1-introdução)    
 1.1. [Finalidade](#11-finalidade)    
 1.2. [Escopo](#12-escopo)  
-1.3. [Definições, Acrônimos e Abreviações](#13-definições,-acrônimos-e-abreviações)  
-1.4. [Referências](14-referências)  
-1.5. [Visão Geral](15-visão-geral)  
+1.3. [Definições, Acrônimos e Abreviações](#13-definições-acrônimos-e-abreviações)  
+1.4. [Referências](#14-referências)  
+1.5. [Visão Geral](#15-visão-geral)  
 2. [Funcionalidades](#2-funcionalidades)  
 3. [Usabilidade](#3-usabilidade)  
 3.1. [Requisito de Usabilidade Um](#31-requisito-de-usabilidade-um)  
@@ -68,7 +68,7 @@ O documento está organizado da seguinte maneira:
 ### 3.2. Requisito de Usabilidade Dois
 <p align="justify">Para que o usuário realize uma postagem ele deve estar utilizando um dispositivo mobile.
 
-## 4.Confiabilidade
+## 4. Confiabilidade
 <p align="justify">As informações pessoais adicionadas pelos usuários não devem ser divulgadas sem autorização prévia desse mesmo usuário. Além disso, sempre que um usuário precise do sistema ele deve estar online.
 
 ### 4.1. Requisito de Confiabilidade Um 
