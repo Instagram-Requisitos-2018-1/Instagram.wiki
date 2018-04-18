@@ -10,6 +10,8 @@ Data|Autor(es)|Descrição|Versão
 17/04/2018|Lucas Penido|<p align="justify">Especificando Casos de Uso relacionados à interação com postagens|0.6
 17/04/2018|Natália Rodrigues|<p align="justify">Refatorando especificação de casos de uso relacionados ao Stories|0.7
 17/04/2018|Gabriela Moraes|<p align="justify">Refatorando especificação de casos de uso relacionados a transmissão ao vivo|0.8
+17/04/2018|Gabriela Moraes|<p align="justify">Adicionando Introdução, Objetivos e Metodologia|0.9
+17/04/2018|Natália Rodrigues|<p align="justify">Adicionando Resultados e Conclusão|1.0
 
 
 ## Sumário
@@ -30,7 +32,7 @@ Data|Autor(es)|Descrição|Versão
 <p align="justify">O presente documento indica os diagramas e especificações de caso de uso existentes no Instagram, de forma a apresentar de maneira detalhada a descrição, atores, pré-condições, pós-condições e os fluxos de eventos que podem ser divididos em principal, alternativo e de exceção. 
 
 ## 2. Objetivos
-<p align="justify">O objetivo pretendido com a produção deste artefato é aplicar modelagem de requisitos que sejam capazes de representar características ou comportamentos do software estudado por meio da implementação de casos de uso, utilizados para elicitar requisitos funcionais. 
+<p align="justify">O objetivo pretendido com a produção deste artefato é aplicar modelagem de requisitos, identificando casos de uso que sejam capazes de representar características ou comportamentos do software estudado. 
 
 ## 3. Metodologia
 <p align="justify">Inicialmente, para elaboração deste documento, os cenários foram separados em tópicos, analisados, em seguida nos dividimos para a realização dos diagramas e das especificações de modo que todos fossem apresentados da forma mais clara possível. 
@@ -47,9 +49,9 @@ ___
 
 ## 5. Resultados
 
-Aqui são colocados os resultados obtidos com a produção do artefato em questão.
+<p align="justify"> A produção do documento nos conduziu a identificar e especificar casos de uso específicos do software em questão. Pudemos, assim, modelar funcionalidades e comportamentos de forma a esclarecer o funcionamento do sistema analisado. 
 ___
 
 ## 6. Conclusões
 
-Se houver alguma observação a fazer quanto aos resultados alcançados, é bom ser colocada nesta seção.
+A partir da construção de todos os diagramas e especificações, conclui-se que a identificação, diagramação e especificação de casos de uso são, dentro da modelagem de requisitos, fatores importantes, que auxiliam no entendimento do sistema como um todo, assim como comportamentos específicos do mesmo.
