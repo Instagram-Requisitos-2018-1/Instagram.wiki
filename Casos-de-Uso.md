@@ -13,6 +13,7 @@ Data|Autor(es)|Descrição|Versão
 17/04/2018|Gabriela Moraes|<p align="justify">Adicionando Introdução, Objetivos e Metodologia|0.9
 17/04/2018|Natália Rodrigues|<p align="justify">Adicionando Resultados e Conclusão|1.0
 17/04/2018|Natália Rodrigues|<p align="justify">Adicionando casos de uos relacionados a publicação|1.1
+17/04/2018|Maria Luiza|<p align="justify"> Refatorando caso de uso geral|1.2
 
 
 ## Sumário
