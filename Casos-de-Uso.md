@@ -12,6 +12,7 @@ Data|Autor(es)|Descrição|Versão
 17/04/2018|Gabriela Moraes|<p align="justify">Refatorando especificação de casos de uso relacionados a transmissão ao vivo|0.8
 17/04/2018|Gabriela Moraes|<p align="justify">Adicionando Introdução, Objetivos e Metodologia|0.9
 17/04/2018|Natália Rodrigues|<p align="justify">Adicionando Resultados e Conclusão|1.0
+17/04/2018|Natália Rodrigues|<p align="justify">Adicionando casos de uos relacionados a publicação|1.1
 
 
 ## Sumário
@@ -42,8 +43,8 @@ Data|Autor(es)|Descrição|Versão
 - [Geral](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral)
 - [Stories](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Stories)
 - [Direct](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Direct)
-- [Postagem](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Postagem)
-- [Publicação](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Publicação)
+- [Publicação](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Publica%C3%A7%C3%A3o)
+- [Interação com Publicação](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Intera%C3%A7%C3%A3o-com-Publica%C3%A7%C3%A3o)
 - [Transmissão ao vivo](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Transmissão-ao-vivo)
 
 ## 5. Resultados
