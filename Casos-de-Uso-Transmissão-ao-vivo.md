@@ -12,8 +12,8 @@
 |**Atores**|Usuário|
 |**Pré-condições**|Usuário deve estar logado na aplicação <br> Usuário deve estar conectado à internet|
 |**Pós-condições**|Transmissão é iniciada<br>Seguidores são notificados<br> Transmissão aparece na parte superior do feed|
-|**Fluxo principal**|  Este fluxo se inicia quando o usuário deseja iniciar uma transmissão ao vivo:<br>O Usuário deve clicar no ícone da câmera no canto superior esquerdo<br>Usuário deve clicar em Live<br>Usuário deve clicar em "Iniciar vídeo ao vivo"**[FE01]**|
-|**Fluxo Alternativo**|Este fluxo se inicia quando o usuário deseja iniciar uma transmissão ao vivo:<br>Usuário deve deslizar para a direita quando se encontra no feed;<br>Usuário deve clicar em Live<br>Usuário deve clicar em &quot;Iniciar vídeo ao vivo&quot;**[FE01]**|
+|**Fluxo principal**|  Este fluxo se inicia quando o usuário deseja iniciar uma transmissão ao vivo:<br>O Usuário deve clicar no ícone da câmera no canto superior esquerdo**[FA01]**<br>Usuário deve clicar em Live<br>Usuário deve clicar em "Iniciar vídeo ao vivo"**[FE01]**|
+|**Fluxo Alternativo**|**[FA01]**Este fluxo se inicia quando o usuário deseja iniciar uma transmissão ao vivo:<br>Usuário deve deslizar para a direita quando se encontra no feed;<br>Usuário deve clicar em Live<br>Usuário deve clicar em &quot;Iniciar vídeo ao vivo&quot;**[FE01]**|
 |**Fluxo de exceção**|**[FE01] Verificação de conexão à internet**<br>No passo 3 de ambos os fluxos, a aplicação verificará se o usuário está conectado a internet, se não, o sistema não permitirá o início da transmissão ao vivo|
 
 ## **UC02 - Visualizar transmissão ao vivo**
@@ -23,7 +23,7 @@
 |**Atores**|Usuário|
 |**Pré-condições**|Usuário deve estar logado na aplicação<br> Usuário deve estar conectado à internet|
 |**Pós-condições**|O usuário conseguirá assistir a transmissão ao vivo de outro usuário|
-|**Fluxo principal**|  Este fluxo se inicia quando o usuário deseja visualizar uma transmissão ao vivo:<br> Usuário visualiza na parte superior do feed que algum usuário está realizando uma transmissão ao vivo<br> Usuário clica na foto do perfil do usuário que está realizando a transmissão**[FE01]**<br> Usuário começa a assistir a transmissão ao vivo|
+|**Fluxo principal**| **[FP01]** Este fluxo se inicia quando o usuário deseja visualizar uma transmissão ao vivo:<br> Usuário visualiza na parte superior do feed que algum usuário está realizando uma transmissão ao vivo<br> Usuário clica na foto do perfil do usuário que está realizando a transmissão**[FE01]**<br> Usuário começa a assistir a transmissão ao vivo|
 |**Fluxo Alternativo**|<b>[FA01] Usuário recebe notificação de início de transmissão ao vivo</b><br>No passo 1 do fluxo principal o usuário recebe notificação de início de transmissão ao vivo de um usuário que ele segue, clica nessa notificação e é direcionado para transmissão ao vivo retornando para o fluxo principal no passo 3|
 |**Fluxo de exceção**|**[FE01] Verificação de conexão à internet** <br>No passo 2 de ambos os fluxos, a aplicação verificará se o usuário está conectado a internet, se não, o sistema não permitirá a visualização da transmissão ao vivo|
 
@@ -106,53 +106,13 @@
 |**Pós-condições**|Será feita uma transmissão ao vivo em conjunto com o usuário convidado|
 |**Fluxo principal**|Este fluxo se inicia quando o usuário deseja iniciar uma transmissão ao vivo com outro usuário:<br> O Usuário deve clicar no ícone da câmera no canto superior esquerdo<br> Usuário deve clicar em Live<br> Usuário deve clicar em &quot;Iniciar vídeo ao vivo&quot;**[FE01]**<br> Usuário deve clicar no ícone com dois emojis<br>  Usuário deve selecionar o usuário que deseja convidar, esse usuário convidado deve estar visualizando a transmissão ao vivo<br> Usuário convidado aceita o convite<br> A tela é dividida|
 |**Fluxo Alternativo**|Usuário deve deslizar para a direita quando se encontra no feed;<br> Usuário deve clicar em Live<br> Usuário deve clicar em &quot;Iniciar vídeo ao vivo&quot;**[FE01]**<br> Usuário deve clicar no ícone com dois emojis<br> Usuário deve selecionar o usuário que deseja convidar, esse usuário convidado deve estar visualizando a transmissão ao vivo<br> Usuário convidado recusa o convite<br> Usuário será informado do declínio do convite|
-|**Fluxo de exceção**|**[FE01] Verificação de conexão à internet**<br>No passo 3 de ambos os fluxos, a aplicação verificará se o usuário está conectado a internet, se não, o sistema não permitirá o início da transmissão ao vivo|
+|**Fluxo de exceção**|**[FE01] Verificação de conexão à internet**<br>No passo 3 de ambos os fluxos, a aplicação verificará se o usuário está conectado a internet, se não, o sistema não permitirá o início da transmissão ao vivo<br>***[FE02] Usuário convidado recusa o convite**<br> No passo 6, o convidado recusa o convite e o usuário que convidou é informado do declínio do convite|
 
 ## **UC11 - Remover usuário da transmissão compartilhada**
 |||
 |--|--|
-|**Descrição**| |
+|**Descrição**|Esta funcionalidade é responsável por remover um usuário da transmissão ao vivo compartilhada|
 |**Atores**|Usuário|
-|**Pré-condições**||
-|**Pós-condições**||
-|**Fluxo principal**||
-|**Fluxo Alternativo**||
-|**Fluxo de exceção**||
-
-## **UC12 - Notificar seguidores**
-|||
-|--|--|
-|**Descrição**|A aplicação notifica os seguidores do início de uma transmissão ao vivo de determinado usuário que ela segue.|
-|**Atores**|Instagram|
-|**Pré-condições**|Usuário deve estar com o dispositivo ligado<br> Usuário deve estar conectado à internet|
-|**Pós-condições**|Usuário será notificado do início de uma transmissão ao vivo de alguém que ele segue|
-|**Fluxo principal**| Este fluxo se inicia quando o Instagram envia uma notificação de início de transmissão ao vivo:<br> Instagram verifica o início da live<br> Instagram busca os seguidores<br> Instagram envia notificação **[FE01]**|
-|**Fluxo de exceção**|**[FE01] Verificação de conexão à internet**<br>No passo 3, a aplicação verificará se o usuário está conectado a internet, se não, a notificação fica pendente.|
- 
-## **UC13 - Permitir visualização dentro de 24h**
-|||
-|--|--|
-|**Descrição**|A aplicação permite a visualização da transmissão ao vivo por 24 horas.|
-|**Atores**|Instagram|
-|**Pré-condições**|Usuário deve ter postado uma transmissão|
-|**Pós-condições**|A visualização dessa postagem só poderá ser feita durante 24 horas.|
-|**Fluxo principal**|Este fluxo se inicia quando o Instagram permite a visualização apenas por 24 horas:<br> Instagram verifica o horário que o usuário postou a transmissão<br> Após 24 horas, o Instagram retira a publicação, não podendo ser mais vista pelos seguidores|
-
-## **UC14 - Mostrar quem está assistindo a transmissão ao vivo**
-|||
-|--|--|
-|**Descrição**| A aplicação exibe os nomes dos usuários que estão assistindo a transmissão ao vivo.|
-|**Atores**|Instagram|
-|**Pré-condições**|Usuário deve estar realizando uma transmissão ao vivo|
-|**Pós-condições**|Será mostrado quem está assistindo a transmissão ao vivo|
-|**Fluxo principal**|Este fluxo se inicia quando o Instagram mostra para o usuário que está transmitindo ao vivo quem está assistindo:<br> Instagram verifica quem começou a assistir a transmissão ao vivo<br> Instagram mostra o nome do usuário que começou a assistir|
- 
-## **UC15 - Mostrar total de pessoas que estão assistindo**
-|||
-|--|--|
-|**Descrição**| A aplicação exibe durante a transmissão ao vivo a quantidade total de usuários que estão assistindo.|
-|**Atores**|Instagram|
-|**Pré-condições**|Usuário deve estar realizando uma transmissão ao vivo|
-|**Pós-condições**|Será mostrado a quantidade total de pessoas que estão assistindo a transmissão ao vivo|
-|**Fluxo principal**|Este fluxo se inicia quando o Instagram mostra para o usuário que está transmitindo ao vivo o total de pessoas que estão assistindo:<br> Instagram verifica quem começou a assistir a transmissão ao vivo<br> Instagram conta quantas pessoas estão assistindo a transmissão<br> Instagram mostra a quantidade de pessoas assistindo|
-
+|**Pré-condições**|Usuário deve estar logado na aplicação<br>Usuário deve estar conectado à internet<br>Usuário deve ter iniciado uma transmissão ao vivo<br>Deve estar compartilhando a transmissão ao vivo com alguém|
+|**Pós-condições**|O usuário que estava fazendo a transmissão ao vivo compartilhada será removido|
+|**Fluxo principal**|**[FP01]** Este fluxo se inicia quando o usuário deseja remover o usuário convidado da transmissão ao vivo:<br>O Usuário deve clicar no “X” no canto superior direito da tela divida|
