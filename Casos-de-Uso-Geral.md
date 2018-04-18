@@ -2,25 +2,22 @@
 
 ## Diagrama
 
-![imagem]()
+![imagem](https://uploaddeimagens.com.br/images/001/378/627/original/Caso_de_Uso_Geral.png?1524028241)
 
 ## Especificação de casos de uso
 #### Sumário
-- [UC01](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral#UC01)
-- [UC02](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral#UC02)
-- [UC03](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral#UC03)
-- [UC04](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral#UC04)
-- [UC05](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral#UC05)
-- [UC06](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral#UC06)
-- [UC07](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral#UC07)
-- [UC08](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral#UC08)
-- [UC09](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral#UC09)
-- [UC10](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral#UC10)
-- [UC11](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral#UC11)
-- [UC12](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral#UC12)
-- [UC13](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral#UC13)
-- [UC14](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral#UC14)
-- [UC15](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral#UC15)
+- [UC01 - Realizar cadastro](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral#UC01-Realizar-cadastro)
+- [UC02 - Realizar login](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral#UC02-Realizar-login)
+- [UC03 - Editar perfil](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral#UC03-Editar-perfil)
+- [UC04 - Seguir usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral#UC04-Seguir-usuário)
+- [UC05 - Deixar de seguir usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral#UC05-Deixar-de-seguir-usuário)
+- [UC06 - Postar fotos ou vídeos](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral#UC06-Postar-fotos-ou-vídeos)
+- [UC07 - Salvar publicação](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral#UC07-Salvar-publicação)
+- [UC08 - Compartilhar publicação](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral#UC08-Compartilhar-publicação)
+- [UC09 - Comentar publicação](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral#UC09-Comentar-publicação)
+- [UC10 - Curtir publicação](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral#UC10-Curtir-publicação)
+- [UC11 - Mandar Direct](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral#UC11-Mandar-Direct)
+
 ---
 
 ## UC01 - Realizar cadastro
