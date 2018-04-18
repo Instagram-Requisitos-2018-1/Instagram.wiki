@@ -154,13 +154,16 @@
    - **4.1 Fluxo principal:**
       - [FP01]Este fluxo se inicia quando o usuário deseja enviar uma mensagem no direct:
            1. O Usuário deve clicar no ícone do direct.
-           2. O Usuário deve clicar ou pesquisar pelo usuário que deseja enviar mensagem. 
+           2. O Usuário deve clicar na conversa do usuário no qual possui conversas anteriores.
            3. O Usuário digita e envia a mensagem a outro usuário. [FE01]
 
    - **4.2 Fluxo alternativo:**	
-      - [FA01] Este fluxo se inicia quando o usuário deseja sair de um grupo no direct:
+      - [FA01] Este fluxo se inicia quando o usuário deseja enviar uma mensagem no direct:
            1. Usuário deve deslizar para a esquerda quando se encontra no feed.
            O próximo passo retorna ao passo 2 do Fluxo Principal.
+      - [FA02] Este fluxo se inicia quando o usuário deseja enviar uma mensagem no direct:
+           1. O Usuário deve clicar no ícone do direct.
+           2. Usuário pesquisa pelo usuário que deseja iniciar conversa.
 
    - **4.3 Fluxo de exceção:**
       - [FE01] Verificação de conexão à internet
@@ -184,6 +187,12 @@
            1. O Usuário deve clicar ou pesquisar pelo usuário que deseja enviar a foto na página do direct.
            2. O Usuário clica no ícone de foto. 
            3. O Usuário tira a foto e envia diretamente ao usuário escolhido [FE01]
+
+   - **4.2 Fluxo alternativo:**	
+      - [FA01] Este fluxo se inicia quando o usuário deseja enviar uma foto a outro usuário  pelo direct:
+           1. Usuário entra na aba de direct.
+           2. Usuário clica no ícone de enviar foto ao lado do nome do usuário que deseja encaminhar foto.
+           O próximo passo retorna ao passo 3 do fluxo principal.
 
    - **4.3 Fluxo de exceção:**
       - [FE01] Verificação de conexão à internet
@@ -350,24 +359,25 @@
  
 
 
-## UC14 - Enviar foto pelo direct.
-- **1. Descrição:** Esta funcionalidade é responsável por enviar foto para outro usuário no direct da aplicação.
+## UC14 - Compartilhar Publicação
+- **1. Descrição:** Esta funcionalidade é responsável por compartilhar publicação com outro usuário pelo direct da aplicação.
 - **2. Atores:** Usuário
 - **3. Condições:**
    - **3.1 Pré-condições:**
       - Usuário deve estar logado na aplicação
       - Usuário deve estar conectado à internet
    - **3.2 Pós-condições:**
-      - Usuário consegue enviar foto a outro usuário no chat do direct.
+      - Usuário consegue compartilhar publicação com outro usuário no chat do direct.
 - **4. Fluxo de eventos:**
 
    - **4.1 Fluxo principal:**
-      -  [FP01]Este fluxo se inicia quando o usuário deseja enviar foto a outro usuário no chat do direct:
-           1. O Usuário deve procurar pelo usuário que deseja enviar a foto.
-           2. Antes mesmo de clicar no usuário,ao lado do nome é apresentado um ícone de foto que permite o 
-           envio direto.[FE01]
+      -  [FP01]Este fluxo se inicia quando o usuário deseja compartilhar publicação com outro usuário no chat do direct:
+           1. O Usuário deve clicar no ícone de encaminhamento de publicação.
+           2. Usuário seleciona o usuário para quem deseja enviar publicação.
+           3. Usuário pode escolher escrever ou não uma mensagem antes de encaminhar publicação.
+           4. Usuário envia publicação.[FE01]
 
    - **4.3 Fluxo de exceção:**
       - [FE01] Verificação de conexão à internet
-		No passo 3 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se 
-                não, o usuário não envia a foto a outro usuário no chat.
+		No passo 4 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se 
+                não, o usuário não compartilha publicação com outro usuário no chat.
