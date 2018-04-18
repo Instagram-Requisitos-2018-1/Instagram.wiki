@@ -7,15 +7,25 @@
 ## Especificação de casos de uso
 #### Sumário
 - [UC01 - Publicar Stories](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Stories#uc01---publicar-stories)
-- [UC02 - Enviar Stories]()
-- [UC03 - Capturar Foto/Vídeo]()
-- []()
-- []()
-- []()
-- []()
-
-
-
+- [UC02 - Enviar Stories](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Stories#uc02---enviar-stories)
+- [UC03 - Capturar Foto/Vídeo](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Stories/_edit#uc03---capturar-fotov%C3%ADdeo)
+- [UC04 - Selecionar Foto/Vídeo da Galeria]()
+- [UC05 - Tirar Foto/Vídeo]()
+- [UC06 - Personalizar Foto/Vídeo]()
+- [UC07 - Salvar Foto/Vídeo na Galeria]()
+- [UC08 - Ver Quem Visualizou Stories Publicado]()
+- [UC09 - Destacar Stories Publicado]()
+- [UC10 - Compartilhar Stories Publicado Como Publicação]()
+- [UC11 - Enviar Stories Publicado]()
+- [UC12 - Excluir Stories Publicado]()
+- [UC13 - Visualizar Stories Publicado]()
+- [UC14 - Compartilhar Stories (Via Direct)]()
+- [UC15 - Responder Stories (Via Direct)]()
+- [UC16 - Denunciar Stories]()
+- [UC17 - Visualizar Stories]()
+- [UC18 - Visualizar Arquivo de Stories]()
+- [UC19 - Permitir Respostas aos Stories]()
+- [UC20 - Ocultar Stories Para Usuários]()
 ---
 
 ## UC01 - Publicar Stories
