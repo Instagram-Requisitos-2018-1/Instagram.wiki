@@ -22,51 +22,77 @@
 |**Atores**|Usuário|
 |**Pré-condições**|O usuário deve estar logado na aplicação|
 |**Pós-condições**|Dependendo a opção escolhida o usuário passará a receber ou não notificações sobre postagens|
-|**Fluxo principal**|O usuário abre a página do seu perfil<br>Seleciona o ícone de Opções<br>Seleciona a opção “Ajustes de notificações Push”<br>O usuário deve escolher se deseja receber as notificações determinada em cada seção. Aciona caso de uso UC01 - Ativar/Desativar notificação de publicação.|
+|**Fluxo principal**|1. O usuário abre a página do seu perfil<br>2. Seleciona o ícone de Opções<br>3. Seleciona a opção “Ajustes de notificações Push”<br>4. O usuário deve escolher se deseja receber as notificações determinada em cada seção. Aciona caso de uso UC01 - Ativar/Desativar notificação de publicação.|
 
-## UC02 - Copiar link da publicação
+## UC02 - Visualizar Postagem
+|||
+|--|--|
+|**Descrição**|Este caso de uso permite ao usuário visualizar uma publicação.|
+|**Atores**|Usuário|
+|**Pré-condições**|O usuário deve estar logado na aplicação e ter acesso a internet|
+|**Pós-condições**|O usuário passa a visualizar uma postagem e pode interagir com ela.|
+|**Fluxo principal**|[FP01] Este fluxo se inicia quando o usuário deseja visualizar uma publicação:<br>1. O usuário abre o aplicativo<br>2. Postagens são carregadas e exibidas automaticamente no Feed.|
+
+## UC03 - Copiar link da publicação
 |||
 |--|--|
 |**Descrição**|Este caso de uso permite ao usuário copiar o link da publicação|
 |**Atores**|Usuário|
-|**Pré-condições**|O usuário deve estar logado na aplicação.|
+|**Pré-condições**|O usuário deve estar logado na aplicação, deve ter acesso a internet e deve estar visualizando uma postagem.|
 |**Pós-condições**|O link para a postagem no instagram será copiado para a área de transferência|
-|**Fluxo principal**|O usuário clica no ícone de três pontinhos que fica em cima da publicação no lado direito<br>Seleciona a opção “Copiar Link”. Aciona o caso de uso UC02 - Copiar link da publicação<br>O link é copiado para a área de transferência e a mensagem “Link copiado para a área de transferência” é mostrada|
+|**Fluxo principal**|[FP01] Este fluxo se inicia quando o usuário deseja copiar o link de uma publicação:<br>1. O usuário clica no ícone de três pontinhos que fica em cima da publicação no lado direito<br>2. Seleciona a opção “Copiar Link”. Aciona o caso de uso UC02 - Copiar link da publicação<br>3. O link é copiado para a área de transferência e a mensagem “Link copiado para a área de transferência” é mostrada|
 
-## UC03 - Curtir um comentário
+## UC04 - Curtir um comentário
 |||
 |--|--|
 |**Descrição**|Este caso de uso permite ao usuário curta um comentário|
 |**Atores**|Usuário|
-|**Pré-condições**|O usuário deve estar logado na aplicação|
+|**Pré-condições**|O usuário deve estar logado na aplicação, deve ter acesso a internet e deve estar visualizando uma postagem|
 |**Pós-condições**|O comentário fica curtido pelo usuário|
-|**Fluxo principal**|O usuário clica em “Ver todos os comentários” em uma publicação<br>Aperta no coração que fica do lado direito da publicação que deseja curtir. Aciona o caso de uso UC03 - Curtir um comentário<br>O comentário recebe uma curtida.|
+|**Fluxo principal**|[FP01] Este fluxo se inicia quando o usuário deseja curtir uma publicação:<br>1. O usuário clica em “Ver todos os comentários” em uma publicação<br>2. Aperta no coração que fica do lado direito da publicação que deseja curtir. Aciona o caso de uso UC03 - Curtir um comentário<br>3. O comentário recebe uma curtida.|
 
-## UC04 - Denunciar publicação
+## UC05 - Denunciar publicação
 |||
 |--|--|
 |**Descrição**|Este caso de uso permite ao usuário denunciar uma publicação|
 |**Atores**|Usuário|
-|**Pré-condições**|O usuário deve estar logado na aplicação|
+|**Pré-condições**|O usuário deve estar logado na aplicação, deve ter acesso a internet e deve estar visualizando uma postagem|
 |**Pós-condições**|A publicação será denunciada para a equipe de suporte do Instagram|
-|**Fluxo principal**|O usuário clica no ícone de três pontinhos que fica em cima da publicação no lado direito.<br>Escolhe a opção “Denunciar”|
+|**Fluxo principal**|[FP01] Este fluxo se inicia quando o usuário deseja denunciar uma publicação:<br>1. O usuário clica no ícone de três pontinhos que fica em cima da publicação no lado direito.<br>2. Escolhe a opção “Denunciar”|
 
-## UC05 - Arquivar publicação
+## UC06 - Arquivar publicação
 |||
 |--|--|
 |**Descrição**|Este caso de uso permite ao usuário arquivar uma publicação|
 |**Atores**|Usuário|
 |**Pré-condições**|O usuário deve estar logado na aplicação e já deve ter postado uma publicação|
-|**Pós-condições**|A publicação será arquivada no perfil do usuário|
-|**Fluxo principal**|O usuário clica em uma postagem de sua autoria.<br>Clica no ícone de três pontinhos que fica em cima da publicação no lado direito.<br>Seleciona a opção “Arquivar”. Aciona o caso de uso UC05 - Arquivar publicação.<br><br>A postagem é retirada das postagens públicas do perfil e enviada para uma aba onde somente o usuário tem acesso.|
+|**Pós-condições**|A publicação será arquivada no perfil do usuário, deve ter acesso a internet e deve estar visualizando uma postagem|
+|**Fluxo principal**|[FP01] Este fluxo se inicia quando o usuário deseja arquivar uma publicação:<br>1. O usuário clica em uma postagem de sua autoria.<br>2. Clica no ícone de três pontinhos que fica em cima da publicação no lado direito.<br>3. Seleciona a opção “Arquivar”. Aciona o caso de uso UC05 - Arquivar publicação.<br>4. A postagem é retirada das postagens públicas do perfil e enviada para uma aba onde somente o usuário tem acesso.|
 
 
-## UC06 - Compartilhar Publicação
+## UC07 - Compartilhar Publicação
 |||
 |--|--|
 |**Descrição**|Este caso de uso permite ao usuário compartilhar uma publicação|
 |**Atores**|Usuário|
-|**Pré-condições**|O usuário deve estar logado na aplicação|
+|**Pré-condições**|O usuário deve estar logado na aplicação, deve ter acesso a internet e deve estar visualizando uma postagem|
 |**Pós-condições**|A publicação será compartilhado pelo usuário|
-|**Fluxo principal**|O usuário clica no ícone de três pontinhos que fica em cima da publicação no lado direito.<br>O usuário escolhe onde deseja compartilhar a postagem clicando em “Compartilhar no Facebook” ou em “Compartilhar com o Messenger”.<br>Após isso o usuário faz as edições desejadas e confirma a publicação. Acionando o caso de uso UC06 - Compartilhar publicação.|
+|**Fluxo principal**|[FP01] Este fluxo se inicia quando o usuário deseja compartilhar uma publicação:<br>1. O usuário clica no ícone de três pontinhos que fica em cima da publicação no lado direito.<br>2. O usuário escolhe onde deseja compartilhar a postagem clicando em “Compartilhar no Facebook” ou em “Compartilhar com o Messenger”.<br>3. Após isso o usuário faz as edições desejadas e confirma a publicação. Acionando o caso de uso UC06 - Compartilhar publicação.|
 
+## UC08 - Traduzir legenda da publicação
+|||
+|--|--|
+|**Descrição**|Este caso de uso permite ao usuário traduzir a legenda de uma publicação que está em uma linguagem diferente da do sistema para uma semelhante a este.|
+|**Atores**|Usuário|
+|**Pré-condições**|O usuário deve estar logado na aplicação, deve ter acesso a internet e ele deve estar visualizando uma postagem cuja legenda esteja em uma linguagem diferente da linguagem configurada no sistema.|
+|**Pós-condições**|A legenda da publicação será traduzida para a linguagem definida no sistema do celular.|
+|**Fluxo principal**|[FP01] Este fluxo se inicia quando o usuário deseja traduzir a legenda de uma publicação:<br>1. O usuário clica em “Ver Tradução”. O caso de uso UC07 - Traduzir legenda da publicação é acionado.<br>2. O texto é traduzido para a linguagem do sistema.<br>|
+
+## UC09 - Salvar publicação
+|||
+|--|--|
+|**Descrição**|Este caso de uso permite ao usuário salvar uma publicação..|
+|**Atores**|Usuário|
+|**Pré-condições**|O usuário deve estar logado na aplicação e deve estar conectado à internet.|
+|**Pós-condições**|A publicação fica salva no perfil do usuário.|
+|**Fluxo principal**|[FP01] Este fluxo se inicia quando o usuário deseja salvar uma publicação:<br>1. O usuário clica no ícone de bandeira situado no lado direito da postagem. O caso de uso UC08 - Slavar publicação é acionado.<br>2. A publicação é salva na aba “Salvo” no perfil do usuário.<br>|
