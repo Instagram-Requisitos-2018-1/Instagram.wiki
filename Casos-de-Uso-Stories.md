@@ -2,7 +2,7 @@
 
 ## Diagrama
 
-![imagem](https://uploaddeimagens.com.br/images/001/378/634/original/Casos_de_Uso_-_Stories.png?1524029105)
+![imagem](http://uploaddeimagens.com.br/images/001/386/946/original/Casos_de_Uso_-_Stories.png?1524570103)
 
 ## Especificação de casos de uso
 #### Sumário
@@ -94,64 +94,65 @@
 |**Pós-condições**|O usuário deverá a foto/vídeo capturado salvo na sua galeria|
 |**Fluxo principal**|1. O usuário clica em “Salvar” no canto inferior esquerdo da página<br>2. Foto/vídeo é salvo na galeria|
 
-## UC08 - Ver Quem Visualizou Stories Publicado
-|||
-|--|--|
-|**Descrição**|Este caso de uso permite ao usuário ver quem visualizou stories publicado|
-|**Atores**|Usuário|
-|**Pré-condições**|O usuário deve estar logado na aplicação e deve ter publicado um stories|
-|**Pós-condições**|O usuário deverá ter visto quem visualizou seu stories|
-|**Fluxo principal**|1. O usuário visualiza seus stories [UC13]<br>2. O usuário navega até stories desejado<br>3. O usuário clica em “Visualizado por…” no canto inferior esquerdo da página<br>4. O usuário vê quem visualizou seu stories|
-
-
-## UC09 - Destacar Stories Publicado
-|||
-|--|--|
-|**Descrição**|Este caso de uso permite ao usuário destacar um stories publicado|
-|**Atores**|Usuário|
-|**Pré-condições**|O usuário deve estar logado na aplicação, deve ter publicado um stories e deve ter conexão com a internet|
-|**Pós-condições**|O usuário deverá ter o stories destacado, visível no seu perfil pelo tempo desejado por ele|
-|**Fluxo principal**|1. O usuário visualiza seus stories [UC13]<br>2. O usuário clica em “Destacar” no canto inferior esquerdo da página<br>3. O usuário seleciona o destaque que quer colocar o stories ou cria um novo destaque [FE01]<br>4. O stories é colocado no destaque selecionado<br>5. O stories fica disponível no perfil do usuário|
-|**Fluxo de exceção**|**FE01 - Conexão com a Internet**<br>Se não houver conexão com a internet, o sistema deverá mostrar uma mensagem de erro|
-
-## UC10 - Compartilhar Stories Publicado Como Publicação
-|||
-|--|--|
-|**Descrição**|Este caso de uso permite ao usuário compartilhar um stories publicado como publicação no seu perfil|
-|**Atores**|Usuário|
-|**Pré-condições**|O usuário deve estar logado na aplicação, deve ter publicado um stories e deve ter conexão com a internet.|
-|**Pós-condições**|O usuário deverá ter o stories compartilhado como uma publicação no seu perfil|
-|**Fluxo principal**|1. O usuário visualiza seu stories [UC13]<br>2. O usuário clica em “Mais” no canto inferior direito da página<br>3. O usuário clica em “Compartilhar como publicação…” [FE01]<br>4. O usuário publica stories em seu perfil|
-|**Fluxo de exceção**|**FE01 - Conexão com a Internet**<br>Se não houver conexão com a internet, o sistema deverá mostrar uma mensagem de erro|
-
-## UC11 - Enviar Stories Publicado
-|||
-|--|--|
-|**Descrição**|Este caso de uso permite ao usuário enviar um stories publicado como mensagem pelo direct|
-|**Atores**|Usuário|
-|**Pré-condições**|O usuário deve estar logado na aplicação, deve ter publicado um stories e deve ter conexão com a internet|
-|**Pós-condições**|O usuário deverá ter o enviado aos usuários que ele selecionar como mensagem no chat do direct|
-|**Fluxo principal**|1. O usuário visualiza seus stories [UC13]<br>2. O usuário clica em “Mais” no canto inferior direito da página<br>3. O usuário clica em “Enviar para…”<br>4. O usuário seleciona para quem ele deseja enviar stories<br>5. O usuário clica em “Enviar” [FE01]<br>6. Stories é enviado como mensagem no chat do direct para usuários selecionados|
-|**Fluxo de exceção**|**FE01 - Conexão com a Internet**<br>Se não houver conexão com a internet, o sistema deverá mostrar uma mensagem de erro|
-
-## UC12 - Excluir Stories Publicado
-|||
-|--|--|
-|**Descrição**|Este caso de uso permite ao usuário excluir um stories publicado.|
-|**Atores**|Usuário|
-|**Pré-condições**|O usuário deve estar logado na aplicação, deve ter publicado um stories e deve ter conexão com a internet.
-|**Pós-condições**|O usuário deverá ter o stories excluído.|
-|**Fluxo principal**|1. O usuário visualiza seus stories [UC13]<br>2. O usuário clica em “Mais” no canto inferior direito da página<br>3. O usuário clica em “Excluir”<br>4. O usuário confirma a exlcusão [FE01]<br>5. Stories é excluído|
-|**Fluxo de exceção**|**FE01 - Conexão com a Internet**<br>Se não houver conexão com a internet, o sistema deverá mostrar uma mensagem de erro|
-
-## UC13 - Visualizar Stories Publicado
+## UC08 - Visualizar Stories Publicado
 |||
 |--|--|
 |**Descrição**|Este caso de uso permite ao usuário visualizar seus stories publicados nas últimas 24h|
 |**Atores**|Usuário|
 |**Pré-condições**|O usuário deve estar logado na aplicação e deve ter publicado um stories|
 |**Pós-condições**|O usuário deverá ter visualizado os stories publicados nas últimas 24h|
-|**Fluxo principal**|1. O usuário clica no ícone de stories, na página inicial ou no seu perfil<br>2. O usuário visualiza seus stories publicados nas últimas 24h|
+|**Fluxo principal**|1. O usuário clica no ícone de stories, na página inicial ou no seu perfil<br>2. O usuário visualiza seus stories publicados nas últimas 24h [FA01][FA02][FA03][FA04][FA05]|
+|**Fluxos Alternativos**|**FA01 - Ver Quem Visualizou Stories Publicado** [UC09]<br>**FA02 - Destacar Stories Publicado** [UC10]<br>**FA03 - Compartilhar Stories Publicado Como Publicação** [UC11]<br>**FA04 - Enviar Stories Publicado** [UC12]<br>**FA05 - Excluir Stories Publicado** [UC13]|
+
+## UC09 - Ver Quem Visualizou Stories Publicado
+|||
+|--|--|
+|**Descrição**|Este caso de uso permite ao usuário ver quem visualizou stories publicado|
+|**Atores**|Usuário|
+|**Pré-condições**|O usuário deve estar logado na aplicação e deve ter visualizado um stories publicado.|
+|**Pós-condições**|O usuário deverá ter visto quem visualizou seu stories|
+|**Fluxo principal**|1. O usuário navega até stories desejado<br>3. O usuário clica em “Visualizado por…” no canto inferior esquerdo da página<br>4. O usuário vê quem visualizou seu stories|
+
+
+## UC10 - Destacar Stories Publicado
+|||
+|--|--|
+|**Descrição**|Este caso de uso permite ao usuário destacar um stories publicado|
+|**Atores**|Usuário|
+|**Pré-condições**|O usuário deve estar logado na aplicação, deve ter visualizado um stories publicado e deve ter conexão com a internet|
+|**Pós-condições**|O usuário deverá ter o stories destacado, visível no seu perfil pelo tempo desejado por ele|
+|**Fluxo principal**|1. O usuário navega até stories desejado<br>2. O usuário clica em “Destacar” no canto inferior esquerdo da página<br>3. O usuário seleciona o destaque que quer colocar o stories ou cria um novo destaque [FE01]<br>4. O stories é colocado no destaque selecionado<br>5. O stories fica disponível no perfil do usuário|
+|**Fluxo de exceção**|**FE01 - Conexão com a Internet**<br>Se não houver conexão com a internet, o sistema deverá mostrar uma mensagem de erro|
+
+## UC11 - Compartilhar Stories Publicado Como Publicação
+|||
+|--|--|
+|**Descrição**|Este caso de uso permite ao usuário compartilhar um stories publicado como publicação no seu perfil|
+|**Atores**|Usuário|
+|**Pré-condições**|O usuário deve estar logado na aplicação, deve ter visualizado um stories publicado e deve ter conexão com a internet.|
+|**Pós-condições**|O usuário deverá ter o stories compartilhado como uma publicação no seu perfil|
+|**Fluxo principal**|1. O usuário navega até stories desejado<br>2. O usuário clica em “Mais” no canto inferior direito da página<br>3. O usuário clica em “Compartilhar como publicação…” [FE01]<br>4. O usuário publica stories em seu perfil|
+|**Fluxo de exceção**|**FE01 - Conexão com a Internet**<br>Se não houver conexão com a internet, o sistema deverá mostrar uma mensagem de erro|
+
+## UC12 - Enviar Stories Publicado
+|||
+|--|--|
+|**Descrição**|Este caso de uso permite ao usuário enviar um stories publicado como mensagem pelo direct|
+|**Atores**|Usuário|
+|**Pré-condições**|O usuário deve estar logado na aplicação, deve ter visualizado um stories publicado e deve ter conexão com a internet|
+|**Pós-condições**|O usuário deverá ter o enviado aos usuários que ele selecionar como mensagem no chat do direct|
+|**Fluxo principal**|1. O usuário navega até stories desejado<br>2. O usuário clica em “Mais” no canto inferior direito da página<br>3. O usuário clica em “Enviar para…”<br>4. O usuário seleciona para quem ele deseja enviar stories<br>5. O usuário clica em “Enviar” [FE01]<br>6. Stories é enviado como mensagem no chat do direct para usuários selecionados|
+|**Fluxo de exceção**|**FE01 - Conexão com a Internet**<br>Se não houver conexão com a internet, o sistema deverá mostrar uma mensagem de erro|
+
+## UC13 - Excluir Stories Publicado
+|||
+|--|--|
+|**Descrição**|Este caso de uso permite ao usuário excluir um stories publicado.|
+|**Atores**|Usuário|
+|**Pré-condições**|O usuário deve estar logado na aplicação, deve ter visualizado um stories publicado e deve ter conexão com a internet.
+|**Pós-condições**|O usuário deverá ter o stories excluído.|
+|**Fluxo principal**|1. O usuário navega até stories desejado<br>2. O usuário clica em “Mais” no canto inferior direito da página<br>3. O usuário clica em “Excluir”<br>4. O usuário confirma a exlcusão [FE01]<br>5. Stories é excluído|
+|**Fluxo de exceção**|**FE01 - Conexão com a Internet**<br>Se não houver conexão com a internet, o sistema deverá mostrar uma mensagem de erro|
 
 ## UC14 - Compartilhar Stories (Via Direct)
 |||
