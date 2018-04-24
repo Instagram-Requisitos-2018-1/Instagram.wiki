@@ -15,25 +15,30 @@ Data|Autor(es)|Descrição|Versão
 
 1. [Introdução](#1-introdução)  
 1.1. [Propósito](#11-propósito)  
-1.2. [Escopo](#12-escopo)  
+1.2. [Escopo](#12-escopo)
+  
 2. [Objetivos](#2-objetivos)  
-3. [Metodologia](#3-metodologia)  
-4. [Product Backlog](#4-product-backlog)
-4.1. [Cadastro](#41-cadastro)
-4.2. [Login](#42-login)
-4.3. [Perfil](#43-perfil)
-4.4. [Postagem](#44-postagem)
-4.5. [Direct](#45-direct)
-4.6. [Explorar](#46-explorar)
-4.7. [Atividade](#47-atividade)
-5. [Resultados](#5-resultados)  
+
+3. [Metodologia](#3-metodologia)
+ 
+4. [Product Backlog](#4-product-backlog)  
+4.1. [Cadastro](#41-cadastro)  
+4.2. [Login](#42-login)  
+4.3. [Perfil](#43-perfil)  
+4.4. [Postagem](#44-postagem)  
+4.5. [Direct](#45-direct)  
+4.6. [Explorar](#46-explorar)  
+4.7. [Atividade](#47-atividade)  
+
+5. [Resultados](#5-resultados)
+
 6. [Conclusão](#6-conclusão)
 
 ## 1. Introdução
 
 ### 1.1.
 
-## Product Backlog
+## 4. Product Backlog
 ### 4.1. Cadastro
 ### 4.2. Login
 ### 4.3. Perfil
