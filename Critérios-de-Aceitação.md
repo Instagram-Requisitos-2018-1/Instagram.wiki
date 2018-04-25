@@ -35,6 +35,24 @@
 - [US23 - Desativar os comentários em minhas postagens](#us23---desativar-os-comentários-em-minhas-postagens)
 - [US24 - Compartilhar minha postagem em outras redes sociais](#us24---compartilhar-minha-postagem-em-outras-redes-sociais)
 
+## Explorar
+
+- [US70 - Pesquisar usuário](#us70---pesquisar-usuário)
+- [US71 - Pesquisar hashtag](#us71---pesquisar-hashtag)
+- [US72 - Pesquisar lugar](#us72---pesquisar-lugar)
+- [US73 - Mostrar publicações sugeridas](#us73---mostrar-publicações-sugeridas)
+- [US74 - Mostrar stories sugeridas](#us74---mostrar-stories-sugeridas)
+
+## Atividade
+
+- [US75 - Visualizar atividade dos seguidores](#us75---visualizar-atividade-dos-seguidores)
+- [US76 - Visualizar própria atividade](#us76---visualizar-própria-atividade)
+- [US77 - Receber notificações](#us77---receber-notificações)
+- [US78 - Seguir usuário](#us78---seguir-usuário)
+- [US79 - Deixar de seguir outros usuários](#us79---deixar-de-seguir-outros-usuários)
+- [US80 - Denunciar um perfil](#us80---denunciar-um-perfil)
+
+
 ### US01 - Me cadastrar no aplicativo
 * [ ] A funcionalidade deve exibir os campos de telefone ou email assim como um botão que permite ao usuário avançar caso tenha inserido dados válidos.
 * [ ] A funcionalidade deve exibir mensagem de erro, caso o usuário insira dados incorretos.
@@ -287,9 +305,63 @@
 * [ ] Quando o usuário for selecionando outros usuários os nomes desses usuários devem aparecer na barra de pesquisa
 * [ ] Ao selecionar os participantes do grupo o usuário tem a opção de escrever o nome do grupo ou não (através de um ‘x’ que pode fechar esta opção)
 
+### US70 - Pesquisar usuário
+*[ ] Deve ser exibida uma caixa de texto para o usuário digitar o nome que deseja procurar
+*[ ] Devem ser exibidas sugestões de pessoas ao clicar na caixa de texto
+*[ ] No caso de conta oficial deve ser exibido um ícone ao lado do nome
+*[ ] Deve ser exibido a quantidade de posts novos dos usuários sugeridos
+*[ ] Ao clicar em um usuário deve ser exibido seu perfil
 
+### US71 - Pesquisar hashtag
+*[ ] Deve ser exibida uma caixa de texto para o usuário digitar a hashtag que deseja procurar
+*[ ] À medida que o usuário vai digitando a hashtag devem ser exibidas sugestões
+*[ ] Ao clicar na hashtag devem ser exibidas as postagens marcadas com aquela hashtag
 
+### US72 - Pesquisar lugar
+*[ ] Deve ser exibida uma caixa de texto para o usuário digitar o nome do lugar que deseja procurar.
+*[ ] Devem ser exibidas sugestões de lugares ao clicar na caixa de texto.
+*[ ] Devem ser exibidas as postagens nos locais pesquisados.
 
+### US73 - Mostrar publicações sugeridas
+*[ ] Devem ser exibidas as postagens que podem ser de interesse do usuário.
+*[ ] As publicações devem ser divididas em categorias.
+*[ ] O usuário pode optar por ver menos publicações de determinado tipo.
+
+### US74 - Mostrar stories sugeridas
+*[ ] Devem ser exibidos os stories que podem ser de interesse do usuário.
+*[ ] O usuário pode optar por ver menos stories de determinado tipo.
+
+### US75 - Visualizar atividade dos seguidores
+*[ ] Devem ser exibidas as interações de quem o usuário segue.
+*[ ] A publicação que o seguidor interagiu pode ser acessada através do painel de atividade.
+*[ ] O perfil do seguidor pode ser acessado através do nome de usuário dele no painel de atividade.
+
+### US76 - Visualizar própria atividade
+*[ ] Devem ser exibidas as interações do próprio usuário.
+*[ ] A publicação que o usuário interagiu pode ser acessada através do painel de atividade.
+*[ ] Os perfis dos “donos” das publicações que o usuário interagiu podem ser acessados através do nome de usuário deles no painel de atividade.
+
+### US77 - Receber notificações
+*[ ] O usuário deve receber notificação de marcação em alguma postagem.
+*[ ] O usuário deve receber notificação de interações com sua postagem.
+*[ ] O usuário deve receber notificação de mensagens recebidas Via Direct.
+*[ ] O usuário deve receber notificação de solicitação para seguir, tanto recebida quanto enviada.
+
+### US78 - Seguir usuário
+*[ ] O usuário deve conseguir seguir outro para ver suas publicações no feed.
+*[ ] O botão de “Seguir” deve ser alterado para “Seguindo”.
+*[ ] Caso o perfil que o usuário queira seguir seja público, a ação ocorre automaticamente.
+*[ ] Caso o perfil que o usuário queira seguir seja privado, é enviada uma solicitação ao outro usuário, que pode negar ou aprovar essa solicitação.
+
+### US79 - Deixar de seguir outros usuários
+*[ ] O botão “Seguindo” deve ser alterado para o estado original de “Seguir”.
+*[ ] O usuário que parou de seguir não deve mais ver as publicações do outro 
+em seu feed.
+*[ ] O usuário que deixou de ser seguido não deve ser informado da ação de outro usuário.
+
+### US80 - Denunciar um perfil
+*[ ] Deve perguntar o motivo da denúncia(spam ou impróprio).
+*[ ] Após a denúncia o perfil deve ser bloqueado.
 
 
 
