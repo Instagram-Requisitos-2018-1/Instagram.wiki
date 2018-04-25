@@ -31,6 +31,7 @@ Data|Autor(es)|Descrição|Versão
 O documento presente tem a finalidade de apresentar o _product backlog_, as histórias de usuário e seus critérios de aceitação e o _sprint backlog_ da Sprint 01 que são as principais formas de modelar requisitos na metodologia Ágil.
  
 ### 1.2. Escopo
+O presente documento indica as histórias de usuário separadas em épicos existentes no Instagram, de forma a apresentar de maneira detalhada seus critérios de aceitação e as histórias que seriam densenvolvidas na primeira sprint. 
 
 ## 2. Objetivos
 
