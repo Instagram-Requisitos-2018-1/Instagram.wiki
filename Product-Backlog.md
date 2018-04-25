@@ -3,13 +3,14 @@
 Data|Autor(es)|Descrição|Versão
 -|-|-|-
 23/04/2018|Andrew Lucas|<p align="justify">Planilha de Backlog do Produto|0.1
-23/04/2018|Maria Luiza|<p align="justify">Adição de histórias de usuário|0.2
+23/04/2018|Maria Luiza|<p align="justify">Adição de histórias de usuário no Backlog do Produto de Direct, Live, Explorar, Atividade |0.2
 23/04/2018|Kamilla Costa|<p align="justify">Descrição de possibilidade dos tópicos: Visualizar própria atividade e  receber notificação.|0.3
 23/04/2018|Kamilla Costa|<p align="justify">Desenvolvimento dos critérios de aceitação de: realizar login na aplicação, me cadastrar utilizando os dados da minha conta Facebook,realizar login utilizando o Facebook,me cadastrar no aplicativo,alterar o nome de usuário,alterar meu nome no aplicativo,alterar minha biografia(bio),alterar email vinculado a minha conta,alterar meu gênero no aplicativo.|0.4
 23/04/2018|Gabriela Moraes|<p align="justify">Tópicos de Live|0.5
 23/04/2018|Lucas Penido|<p align="justify">Tópico de Postagem(Foto/Vídeo)|0.6
 24/04/2018|Natália Rodrigues|<p align="justify">Adição de histórias de usuário no épico “Stories”|0.7
 24/04/2018|Natália Rodrigues|<p align="justify">Desenvolvimento dos critérios de aceitação das histórias de usuário no épico “Stories”|0.8
+24/04/2018|Maria Luiza|<p align="justify">Desenvolvimento dos critérios de aceitação de: mandar mensagens, mandar fotos pelo Direct, mandar vídeos pelo direct, curtir mensagem, ver se a mensagem foi visualizada, ver se a pessoa está digitando, silenciar notificações, visualizar os participantes de um grupo, bloquear, reportar, criar grupo|0.9
 
 ## Sumário
 
