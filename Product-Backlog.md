@@ -45,7 +45,17 @@ Data|Autor(es)|Descrição|Versão
 ||||
 |--|--|--|
 |**US**|**Pontos**|**Justificativa**|
-||||
+|US01||Para que o usuário tenha acessoa à aplicação é necessário de um cadastro prévio|
+|US02||Para que tenha a opção de associar com contas do Facebook|
+|US03||É necessário de realizar login para terá cesso à aplicação|
+|US04||Para conseguir logar na aplicação com contas do Facebook|
+|US05||Alterar perfil (CRUD de perfil)|
+|US06||Alterar perfil (CRUD de perfil)|
+|US08||Para alterar e adicionar foto de perfil|
+|US09||Visualizar perfil (CRUD de perfil)|
+|US11||Alterar perfil (CRUD de perfil)|
+|US12||Alterar perfil (CRUD de perfil)|
+|US13||Alterar perfil (CRUD de perfil)|
 
 ## 6. Resultados
 
