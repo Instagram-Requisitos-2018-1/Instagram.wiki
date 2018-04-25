@@ -20,16 +20,7 @@ Data|Autor(es)|Descrição|Versão
 2. [Objetivos](#2-objetivos)  
 3. [Metodologia](#3-metodologia)  
 4. [Product Backlog](#4-product-backlog)  
-4.1. [Cadastro](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Product-Backlog-Cadastro)  
-4.2. [Login](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Product-Backlog-Login)   
-4.3. [Perfil](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Product-Backlog-Perfil)  
-4.4. [Postagem](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Product-Backlog-Postagem)  
-4.5. [Direct](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Product-Backlog-Direct)  
-4.6. [Explorar](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Product-Backlog-Explorar)  
-4.7. [Atividades](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Product-Backlog-Atividades)  
-4.9. [Imagens](#41-imagens)<br>
-4.2. [Critérios de Aceitação](#42-critérios-de-aceitação)  
-5. Sprint 1(#5-Sprint-1)
+5. [Backlog da Sprint 1](#5-Sprint-1)
 6. [Resultados](#6-resultados)  
 7. [Conclusão](#7-conclusão)
 
@@ -44,15 +35,19 @@ Data|Autor(es)|Descrição|Versão
 ## 3. Metodologia
 
 ## 4. Product Backlog
-
-### 4.1 Imagens
-
-### 4.2 [Critérios de Aceitação](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Critérios-de-Aceitação)
+### 4.1. [Cadastro](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Product-Backlog-Cadastro)  
+### 4.2. [Login](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Product-Backlog-Login)   
+### 4.3. [Perfil](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Product-Backlog-Perfil)  
+### 4.4. [Postagem](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Product-Backlog-Postagem)  
+### 4.5. [Direct](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Product-Backlog-Direct)  
+### 4.6. [Explorar](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Product-Backlog-Explorar)  
+### 4.7. [Atividades](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Product-Backlog-Atividades)
 
 ## 5. Sprint 1
-||||
-|--|--|--|
+![](https://uploaddeimagens.com.br/images/001/388/864/original/sprint.png?1524630850)
+### Justificativa
 |**US**|**Pontos**|**Justificativa**|
+|:--:|:--:|:--|
 |US01|5|Para que o usuário tenha acessoa à aplicação é necessário de um cadastro prévio|
 |US02|5|Para que tenha a opção de associar com contas do Facebook|
 |US03|3|É necessário de realizar login para terá cesso à aplicação|
