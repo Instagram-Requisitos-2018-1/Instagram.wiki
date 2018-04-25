@@ -4,6 +4,7 @@
 
 ## Foto/Vídeo  
 
+- [US14 - Tirar foto/vídeo](us14---tirar-fotovídeo)
 - [US15 - Adicionar filtro a minhas fotos e vídeos](#us15---adicionar-filtro-a-minhas-fotos-e-vídeos)
 - [US16 - Postar fotos/Vídeos](#us16---postar-fotosvídeos)
 - [US17 - Editar minhas fotos](#us17---editar-minhas-fotos)
@@ -14,6 +15,14 @@
 - [US22 - Marcar usuário em minhas fotos](#us22---marcar-usuário-em-minhas-fotos)
 - [US23 - Desativar os comentários em minhas postagens](#us23---desativar-os-comentários-em-minhas-postagens)
 - [US24 - Compartilhar minha postagem em outras redes sociais](#us24---compartilhar-minha-postagem-em-outras-redes-sociais)
+
+### US14 - Tirar foto/vídeo
+* [ ] Deve haver uma aba de foto e uma aba de vídeo na página de postagem de foto/vídeo
+* [ ] O usuário deve clicar na aba foto para tirar uma foto
+* [ ] O usuário deve clicar no botão do meio pra tirar uma foto
+* [ ] O usuário deve clicar na aba vídeo para gravar um vídeo
+* [ ] O usuário deve pressionar e segurar o botão do meio para gravar vídeo
+* [ ] Depois de tirada a foto ou gravado o vídeo, usuário deve ter mídia disponívle na página de edição
 
 ### US15 - Adicionar filtro a minhas fotos e vídeos  
 * [ ] Os filtros devem ser exibido uma barra de rolagem horizontal.  
