@@ -3,16 +3,22 @@
 ## Direct
 
 - [US54 - Mandar mensagens](#us54---mandar-mensagens)
-- [US55 - Mandar fotos(camêra/galeria) pelo direct](#us55---mandar-fotos-(cameragaleria)-pelo-direct)
-- [US56 - Mandar vídeos (camêra/galeria) pelo direct](#)
-- [US57 - Curtir mensagem](#curtir-mensagem)
-- [US58 - Ver se a mensagem foi visualizada](#ver-se-a-mensagem-foi-visualizada)
-- [US59 - Ver se a pessoa está digitando](#)
-- [US60 - Silenciar notificações](#)
-- [US61 - Visualizar os participantes da conversa](#)
-- [US62 - Bloquear usuário](#)
-- [US63 - Reportar](#)
-- [US64 - Criar grupos](#)
+- [US55 - Mandar fotos(camêra/galeria) pelo direct](#us55---mandar-fotos-cameragaleria-pelo-direct)
+- [US56 - Mandar vídeos (camêra/galeria) pelo direct](#us56---mandar-vídeos-cameragaleria-pelo-direct)
+- [US57 - Curtir mensagem](#us57---curtir-mensagem)
+- [US58 - Ver se a mensagem foi visualizada](#us58---ver-se-a-mensagem-foi-visualizada)
+- [US59 - Ver se a pessoa está digitando](#us59---ver-se-a-pessoa-está-digitando)
+- [US60 - Silenciar notificações](#us60---silenciar-notificações)
+- [US61 - Visualizar os participantes da conversa](#us61---visualizar-os-participantes-da-conversa)
+- [US62 - Bloquear usuário](#us62---bloquear-usuário)
+- [US63 - Reportar](#us63---reportar)
+- [US64 - Criar grupos](#us64---criar-grupos)
+- [US65 - Ver sugestões de pessoas para conversar](#us65---ver-sugestões-de-pessoas-para-conversar)
+- [US66 - Procurar usuário](#us66---procurar-usuário)
+- [US67 - Selecionar usuário para iniciar uma conversa](#us67---selecionar-usuário-para-iniciar-uma-conversa)
+- [US68 - Receber mensagem de marcação nos stories](#us68---receber-mensagem-de-marcação-nos-stories)
+- [US69 - Associar a pesquisa do aplicativo para iniciar uma conversa](#us69---associar-a-pesquisa-do-aplicativo-para-iniciar-uma-conversa)
+
 
 ### US54 - Mandar mensagens
 * [ ]  Deve haver uma caixa de mensagem para que o usuário possa escrever
@@ -83,3 +89,26 @@
 * [ ] Deve haver uma barra de pesquisa, em que o usuário possa pesquisar outro usuário
 * [ ] Quando o usuário for selecionando outros usuários os nomes desses usuários devem aparecer na barra de pesquisa
 * [ ] Ao selecionar os participantes do grupo o usuário tem a opção de escrever o nome do grupo ou não (através de um ‘x’ que pode fechar esta opção)
+
+### US65 - Ver sugestões de pessoas para conversar
+* [ ] O usuário deve clicar em um botão no canto superior da página de direct, para poder selecionar usuário para iniciar chat
+* [ ] Uma lista de sugestões deve aparecer para o usuário
+* [ ] O usuário deve selecionar um usuário para iniciar chat
+
+### US66 - Procurar usuário
+* [ ] O usuário deve clicar em “Pesquisar” e preencher o campo para pesquisar outro usuário
+* [ ] Deve ser exibida uma lista de resultados da pesquisa para usuário
+* [ ] O usuário deve poder selecionar outro usuário para abrir chat e iniciar conversa
+
+### US67 - Selecionar usuário para iniciar uma conversa
+* [ ] Usuário deve ter a opção de selecionar um usuário para iniciar uma conversa com ele
+* [ ] Após selecionar um usuário deve abrir a conversa com aquele usuário
+
+### US68 - Receber mensagem de marcação nos stories
+* [ ] Todas as vezes que o usuário for marcado em um stories de outro usuário, ele deve receber uma mensagem de marcação no direct
+* [ ] A mensagem deve ter o stories no qual o usuário foi marcado
+
+### US69 - Associar a pesquisa do aplicativo para iniciar uma conversa
+* [ ] A funcionalidade de pesquisar deve ser utilizada no direct para que um usuário possa pesquisar outro e iniciar uma conversa com ele
+* [ ] O usuário deve poder selecionar usuário pesquisado
+* [ ] O usuário deve ser redirecionado para o chat, onde pode mandar mensagens ao usuário selecionado
