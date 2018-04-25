@@ -1,4 +1,4 @@
-## Atividade
+## Live
 
 - [US46 - Permitir visualização dentro de 24 horas](#us46---permitir-visualização-dentro-de-24-horas)
 - [US47 - Realizar transmissão ao vivo](#us47---realizar-transmissão-ao-vivo)
