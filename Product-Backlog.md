@@ -34,6 +34,7 @@ O documento presente tem a finalidade de apresentar o _product backlog_, as hist
 O presente documento indica as histórias de usuário separadas em épicos existentes no Instagram, de forma a apresentar de maneira detalhada seus critérios de aceitação e as histórias que seriam densenvolvidas na primeira sprint. 
 
 ## 2. Objetivos
+O objetivo pretendido com a produção deste artefato é aplicar modelagem de requisitos, identificando histórias de usuário que sejam capazes de representar características ou comportamentos do software estudado. 
 
 ## 3. Metodologia
 
