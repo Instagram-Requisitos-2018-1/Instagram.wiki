@@ -37,6 +37,7 @@ O documento presente tem a finalidade de apresentar o _product backlog_, as hist
 <p align="justify">O objetivo pretendido com a produção deste artefato é aplicar modelagem de requisitos, identificando histórias de usuário que sejam capazes de representar características ou comportamentos do software estudado. 
 
 ## 3. Metodologia
+<p align="justify">Inicialmente, dividimos as funcionalidades do [Moscow](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/MoSCoW) e [First Things First](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/First-Things-First) em uma planilha e foi acrescida com algumas funcionalidades encontradas nos [Casos de Uso](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso). Dividimos de modo que cada integrante do grupo ficasse com uma quantidade de Critérios de Aceitação para fazer. Para realizar o planejamento da Sprint 1, de forma unânime foram escolhidas funcionalidades mais básicas relacionadas ao Cadastro, Perfil e Login do usuário.  
 
 ## 4. [Product Backlog](https://docs.google.com/spreadsheets/d/1f31qNJPuNeQ1N1osiXiRfn-WglLpvDIg_PWIHk4Kfqo/edit?usp=sharing)
 ### 4.1. [Cadastro](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Product-Backlog-Cadastro)  
@@ -48,7 +49,10 @@ O documento presente tem a finalidade de apresentar o _product backlog_, as hist
 ### 4.7. [Atividades](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Product-Backlog-Atividades)
 ### 4.8. [Live](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Product-Backlog-Live)
 
-## 5. Sprint 1
+## 5. Resultado
+<p align="justify">Como resultado, obtivemos o planejamento da Sprint 1, com funcionalidades mais básicas relacionadas ao Cadastro, Perfil e Login do usuário na aplicação. Visto que elas são necessárias para que o usuário tenha acesso à aplicação.
+
+
 ![](https://uploaddeimagens.com.br/images/001/388/864/original/sprint.png?1524630850)
 ### Justificativa
 |**US**|**Pontos**|**Justificativa**|
@@ -65,6 +69,4 @@ O documento presente tem a finalidade de apresentar o _product backlog_, as hist
 |US12|3|Alterar perfil (CRUD de perfil)|
 |US13|2|Alterar perfil (CRUD de perfil)|
 
-## 6. Resultados
-
-## 7. Conclusão
+## 6. Conclusão
