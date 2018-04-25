@@ -12,7 +12,10 @@ Data|Autor(es)|Descrição|Versão
 24/04/2018|Natália Rodrigues|<p align="justify">Desenvolvimento dos critérios de aceitação das histórias de usuário no épico “Stories”|0.8
 24/04/2018|Maria Luiza|<p align="justify">Desenvolvimento dos critérios de aceitação de: mandar mensagens, mandar fotos pelo Direct, mandar vídeos pelo direct, curtir mensagem, ver se a mensagem foi visualizada, ver se a pessoa está digitando, silenciar notificações, visualizar os participantes de um grupo, bloquear, reportar, criar grupo|0.9
 24/04/2018|Gabriela Moraes|<p align="justify">Desenvolvimento dos critérios de aceitação de: pesquisar usuário e pesquisar hashtag|1.0
-25/04/2018|Maria Luiza|<p align="justify">Desenvolvimento da metodologia, resultados e conclusão|1.1
+24/04/2018|Lucas Lermen|<p align="justify">Desenvolvimento dos critérios de aceitação de: pesquisar lugar, mostrar publicações recomendadas, mostrar stories recomendados e do Tema Atividade|1.1
+24/04/2018|Natália Rodrigues|<p align="justify">Desenvolvimento dos critérios de aceitação de: ver sugestões de pessoas para conversar, procurar usuário, mostrar aos usuários as postagens sugeridas, receber mensagem de marcação nos stories, associar a pesquisa do aplicativo para iniciar uma conversa|1.2
+25/04/2018|Natália Rodrigues|<p align="justify">Desenvolvimento do critério de aceitação de: tirar foto|1.3
+25/04/2018|Maria Luiza|<p align="justify">Desenvolvimento da metodologia, resultados e conclusão|1.4
 
 ## Sumário
 
@@ -39,14 +42,14 @@ O documento presente tem a finalidade de apresentar o _product backlog_, as hist
 ## 3. Metodologia
 <p align="justify">Inicialmente, dividimos as funcionalidades do Moscow e First Things First em uma planilha e foi acrescida com algumas funcionalidades encontradas nos Casos de Uso. Dividimos de modo que cada integrante do grupo ficasse com uma quantidade de Critérios de Aceitação para fazer. Para realizar o planejamento da Sprint 1, de forma unânime foram escolhidas funcionalidades mais básicas relacionadas ao Cadastro, Perfil e Login do usuário.  
 
-## 4. [Product Backlog](https://docs.google.com/spreadsheets/d/1f31qNJPuNeQ1N1osiXiRfn-WglLpvDIg_PWIHk4Kfqo/edit?usp=sharing)
-### 4.1. [Cadastro](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Product-Backlog-Cadastro)  
-### 4.2. [Login](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Product-Backlog-Login)   
-### 4.3. [Perfil](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Product-Backlog-Perfil)  
-### 4.4. [Postagem](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Product-Backlog-Postagem)  
-### 4.5. [Direct](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Product-Backlog-Direct)  
-### 4.6. [Explorar](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Product-Backlog-Explorar)  
-### 4.7. [Atividades](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Product-Backlog-Atividades)
+## [4. Product Backlog](https://docs.google.com/spreadsheets/d/1f31qNJPuNeQ1N1osiXiRfn-WglLpvDIg_PWIHk4Kfqo/edit?usp=sharing)
+### [4.1. Cadastro](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Product-Backlog-Cadastro)  
+### [4.2. Login](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Product-Backlog-Login)   
+### [4.3. Perfil](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Product-Backlog-Perfil)  
+### [4.4. Postagem](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Product-Backlog-Postagem)  
+### [4.5. Direct](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Product-Backlog-Direct)  
+### [4.6. Explorar](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Product-Backlog-Explorar)  
+### [4.7. Atividades](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Product-Backlog-Atividades)
 
 ## 5. Resultados
 <p align="justify">Como resultado, obtivemos o planejamento da Sprint 1, com funcionalidades mais básicas relacionadas ao Cadastro, Perfil e Login do usuário na aplicação. Visto que elas são necessárias para que o usuário tenha acesso à aplicação.
