@@ -1,4 +1,4 @@
-![](https://uploaddeimagens.com.br/images/001/388/846/original/stories2.png?1524629752)
+[![](https://uploaddeimagens.com.br/images/001/388/846/original/stories2.png?1524629752)](https://uploaddeimagens.com.br/images/001/388/846/original/stories2.png?1524629752)
 
 ## Postagem
 
