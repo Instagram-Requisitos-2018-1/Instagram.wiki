@@ -6,11 +6,12 @@ Data|Autor(es)|Descrição|Versão
 23/04/2018|Maria Luiza|<p align="justify">Adição de histórias de usuário no Backlog do Produto de Direct, Live, Explorar, Atividade |0.2
 23/04/2018|Kamilla Costa|<p align="justify">Descrição de possibilidade dos tópicos: Visualizar própria atividade e  receber notificação.|0.3
 23/04/2018|Kamilla Costa|<p align="justify">Desenvolvimento dos critérios de aceitação de: realizar login na aplicação, me cadastrar utilizando os dados da minha conta Facebook,realizar login utilizando o Facebook,me cadastrar no aplicativo,alterar o nome de usuário,alterar meu nome no aplicativo,alterar minha biografia(bio),alterar email vinculado a minha conta,alterar meu gênero no aplicativo.|0.4
-23/04/2018|Gabriela Moraes|<p align="justify">Tópicos de Live|0.5
+23/04/2018|Gabriela Moraes|<p align="justify">Desenvolvimento dos critérios de aceitação das histórias de usuário no épico “Live”|0.5
 23/04/2018|Lucas Penido|<p align="justify">Tópico de Postagem(Foto/Vídeo)|0.6
 24/04/2018|Natália Rodrigues|<p align="justify">Adição de histórias de usuário no épico “Stories”|0.7
 24/04/2018|Natália Rodrigues|<p align="justify">Desenvolvimento dos critérios de aceitação das histórias de usuário no épico “Stories”|0.8
 24/04/2018|Maria Luiza|<p align="justify">Desenvolvimento dos critérios de aceitação de: mandar mensagens, mandar fotos pelo Direct, mandar vídeos pelo direct, curtir mensagem, ver se a mensagem foi visualizada, ver se a pessoa está digitando, silenciar notificações, visualizar os participantes de um grupo, bloquear, reportar, criar grupo|0.9
+24/04/2018|Gabriela Moraes|<p align="justify">Desenvolvimento dos critérios de aceitação de: pesquisar usuário e pesquisar hashtag|1.0
 
 ## Sumário
 
@@ -42,13 +43,14 @@ Data|Autor(es)|Descrição|Versão
 ### 4.5. [Direct](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Product-Backlog-Direct)  
 ### 4.6. [Explorar](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Product-Backlog-Explorar)  
 ### 4.7. [Atividades](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Product-Backlog-Atividades)
+### 4.8. [Live](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Product-Backlog-Live)
 
 ## 5. Sprint 1
 ![](https://uploaddeimagens.com.br/images/001/388/864/original/sprint.png?1524630850)
 ### Justificativa
 |**US**|**Pontos**|**Justificativa**|
 |:--:|:--:|:--|
-|US01|5|Para que o usuário tenha acessoa à aplicação é necessário de um cadastro prévio|
+|US01|5|Para que o usuário tenha acesso a à aplicação é necessário de um cadastro prévio|
 |US02|5|Para que tenha a opção de associar com contas do Facebook|
 |US03|3|É necessário de realizar login para terá cesso à aplicação|
 |US04|3|Para conseguir logar na aplicação com contas do Facebook|
