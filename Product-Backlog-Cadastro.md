@@ -1,4 +1,4 @@
-![](https://uploaddeimagens.com.br/images/001/388/841/full/cadastro.png?1524629216)
+[![](https://uploaddeimagens.com.br/images/001/388/841/full/cadastro.png?1524629216)](https://uploaddeimagens.com.br/images/001/388/841/full/cadastro.png?1524629216)
 ## Cadastro
 - [US01 - Me cadastrar no aplicativo](#us01---me-cadastrar-no-aplicativo)
 - [US02 - Me cadastrar utilizando os dados da minha conta Facebook](#us02---me-cadastrar-utilizando-os-dados-da-minha-conta-facebook)
