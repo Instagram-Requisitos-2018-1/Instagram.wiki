@@ -2,8 +2,7 @@
 
 ## Postagem
 
-## Foto/Vídeo  
-
+#### Foto/Vídeo  
 - [US14 - Tirar foto/vídeo](#us14---tirar-fotovídeo)
 - [US15 - Adicionar filtro a minhas fotos e vídeos](#us15---adicionar-filtro-a-minhas-fotos-e-vídeos)
 - [US16 - Postar fotos/Vídeos](#us16---postar-fotosvídeos)
@@ -15,6 +14,39 @@
 - [US22 - Marcar usuário em minhas fotos](#us22---marcar-usuário-em-minhas-fotos)
 - [US23 - Desativar os comentários em minhas postagens](#us23---desativar-os-comentários-em-minhas-postagens)
 - [US24 - Compartilhar minha postagem em outras redes sociais](#us24---compartilhar-minha-postagem-em-outras-redes-sociais)
+#### Stories
+- [US25 - Selecionar foto/vídeo da galeria](#us25---selecionar-fotovídeo-da-galeria)
+- [US26 - Tirar foto/vídeo](#us26---tirar-fotovídeo)
+- [US27 - Adicionar adesivos ao stories](#us27---adicionar-adesivos-ao-stories)
+- [US28 - Adicionar textos ao stories](#us28---adicionar-textos-ao-stories)
+- [US29 - Adicionar efeitos a meus stories](#us29---adicionar-efeitos-a-meus-stories)
+- [US30 - Salvar foto/vídeo do stories na galeria](#us30---salvar-fotovídeo-do-stories-na-galeria)
+- [US31 - Publicar stories](#us31---publicar-stories)
+- [US32 - Enviar stories](#us32---enviar-stories)
+- [US33 - Visualizar stories publicado](#us33---visualizar-stories-publicado)
+- [US34 - Ver quem visualizou stories publicado](#us34---ver-quem-visualizou-stories-publicado)
+- [US35 - Destacar stories publicado](#us35---destacar-stories-publicado)
+- [US36 - Compartilhar stories publicado como publicação](#us36---compartilhar-stories-publicado-como-publicação)
+- [US37 - Enviar stories publicado](#us37---enviar-stories-publicado)
+- [US38 - Excluir stories publicado](#us38---excluir-stories-publicado)
+- [US39 - Visualizar stories de outros usuários](#us39---visualizar-stories-de-outros-usuários)
+- [US40 - Compartilhar stories](#us40---compartilhar-stories)
+- [US41 - Responder stories](#us41---responder-stories)
+- [US42 - Denunciar stories](#us42---denunciar-stories)
+- [US43 - Visualizar arquivo de stories](#us43---visualizar-arquivo-de-stories)
+- [US44 - Permitir respostas a outros usuários](#us44---permitir-respostas-a-outros-usuários) 
+- [US45 - Ocultar stories para outros usuários](#us45---ocultar-stories-para-outros-usuários)
+#### Live
+- [US46 - Permitir visualização dentro de 24 horas](#us46---permitir-visualização-dentro-de-24-horas)
+- [US47 - Realizar transmissão ao vivo](#us47---realizar-transmissão-ao-vivo)
+- [US48 - Comentar lives](#us48---comentar-lives)
+- [US49 - Reagir](#us49---reagir)
+- [US50 - Notificar seguidores](#us50---notificar-seguidores)
+- [US51 - Fazer transmissão compartilhada com mais usuários](#us51---fazer-transmissao-compartilhada-com-mais-usuários)
+- [US52 - Mostrar quem está assistindo a live](#us52---mostrar-quem-está-assistindo-a-live)
+- [US53 - Mostrar total de pessoas que estão assistindo](#us53---mostrar-total-de-pessoas-que-estão-assistindo)
+
+## Foto/Vídeo  
 
 ### US14 - Tirar foto/vídeo
 * [ ] Deve haver uma aba de foto e uma aba de vídeo na página de postagem de foto/vídeo
@@ -96,28 +128,6 @@
 * [ ] A publicação deve ser compartilhada nas redes sociais escolhidas após o usuário finalizar a sua publicação.
 
 ## Stories
-
-- [US25 - Selecionar foto/vídeo da galeria](#us25---selecionar-fotovídeo-da-galeria)
-- [US26 - Tirar foto/vídeo](#us26---tirar-fotovídeo)
-- [US27 - Adicionar adesivos ao stories](#us27---adicionar-adesivos-ao-stories)
-- [US28 - Adicionar textos ao stories](#us28---adicionar-textos-ao-stories)
-- [US29 - Adicionar efeitos a meus stories](#us29---adicionar-efeitos-a-meus-stories)
-- [US30 - Salvar foto/vídeo do stories na galeria](#us30---salvar-fotovídeo-do-stories-na-galeria)
-- [US31 - Publicar stories](#us31---publicar-stories)
-- [US32 - Enviar stories](#us32---enviar-stories)
-- [US33 - Visualizar stories publicado](#us33---visualizar-stories-publicado)
-- [US34 - Ver quem visualizou stories publicado](#us34---ver-quem-visualizou-stories-publicado)
-- [US35 - Destacar stories publicado](#us35---destacar-stories-publicado)
-- [US36 - Compartilhar stories publicado como publicação](#us36---compartilhar-stories-publicado-como-publicação)
-- [US37 - Enviar stories publicado](#us37---enviar-stories-publicado)
-- [US38 - Excluir stories publicado](#us38---excluir-stories-publicado)
-- [US39 - Visualizar stories de outros usuários](#us39---visualizar-stories-de-outros-usuários)
-- [US40 - Compartilhar stories](#us40---compartilhar-stories)
-- [US41 - Responder stories](#us41---responder-stories)
-- [US42 - Denunciar stories](#us42---denunciar-stories)
-- [US43 - Visualizar arquivo de stories](#us43---visualizar-arquivo-de-stories)
-- [US44 - Permitir respostas a outros usuários](#us44---permitir-respostas-a-outros-usuários) 
-- [US45 - Ocultar stories para outros usuários](#us45---ocultar-stories-para-outros-usuários)
 
 ### US25 - Selecionar foto/vídeo da galeria
 * [ ] O usuário deve clicar em um ícone de galeria para ser redirecionado para a página de seleção
@@ -256,3 +266,46 @@
 * [ ] O usuário deve clicar em “Ocultar a história de” para ocultar stories para outros usuários
 * [ ] O usuário deve selecionar usuários de quem ele deseja ocultar stories
 * [ ] Usuários selecionados não poderão visualizar os stories do usuário
+
+## Live
+
+### US46 - Permitir visualização dentro de 24 horas
+* [ ] A funcionalidade deve exibir na parte superior do feed a foto do perfil com um círculo colorido e a palavra “Live” ou com o símbolo de play;
+* [ ] A funcionalidade deve exibir na parte superior do feed apenas por 24 horas.
+
+### US47 - Realizar transmissão ao vivo
+* [ ] A funcionalidade deve exibir a opção “Ao vivo” ao deslizar para esquerda no feed ou clicar no ícone da câmera;
+* [ ] A funcionalidade deve exibir o botão de “Iniciar vídeo ao vivo”;
+* [ ] A funcionalidade deve exibir um ícone para trocar entre a câmera frontal e traseira;
+* [ ] A funcionalidade deve exibir um ícone para aplicar efeitos.
+
+
+### US48 - Comentar lives
+* [ ] Deve ser exibido uma caixa de texto para o Usuário escrever o comentário;
+* [ ] Deve ser exibido sugestões de emojis para o Usuário;
+* [ ] Deve ser exibido o texto “Comentar” na barra de texto para orientar o usuário;
+* [ ] Ao clicar na caixa de texto deve ser exibido o teclado e o botão “Post”;
+* [ ] Deve ser exibido o nome do usuário e o comentário para todos os usuários que estão assistindo.
+
+### US49 - Reagir
+* [ ] Deve ser exibido um ícone de coração no canto direito;
+* [ ] Deve ser exibido uma animação de corações subindo no canto direito ao clicar no coração.
+
+### US50 - Notificar seguidores
+* [ ] Deve ser enviada a alguns seguidores uma notificação de início de live;
+* [ ] Ao iniciar uma live deve ser exibido um aviso de que alguns seguidores serão notificados do início da transmissão.
+
+### US51 - Fazer transmissão compartilhada com mais usuários
+* [ ] Deve exibir um ícone com dois emojis;
+* [ ] Deve exibir uma lista de usuários que estão assistindo a live;
+* [ ] Usuário deve poder selecionar um usuário da lista para convidar;
+* [ ] Usuário deve poder aceitar ou recusar o convite para participar da transmissão;
+* [ ] A tela deve ser dividida entre os dois participantes;
+* [ ] Deve ser exibido um ícone de “X” para remover o participante da live compartilhada.
+
+### US52 - Mostrar quem está assistindo a live
+* [ ] Identificar na sessão dos comentários o usuário que começou a assistir a live por meio do texto com o nome do usuário e a mensagem “começou a assistir”.
+
+
+### US53 - Mostrar total de pessoas que estão assistindo
+* [ ] Deve ser mostrado no canto superior direito o total de pessoas que estão assistindo a live.
