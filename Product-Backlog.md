@@ -19,14 +19,14 @@ Data|Autor(es)|Descrição|Versão
 2. [Objetivos](#2-objetivos)  
 3. [Metodologia](#3-metodologia)  
 4. [Product Backlog](#4-product-backlog)  
-4.1. [Cadastro](#41-cadastro)  
-4.2. [Login](#42-login)  
-4.3. [Perfil](#43-perfil)  
-4.4. [Postagem](#44-postagem)  
-4.5. [Direct](#45-direct)  
-4.6. [Explorar](#46-explorar)  
-4.7. [Atividade](#47-atividade) 
-5. [Critérios de Aceitação](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Critérios-de-Aceitação) 
+5. [Critérios de Aceitação](#5-critérios-de-aceitação)<br>
+5.1. [Cadastro](#51-cadastro)  
+5.2. [Login](#52-login)  
+5.3. [Perfil](#53-perfil)  
+5.4. [Postagem](#54-postagem)  
+5.5. [Direct](#55-direct)  
+5.6. [Explorar](#56-explorar)  
+5.7. [Atividade](#57-atividade) 
 5. [Resultados](#5-resultados)  
 6. [Conclusão](#6-conclusão)
 
@@ -42,14 +42,16 @@ Data|Autor(es)|Descrição|Versão
 
 ## 4. Product Backlog
 
-### 4.1. [Cadastro]()
-### 4.2. [Login]()
-### 4.3. [Perfil]()
-### 4.4. [Postagem]()
-### 4.5. [Direct]()
-### 4.6. [Explorar]()
-### 4.7. [Atividade]()
 
-## 5. Resultados
+## 5. Critérios de Aceitação
+### 5.1. [Cadastro]()
+### 5.2. [Login]()
+### 5.3. [Perfil]()
+### 5.4. [Postagem]()
+### 5.5. [Direct]()
+### 5.6. [Explorar]()
+### 5.7. [Atividade]()
 
-## 6. Conclusão
+## 6. Resultados
+
+## 7. Conclusão
