@@ -49,7 +49,7 @@ O documento presente tem a finalidade de apresentar o _product backlog_, as hist
 ### 4.7. [Atividades](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Product-Backlog-Atividades)
 ### 4.8. [Live](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Product-Backlog-Live)
 
-## 5. Resultado
+## 5. Resultados
 <p align="justify">Como resultado, obtivemos o planejamento da Sprint 1, com funcionalidades mais básicas relacionadas ao Cadastro, Perfil e Login do usuário na aplicação. Visto que elas são necessárias para que o usuário tenha acesso à aplicação.
 
 
