@@ -12,6 +12,7 @@ Data|Autor(es)|Descrição|Versão
 24/04/2018|Natália Rodrigues|<p align="justify">Desenvolvimento dos critérios de aceitação das histórias de usuário no épico “Stories”|0.8
 24/04/2018|Maria Luiza|<p align="justify">Desenvolvimento dos critérios de aceitação de: mandar mensagens, mandar fotos pelo Direct, mandar vídeos pelo direct, curtir mensagem, ver se a mensagem foi visualizada, ver se a pessoa está digitando, silenciar notificações, visualizar os participantes de um grupo, bloquear, reportar, criar grupo|0.9
 24/04/2018|Gabriela Moraes|<p align="justify">Desenvolvimento dos critérios de aceitação de: pesquisar usuário e pesquisar hashtag|1.0
+25/04/2018|Maria Luiza|<p align="justify">Desenvolvimento da metodologia, resultados e conclusão|1.1
 
 ## Sumário
 
@@ -37,7 +38,7 @@ O documento presente tem a finalidade de apresentar o _product backlog_, as hist
 <p align="justify">O objetivo pretendido com a produção deste artefato é aplicar modelagem de requisitos, identificando histórias de usuário que sejam capazes de representar características ou comportamentos do software estudado. 
 
 ## 3. Metodologia
-<p align="justify">Inicialmente, dividimos as funcionalidades do [Moscow](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/MoSCoW) e [First Things First](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/First-Things-First) em uma planilha e foi acrescida com algumas funcionalidades encontradas nos [Casos de Uso](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso). Dividimos de modo que cada integrante do grupo ficasse com uma quantidade de Critérios de Aceitação para fazer. Para realizar o planejamento da Sprint 1, de forma unânime foram escolhidas funcionalidades mais básicas relacionadas ao Cadastro, Perfil e Login do usuário.  
+<p align="justify">Inicialmente, dividimos as funcionalidades do Moscow e First Things First em uma planilha e foi acrescida com algumas funcionalidades encontradas nos Casos de Uso. Dividimos de modo que cada integrante do grupo ficasse com uma quantidade de Critérios de Aceitação para fazer. Para realizar o planejamento da Sprint 1, de forma unânime foram escolhidas funcionalidades mais básicas relacionadas ao Cadastro, Perfil e Login do usuário.  
 
 ## 4. [Product Backlog](https://docs.google.com/spreadsheets/d/1f31qNJPuNeQ1N1osiXiRfn-WglLpvDIg_PWIHk4Kfqo/edit?usp=sharing)
 ### 4.1. [Cadastro](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Product-Backlog-Cadastro)  
@@ -70,3 +71,4 @@ O documento presente tem a finalidade de apresentar o _product backlog_, as hist
 |US13|2|Alterar perfil (CRUD de perfil)|
 
 ## 6. Conclusão
+<p align="justify">Obtivemos 80 Histórias de Usuário com seus respectivos critérios de aceitação e  o planejamento da Sprint 1.
