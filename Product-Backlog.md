@@ -22,9 +22,8 @@ Data|Autor(es)|Descrição|Versão
 2. [Objetivos](#2-objetivos)  
 3. [Metodologia](#3-metodologia)  
 4. [Product Backlog](#4-product-backlog)  
-5. [Backlog da Sprint 1](#5-Sprint-1)
-6. [Resultados](#6-resultados)  
-7. [Conclusão](#7-conclusão)
+5. [Resultados](#5-resultados)  
+6. [Conclusão](#6-conclusão)
 
 ## 1. Introdução
 
