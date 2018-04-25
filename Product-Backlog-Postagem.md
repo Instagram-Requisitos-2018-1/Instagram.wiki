@@ -111,23 +111,139 @@
 - [US45 - Ocultar stories para outros usuários](#us45---ocultar-stories-para-outros-usuários)
 
 ### US25 - Selecionar foto/vídeo da galeria
+* [ ] O usuário deve clicar em um ícone de galeria para ser redirecionado para a página de seleção
+* [ ] O usuário deve ter a opção de selecionar a pasta da galeria na qual ele deseja procurar a foto/vídeo a ser publicado
+* [ ] O usuário deve clicar na foto/vídeo para selecioná-lo
+* [ ] Depois de selecionar a foto/vídeo, a mesma deve ficar disponível na página de stories
+
 ### US26 - Tirar foto/vídeo
+* [ ] O usuário deve ter um botão na página de stories para tirar foto ou gravar vídeo
+* [ ] O usuário deve clicar no botão para tirar uma foto
+* [ ] O usuário deve pressionar e segurar o botão para gravar vídeo
+* [ ] Depois de tirada a foto ou gravado o vídeo, usuário deve ter mídia disponívle na página de stories
+
 ### US27 - Adicionar adesivos ao stories
+* [ ] O usuário deve clicar em um ícone de adesivos para adicionar itens à foto/vídeo
+* [ ] O usuário deve ter a opção de adicionar um adesivo à foto/vídeo
+* [ ] O usuário deve ter opção de adicionar uma localização à foto/vídeo
+* [ ] O usuário deve ter opção de adicionar uma enquete à foto/vídeo
+* [ ] O usuário deve ter opção de adicionar uma gif à foto/vídeo
+* [ ] O usuário deve ter opção de adicionar uma hashtag à foto/vídeo
+* [ ] O usuário deve ter opção de adicionar uma data à foto/vídeo
+* [ ] O usuário deve ter opção de adicionar uma temperatura à foto/vídeo
+* [ ] O usuário deve ter opção de adicionar uma foto à foto/vídeo
+* [ ] O usuário deve selecionar item para adicioná-lo à foto/vídeo
+* [ ] O usuário deve clicar e segura no item para movê-lo ou redimensioná-lo
+* [ ] O usuário deve arrastar item até a lixeira para excluí-lo da foto/vídeo
+
 ### US28 - Adicionar textos ao stories
+* [ ] O usuário deve clicar na foto/víde disponível na página de stories para adicionar um texto
+* [ ] O usuário deve poder escrever o que ele pretende adicionar
+* [ ] O usuário deve ter a opção de mudar estilo da fonte do texto
+* [ ] O usuário deve ter a opção de mudar tamanho do texto
+* [ ] O usuário deve ter a opção de mudar a cor do texto
+* [ ] O usuário deve ter a opção de mudar a cor de fundo do texto
+* [ ] O usuário deve poder mover e redimensionar texto clicando e segurando o mesmo
+* [ ] O usuário deve poder excluir texto arrastando-o até a lixeira
+
 ### US29 - Adicionar efeitos a meus stories
+* [ ] O usuário deve ter várias opções de efeitos para a foto/vídeo
+* [ ] O usuário deve deslizar para o lado para mudar o efeito da foto
+
 ### US30 - Salvar foto/vídeo do stories na galeria
+* [ ] O usuário deve clicar em um botão no canto da página para salvar foto/vídeo
+* [ ] Foto/Vídeo deve ficar disponível na galeria do usuário, em uma pasta específica
+
 ### US31 - Publicar stories
+* [ ] O usuário deve ir para a página de stories para publicar um stories
+* [ ] Com a foto/vídeo disponível na página, o usuário deve clicar no ícone de “Sua História” para publicar foto/vídeo
+
 ### US32 - Enviar stories
+* [ ] O usuário deve ir para a página de stories para enviar um stories
+* [ ] Com a foto/vídeo disponível na página, o usuário deve clicar em “Enviar para” para enviar o stories a um usuário
+* [ ] O usuário deve poder selecionar para quem ele deseja enviar o stories
+* [ ] O usuário deve clicar em “Concluir envio” para, então, enviar stories
+
 ### US33 - Visualizar stories publicado
+* [ ] Deve haver um ícone de história na página inicial
+* [ ] Deve haver um ícone de história no perfil do usuário
+* [ ] O usuário deve clicar no ícone de história, na página inicial ou no seu perfil, para poder visualizar sua história
+* [ ] O usuário deve poder navegar entre os stories publicados
+* [ ] O usuário deve poder clicar na parte esquerda da página para voltar para stories anterior
+* [ ] O usuário deve poder clicar na parte direita da tela para avançar para o stories seguinte
+
 ### US34 - Ver quem visualizou stories publicado
+* [ ] O usuário deve clicar em “Visualizado por…” para ver quem visualizou seu stories
+* [ ] O usuário deve poder ver todos os usuário que visualizaram o stories
+
 ### US35 - Destacar stories publicado
+* [ ] O usuário deve clicar em “Destacar” para destacar stories
+* [ ] O usuário deve poder criar um novo destaque
+* [ ] O usuário deve poder nomear o novo destaque
+* [ ] O usuário deve selecionar um destaque para inserir o stories
+* [ ] O stories deve ficar disponível no perfil do usuário, dentro do destaque que ele selecionou
+
 ### US36 - Compartilhar stories publicado como publicação
+* [ ] O usuário deve clicar em um botão de opções no canto da tela
+* [ ] O usuário deve selecionar a opção “Compartilhar como publicação” para compartilhar stories como publicação no seu perfil
+
 ### US37 - Enviar stories publicado
+* [ ] O usuário deve clicar em um botão de opções no canto da tela
+* [ ] O usuário deve selecionar a opção “Enviar para…” para enviar stories publicado a outros usuários
+* [ ] O usuário deve selecionar usuários para quem stories será enviado
+* [ ] O usuário deve poder pesquisar usuários para quem ele deseja enviar stories
+* [ ] O usuário deve clicar em um botão para concluir envio
+
 ### US38 - Excluir stories publicado
+* [ ] O usuário deve clicar em um botão de opções no canto da tela
+* [ ] O usuário deve selecionar opção “Excluir” para excluir stories
+* [ ] Deve aparecer uma caixa de confirmação perguntando se usuário deseja mesmo excluir o stories
+* [ ] O usuário deve ter a opção de cancelar exclusão
+* [ ] O usuário deve confirmar a exclusão para excluir stories
+
 ### US39 - Visualizar stories de outros usuários
+* [ ] O usuário deve clicar no ícone de stories de outros usuários para poder visualizar sua história
+* [ ] O usuário deve poder navegar entre os stories publicados
+* [ ] O usuário deve poder clicar no canto esquerdo da página para voltar para stories anterior
+* [ ] O usuário deve poder clicar no canto direito da página para avançar para stories seguinte
+
 ### US40 - Compartilhar stories
+* [ ] O usuário deve clicar no ícone de compartilhar, na página de visualização de stories, para compartilhar um stories com outros usuários
+* [ ] O usuário deve selecionar com quem o stories será compartilhado
+* [ ] O usuário deve poder pesquisar usuários com quem ele deseja compartilhar stories
+* [ ] O usuário deve clicar em um botão para concluir envio
+* [ ] O stories deve ser enviado como mensagem pelo direct dos usuários selecionados
+
 ### US41 - Responder stories
+* [ ] O usuário deve clicar em “Escrever uma mensagem...”, na página de visualização de stories, para responder stories
+* [ ] O usuário deve escrever uma mensagem
+* [ ] O usuário deve clicar em “Enviar” para enviar mensagem como resposta
+* [ ] A mensagem de resposta deve ser enviada no direct do usuário que publicou o stories
+
 ### US42 - Denunciar stories
+* [ ] O usuário deve clicar em botão de opções no canto da página
+* [ ] O usuário deve selecionar a opção “Denunciar…” para denunciar um stories
+* [ ] O usuário deve selecionar o motivo da denúncia
+* [ ] Deve haver a opção “É spam”
+* [ ] Deve haver a opção “É imprópria”
+
 ### US43 - Visualizar arquivo de stories
+
+* [ ] O usuário deve clicar no botão (relógio) na parte superior da página do perfil do usuário
+* [ ] O usuário deve ser redirecionado para a página de arquivo
+* [ ] Deve haver a opção “Arquivo de Histórias” para o usuário visualizar seu arquivo de histórias
+* [ ] Quando selecionada a opção de arquivo de histórias, todas os stories publicados pelo usuário devem ser visíveis para ele
+* [ ] O usuário deve poder selecionar um stories do arquivo para visualizar e ter todas as opções da página de visualização de stories publicado
+
 ### US44 - Permitir respostas a outros usuários
+* [ ] O usuário deve entrar na página de configurações de stories
+* [ ] Deve haver um campo para seleção das opções de resposta, com as opções: “Seus seguidores”, “Seguidores que você também segue” e “Desativado”
+* [ ] Se o usuário selecionar a opção “Seus seguidores”, apenas os seguidores do usuário poderão responder a seus stories, independentemente se o usuário os segue de volta ou não
+* [ ] Se o usuário selecionar a opção “Seguidores que você também segue”, apenas os seguidores do usuário que são seguidos de volta por ele poderão responder a seus stories
+* [ ] Se o usuário selecionar a opção “Desativado”, ninguém poderá responder aos stories do usuário
+
 ### US45 - Ocultar stories para outros usuários
+* [ ] O usuário deve entrar na página de configuração de stories
+* [ ] O usuário deve clicar em “Ocultar a história de” para ocultar stories para outros usuários
+* [ ] O usuário deve selecionar usuários de quem ele deseja ocultar stories
+* [ ] Usuários selecionados não poderão visualizar os stories do usuário
