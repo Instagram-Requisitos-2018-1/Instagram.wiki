@@ -1,24 +1,24 @@
 ## Cadastro
 
-- [US01 - ](#)
-- [US02 - ](#)
+- [US01 - Me cadastrar no aplicativo](#us01---me-cadastrar-no-aplicativo)
+- [US02 - Me cadastrar utilizando os dados da minha conta Facebook](#us02---me-cadastrar-utilizando-os-dados-da-minha-conta-facebook)
 
 ## Login
 
-- [US03 - ](#)
-- [US04 - ](#)
+- [US03 - Realizar login na aplicação](#us03---realizar-login-na-aplicação)
+- [US04 - Realizar login utilizando o Facebook](#us04---realizar-login-utilizando-o-facebook)
 
 ## Perfil
 
-- [US05 - ](#)
-- [US06 - ](#)
-- [US07 - ](#)
-- [US08 - ](#)
-- [US09 - ](#)
-- [US10 - ](#)
-- [US11 - ](#)
-- [US12 - ](#)
-- [US13 - ](#)
+- [US05 - Alterar meu nome no aplicativo](#us05---alterar-meu-nome-no-aplicativo)
+- [US06 - Alterar o nome de usuário](#us06---alterar-o-nome-de-usuário)
+- [US07 - Mudar tipo de Perfil](#us07---mudar-tipo-de-Perfil)
+- [US08 - Adicionar uma foto ao meu perfil](#us08---adicionar-uma-foto-ao-meu-perfil)
+- [US09 - Visualizar Perfil](#us09---visualizar-perfil)
+- [US10 - Alterar o endereço do meu site](#us10---alterar-o-endereço-do-meu-site)
+- [US11 - Alterar minha biografia (bio)](#us11---alterar-minha-biografia-(bio))
+- [US12 - Alterar email vinculado a minha conta](#us12---alterar-email-vinculado-a-minha-conta)
+- [US13 - Alterar meu gênero no aplicativo](#us13---alterar-meu-gênero-no-aplicativo)
 
 ## Postagem
 
@@ -124,7 +124,7 @@
 * [ ] A funcionalidade deve exibir um botão para confirmação.
 * [ ] A funcionalidade deve exibir uma mensagem de erro, caso haja alguma discrepância com o padrão esperado.
 
-### US13 - alterar meu gênero no aplicativo
+### US13 - Alterar meu gênero no aplicativo
 * [ ] A funcionalidade deve exibir uma campo para alteração de gênero.
 * [ ] A funcionalidade deve exibir as opções: Não especificado, Masculino e Feminino.
 * [ ] A funcionalidade deve atualizar o gênero na base de dados da aplicação.
