@@ -25,7 +25,8 @@ Data|Autor(es)|Descrição|Versão
 4.4. [Postagem](#44-postagem)  
 4.5. [Direct](#45-direct)  
 4.6. [Explorar](#46-explorar)  
-4.7. [Atividade](#47-atividade)  
+4.7. [Atividade](#47-atividade) 
+5. [Critérios de Aceitação](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Critérios-de-Aceitação) 
 5. [Resultados](#5-resultados)  
 6. [Conclusão](#6-conclusão)
 
