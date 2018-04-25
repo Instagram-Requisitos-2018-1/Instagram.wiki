@@ -34,7 +34,7 @@ Data|Autor(es)|Descrição|Versão
 
 ## 3. Metodologia
 
-## 4. <a href="https://docs.google.com/spreadsheets/d/1f31qNJPuNeQ1N1osiXiRfn-WglLpvDIg_PWIHk4Kfqo/edit?usp=sharing" target="_blank">Product Backlog</a>
+## 4. [Product Backlog](https://docs.google.com/spreadsheets/d/1f31qNJPuNeQ1N1osiXiRfn-WglLpvDIg_PWIHk4Kfqo/edit?usp=sharing)
 ### 4.1. [Cadastro](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Product-Backlog-Cadastro)  
 ### 4.2. [Login](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Product-Backlog-Login)   
 ### 4.3. [Perfil](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Product-Backlog-Perfil)  
