@@ -35,6 +35,20 @@
 - [US23 - Desativar os comentários em minhas postagens](#us23---desativar-os-comentários-em-minhas-postagens)
 - [US24 - Compartilhar minha postagem em outras redes sociais](#us24---compartilhar-minha-postagem-em-outras-redes-sociais)
 
+## Direct
+
+- [US54 - Mandar mensagens](#mandar-mensagens)
+- [US55 - Mandar fotos(camêra/galeria) pelo direct](#)
+- [US56 - Mandar vídeos (camêra/galeria) pelo direct](#)
+- [US57 - Curtir mensagem](#curtir-mensagem)
+- [US58 - Ver se a mensagem foi visualizada](#ver-se-a-mensagem-foi-visualizada)
+- [US59 - Ver se a pessoa está digitando](#)
+- [US60 - Silenciar notificações](#)
+- [US61 - Visualizar os participantes da conversa](#)
+- [US62 - Bloquear usuário](#)
+- [US63 - Reportar](#)
+- [US64 - Criar grupos](#)
+
 ## Explorar
 
 - [US70 - Pesquisar usuário](#us70---pesquisar-usuário)
@@ -217,23 +231,6 @@
 * [ ] O usuário pode selecionar em quais redes sociais a publicação deve ser compartilhada.  
 * [ ] Caso o usuário selecione uma rede social onde ele não se conectou anteriormente, deve abrir uma tela onde seja possível realizar o login na rede social selecionada.  
 * [ ] A publicação deve ser compartilhada nas redes sociais escolhidas após o usuário finalizar a sua publicação.  
-
-## Direct
-
-- [US54 - Mandar mensagens](#mandar-mensagens)
-- [US55 - Mandar fotos(camêra/galeria) pelo direct](#)
-- [US56 - Mandar vídeos (camêra/galeria) pelo direct](#)
-- [US57 - Curtir mensagem](#curtir-mensagem)
-- [US58 - Ver se a mensagem foi visualizada](#ver-se-a-mensagem-foi-visualizada)
-- [US59 - Ver se a pessoa está digitando](#)
-- [US60 - Silenciar notificações](#)
-- [US61 - Visualizar os participantes da conversa](#)
-- [US62 - Bloquear usuário](#)
-- [US63 - Reportar](#)
-- [US64 - Criar grupos](#)
-
-
-
 
 ### US54 - Mandar mensagens
 * [ ]  Deve haver uma caixa de mensagem para que o usuário possa escrever
