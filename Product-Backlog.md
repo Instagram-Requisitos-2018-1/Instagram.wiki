@@ -67,4 +67,4 @@ O documento presente tem a finalidade de apresentar o _product backlog_, as hist
 
 ## 6. Resultados
 
-## Conclusão
+## 7. Conclusão
