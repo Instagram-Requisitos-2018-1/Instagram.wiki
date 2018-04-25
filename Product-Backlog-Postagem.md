@@ -4,7 +4,7 @@
 
 ## Foto/Vídeo  
 
-- [US14 - Tirar foto/vídeo](us14---tirar-fotovídeo)
+- [US14 - Tirar foto/vídeo](#us14---tirar-fotovídeo)
 - [US15 - Adicionar filtro a minhas fotos e vídeos](#us15---adicionar-filtro-a-minhas-fotos-e-vídeos)
 - [US16 - Postar fotos/Vídeos](#us16---postar-fotosvídeos)
 - [US17 - Editar minhas fotos](#us17---editar-minhas-fotos)
