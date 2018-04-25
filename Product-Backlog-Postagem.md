@@ -88,7 +88,7 @@
 
 ## Stories
 
-- [US25 - Selecionar foto/vídeo da galeria](#us25-selecionar-fotovídeo-da-galeria)
+- [US25 - Selecionar foto/vídeo da galeria](#us25---selecionar-fotovídeo-da-galeria)
 - [US26 - Tirar foto/vídeo](#us26-tirar-fotovídeo)
 - [US27 - Adicionar adesivos ao stories](#us27-adicionar-adesivos-ao-stories)
 - [US28 - Adicionar textos ao stories](#us28-adicionar-textos-ao-stories)
