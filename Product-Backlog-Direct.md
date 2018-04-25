@@ -2,8 +2,8 @@
 
 ## Direct
 
-- [US54 - Mandar mensagens](#mandar-mensagens)
-- [US55 - Mandar fotos(camêra/galeria) pelo direct](#)
+- [US54 - Mandar mensagens](#us54---mandar-mensagens)
+- [US55 - Mandar fotos(camêra/galeria) pelo direct](#us55---mandar-fotos-(cameragaleria)-pelo-direct)
 - [US56 - Mandar vídeos (camêra/galeria) pelo direct](#)
 - [US57 - Curtir mensagem](#curtir-mensagem)
 - [US58 - Ver se a mensagem foi visualizada](#ver-se-a-mensagem-foi-visualizada)
