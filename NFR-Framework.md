@@ -30,7 +30,7 @@ O documento presente tem a finalidade de apresentar o _NFR Framework_, dividido 
 ## 3. Metodologia
 Inicialmente, foi feita uma análise da documentação de [Central de Ajuda](https://help.instagram.com) para analisar os suportes e políticas de privacidade garantida pelo aplicativo. Com isso, foi dividido em metas, operacionalização e propagação por metas, a fim de construir os diagramas.  
 
-## 4. NFR
+## 4. [NFR](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/NFR-Framework)
 
 ## 5. Resultados
 <p align="justify">
