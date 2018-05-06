@@ -3,6 +3,7 @@
 Data|Autor(es)|Descrição|Versão
 -|-|-|-
 03/05/2018|Maria Luiza|<p align="justify">Planilha de Requisitos não funcionais|0.1
+06/05/2018|Maria Luiza|<p align="justify">Escrita do propósito, objetivos e metodologia|0.2
 
 ## Sumário
 
