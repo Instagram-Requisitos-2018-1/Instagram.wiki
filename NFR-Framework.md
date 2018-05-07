@@ -49,7 +49,7 @@ Inicialmente, foi feita uma análise da documentação de [Central de Ajuda](htt
 
 ### 4.5. Performance
 
-![](https://uploaddeimagens.com.br/imagens/performance-png-1263a5cc-822b-4181-bcdc-f07a90950a09)
+![](https://uploaddeimagens.com.br/images/001/406/032/original/performance.png?1525696534)
 ## 5. Resultados
 <p align="justify">
 
