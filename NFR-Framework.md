@@ -5,6 +5,7 @@ Data|Autor(es)|Descrição|Versão
 03/05/2018|Maria Luiza|<p align="justify">Planilha de Requisitos não funcionais|0.1
 06/05/2018|Maria Luiza|<p align="justify">Escrita do propósito, objetivos e metodologia|0.2
 06/05/2018|Gabriela Moraes|<p align="justify">NFR de Performance|0.3
+07/05/2018|Andrew Lucas| Escrita do escopo, resultados, conclusão e inserção das imagens dos modelos|1.0
 
 
 ## Sumário
@@ -57,6 +58,7 @@ Inicialmente, foi feita uma análise da documentação de [Central de Ajuda](htt
 [![](https://uploaddeimagens.com.br/images/001/406/032/original/performance.png?1525696534)](https://uploaddeimagens.com.br/images/001/406/032/original/performance.png?1525696534)
 ## 5. Resultados
 <p align="justify">
+
 
 ## 6. Conclusão
 <p align="justify">
