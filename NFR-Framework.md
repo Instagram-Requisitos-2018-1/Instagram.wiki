@@ -40,19 +40,15 @@ Inicialmente, foi feita uma análise da documentação de [Central de Ajuda](htt
 ## 4. NFR
 
 ### 4.1. Geral
- 
 
 ### 4.2. Controle de usuário
 
-
 ### 4.3. Segurança
-
 
 ### 4.4. Usabilidade
 
-
 ### 4.5. Performance
-
+[![](https://uploaddeimagens.com.br/imagens/performance-png-d0dd7a84-1406-4503-a330-422d06796be4)](https://uploaddeimagens.com.br/imagens/performance-png-d0dd7a84-1406-4503-a330-422d06796be4)
 
 ## 5. Resultados
 <p align="justify">
