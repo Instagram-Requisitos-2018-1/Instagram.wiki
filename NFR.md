@@ -3,6 +3,8 @@
 Data|Autor(es)|Descrição|Versão
 -|-|-|-
 |||
+|||
+06/05/2018|Gabriela Moraes||
 
 ## Sumário
 1. [Introdução](#1-introdução)  
