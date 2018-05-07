@@ -17,7 +17,7 @@ Data|Autor(es)|Descrição|Versão
 4. [NFR](#4-nfr)  
 4.1. [Geral](#41-geral)
 4.2. [Controle de usuário](#42-controle-de-usuário)
-4.3. [Segurança](#43-segurança)
+4.3. [Segurança](#43-segurança)  
 4.4. [Usabilidade](#44-usabilidade)
 4.5. [Performance](#45-performance)
 5. [Resultados](#5-resultados)  
@@ -37,13 +37,22 @@ O documento presente tem a finalidade de apresentar o _NFR Framework_, dividido 
 ## 3. Metodologia
 Inicialmente, foi feita uma análise da documentação de [Central de Ajuda](https://help.instagram.com) para analisar os suportes e políticas de privacidade garantida pelo aplicativo. Com isso, foi dividido em metas, operacionalização e propagação por metas, a fim de construir os diagramas.  
 
-## 4. NFR
+## 4. [NFR](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/NFR)
 
-### 4.1. Geral 
+### 4.1. Geral
+ 
+
 ### 4.2. Controle de usuário
+
+
 ### 4.3. Segurança
+
+
 ### 4.4. Usabilidade
-### 4.5. Perfomance
+
+
+### 4.5. Performance
+
 
 ## 5. Resultados
 <p align="justify">
