@@ -46,7 +46,7 @@ Inicialmente, foi feita uma análise da documentação de [Central de Ajuda](htt
 ## 4. NFR
 
 ### 4.1. Geral
-[![](http://uploaddeimagens.com.br/images/001/406/347/original/GeralEditado.jpg?1525708841)](http://uploaddeimagens.com.br/images/001/406/347/original/GeralEditado.jpg?1525708841)
+[![](https://uploaddeimagens.com.br/images/001/406/413/original/GeralEditado.png?1525710317)](https://uploaddeimagens.com.br/images/001/406/413/original/GeralEditado.png?1525710317)
 
 ### 4.2. Controle de conteúdo
 [![](https://uploaddeimagens.com.br/images/001/406/412/original/ControleConteudo2.png?1525710248)](https://uploaddeimagens.com.br/images/001/406/412/original/ControleConteudo2.png?1525710248)
