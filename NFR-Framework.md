@@ -48,8 +48,8 @@ Inicialmente, foi feita uma análise da documentação de [Central de Ajuda](htt
 ### 4.4. Usabilidade
 
 ### 4.5. Performance
-[![](https://uploaddeimagens.com.br/imagens/performance-png-d0dd7a84-1406-4503-a330-422d06796be4)](https://uploaddeimagens.com.br/imagens/performance-png-d0dd7a84-1406-4503-a330-422d06796be4)
 
+![](https://uploaddeimagens.com.br/imagens/performance-png-1263a5cc-822b-4181-bcdc-f07a90950a09)
 ## 5. Resultados
 <p align="justify">
 
