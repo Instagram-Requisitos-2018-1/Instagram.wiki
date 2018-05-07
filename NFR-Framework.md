@@ -3,10 +3,12 @@
 Data|Autor(es)|Descrição|Versão
 -|-|-|-
 03/05/2018|Maria Luiza|<p align="justify">Planilha de Requisitos não funcionais</p>|0.1
-06/05/2018|Maria Luiza|<p align="justify">Escrita do propósito, objetivos e metodologia</p>|0.2
-06/05/2018|Gabriela Moraes|<p align="justify">NFR de Performance</p>|0.3
-06/05/2018|Maria Luiza|<p align="justify">NFR de Usabilidade</p>|0.4
-07/05/2018|Andrew Lucas| Escrita do escopo, resultados, conclusão e inserção das imagens dos modelos|1.0
+05/05/2018|Natália Rodrigues|<p align="justify"> Refatoração da planilha e criação das metas</p>|0.2
+06/05/2018|Maria Luiza|<p align="justify">Escrita do propósito, objetivos e metodologia</p>|0.3
+06/05/2018|Gabriela Moraes|<p align="justify">NFR de Performance</p>|0.4
+06/05/2018|Maria Luiza|<p align="justify">NFR de Usabilidade</p>|0.5
+06/05/2018|Natália Rodrigues|<p align="justify">NFR de Segurança</p>|0.6
+07/05/2018|Andrew Lucas| Escrita do escopo, resultados, conclusão e inserção das imagens dos modelos|**0.7**
 
 
 ## Sumário
@@ -44,13 +46,13 @@ Inicialmente, foi feita uma análise da documentação de [Central de Ajuda](htt
 ## 4. NFR
 
 ### 4.1. Geral
-[![](https://uploaddeimagens.com.br/images/001/406/150/original/GeralEditado.png?1525702540)](https://uploaddeimagens.com.br/images/001/406/150/original/GeralEditado.png?1525702540)
+[![](http://uploaddeimagens.com.br/images/001/406/332/original/GeralEditado.png?1525708313)](http://uploaddeimagens.com.br/images/001/406/332/original/GeralEditado.png?1525708313)
 
 ### 4.2. Controle de conteúdo
 [![](https://uploaddeimagens.com.br/images/001/406/141/original/ControleConteudo2.png?1525702141)](https://uploaddeimagens.com.br/images/001/406/141/original/ControleConteudo2.png?1525702141)
 
 ### 4.3. Segurança
-[![](https://uploaddeimagens.com.br/images/001/406/159/original/Seguran%C3%A7a.png?1525702664)](https://uploaddeimagens.com.br/images/001/406/159/original/Seguran%C3%A7a.png?1525702664)
+[![](http://uploaddeimagens.com.br/images/001/406/334/original/Seguran%C3%A7a.png?1525708373)](http://uploaddeimagens.com.br/images/001/406/334/original/Seguran%C3%A7a.png?1525708373)
 
 ### 4.4. Usabilidade
 [![](https://uploaddeimagens.com.br/images/001/406/076/full/usabilidade.png?1525698903)](https://uploaddeimagens.com.br/images/001/406/076/full/usabilidade.png?1525698903)
