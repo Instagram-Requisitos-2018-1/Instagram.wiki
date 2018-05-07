@@ -52,10 +52,10 @@ Inicialmente, foi feita uma análise da documentação de [Central de Ajuda](htt
 [![](https://uploaddeimagens.com.br/images/001/406/141/original/ControleConteudo2.png?1525702141)](https://uploaddeimagens.com.br/images/001/406/141/original/ControleConteudo2.png?1525702141)
 
 ### 4.3. Segurança
-[![](http://uploaddeimagens.com.br/images/001/406/334/original/Seguran%C3%A7a.png?1525708373)](http://uploaddeimagens.com.br/images/001/406/334/original/Seguran%C3%A7a.png?1525708373)
+[![](http://uploaddeimagens.com.br/images/001/406/357/original/Seguran%C3%A7a.jpg?1525709055)](http://uploaddeimagens.com.br/images/001/406/357/original/Seguran%C3%A7a.jpg?1525709055)
 
 ### 4.4. Usabilidade
-[![](https://uploaddeimagens.com.br/images/001/406/076/full/usabilidade.png?1525698903)](https://uploaddeimagens.com.br/images/001/406/076/full/usabilidade.png?1525698903)
+[![](http://uploaddeimagens.com.br/images/001/406/353/original/Usabilidade.jpg?1525709003)](http://uploaddeimagens.com.br/images/001/406/353/original/Usabilidade.jpg?1525709003)
 
 ### 4.5. Performance
 [![](https://uploaddeimagens.com.br/images/001/406/032/original/performance.png?1525696534)](https://uploaddeimagens.com.br/images/001/406/032/original/performance.png?1525696534)
