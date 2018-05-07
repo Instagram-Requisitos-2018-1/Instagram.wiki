@@ -49,7 +49,7 @@ Inicialmente, foi feita uma análise da documentação de [Central de Ajuda](htt
 [![](http://uploaddeimagens.com.br/images/001/406/347/original/GeralEditado.jpg?1525708841)](http://uploaddeimagens.com.br/images/001/406/347/original/GeralEditado.jpg?1525708841)
 
 ### 4.2. Controle de conteúdo
-[![](https://uploaddeimagens.com.br/images/001/406/141/original/ControleConteudo2.png?1525702141)](https://uploaddeimagens.com.br/images/001/406/141/original/ControleConteudo2.png?1525702141)
+[![](https://uploaddeimagens.com.br/images/001/406/412/original/ControleConteudo2.png?1525710248)](https://uploaddeimagens.com.br/images/001/406/412/original/ControleConteudo2.png?1525710248)
 
 ### 4.3. Segurança
 [![](http://uploaddeimagens.com.br/images/001/406/357/original/Seguran%C3%A7a.jpg?1525709055)](http://uploaddeimagens.com.br/images/001/406/357/original/Seguran%C3%A7a.jpg?1525709055)
