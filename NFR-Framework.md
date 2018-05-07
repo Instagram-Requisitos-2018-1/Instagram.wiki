@@ -56,9 +56,11 @@ Inicialmente, foi feita uma análise da documentação de [Central de Ajuda](htt
 
 ### 4.5. Performance
 [![](https://uploaddeimagens.com.br/images/001/406/032/original/performance.png?1525696534)](https://uploaddeimagens.com.br/images/001/406/032/original/performance.png?1525696534)
+
 ## 5. Resultados
 <p align="justify">
-
+Foram elaborados 4 modelos com _Softgoal Interdependency Graph_, e assim podemos identificar como cada operação impacta na aplicação.
 
 ## 6. Conclusão
 <p align="justify">
+Com a utilização do _NFR Framework_ foi possível o levantamento dos impactos que um requisito gera em outro requisitos, afetando diretamente na qualidade da aplicação, com isso o _NFR Framework_ mostrou ser mais eficiente para requisitos não-funcionais do que o documento de [Especificação Suplementar](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Especifica%C3%A7%C3%A3o-suplementar)
