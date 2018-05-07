@@ -46,9 +46,9 @@ Inicialmente, foi feita uma análise da documentação de [Central de Ajuda](htt
 ### 4.3. Segurança
 
 ### 4.4. Usabilidade
+![](https://uploaddeimagens.com.br/images/001/406/076/full/usabilidade.png?1525698903)
 
 ### 4.5. Performance
-
 ![](https://uploaddeimagens.com.br/images/001/406/032/original/performance.png?1525696534)
 ## 5. Resultados
 <p align="justify">
