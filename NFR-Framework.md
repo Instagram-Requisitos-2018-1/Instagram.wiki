@@ -29,7 +29,7 @@ Data|Autor(es)|Descrição|Versão
 O documento presente tem a finalidade de apresentar o _NFR Framework_, dividido em metas gerais como Controle de usuário, Segurança, Usabilidade e Perfomance.
  
 ### 1.2. Escopo
-
+O presente documento indica os requisitos não-funcionais do Instagram, utilizando o _NFR Framework_ através de modelos _Softgoal Interdependency Graph_, divididos em um modelo geral indicando os impactos entre eles, e outros 4 modelos especificos, além da planilha utilizada para organização da elaboração desses modelos.
 
 ## 2. Objetivos
 <p align="justify">O objetivo pretendido com a produção deste artefato é aplicar um foco em requisitos não funcionais, pois a maioria dos artefatos construídos até o presente momento focaram em requisitos funcionais e funcionalidades que a plicação possui. Já que existe a dificuldade por parte dos desenvolvedores de sistematizar e documentar estes requisitos não funcionais. 
