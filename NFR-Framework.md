@@ -40,16 +40,19 @@ Inicialmente, foi feita uma análise da documentação de [Central de Ajuda](htt
 ## 4. NFR
 
 ### 4.1. Geral
+[![](https://uploaddeimagens.com.br/images/001/406/150/original/GeralEditado.png?1525702540)](https://uploaddeimagens.com.br/images/001/406/150/original/GeralEditado.png?1525702540)
 
-### 4.2. Controle de usuário
+### 4.2. Controle de conteúdo
+[![](https://uploaddeimagens.com.br/images/001/406/141/original/ControleConteudo2.png?1525702141)](https://uploaddeimagens.com.br/images/001/406/141/original/ControleConteudo2.png?1525702141)
 
 ### 4.3. Segurança
+[![](https://uploaddeimagens.com.br/images/001/406/159/original/Seguran%C3%A7a.png?1525702664)](https://uploaddeimagens.com.br/images/001/406/159/original/Seguran%C3%A7a.png?1525702664)
 
 ### 4.4. Usabilidade
-![](https://uploaddeimagens.com.br/images/001/406/076/full/usabilidade.png?1525698903)
+[![](https://uploaddeimagens.com.br/images/001/406/076/full/usabilidade.png?1525698903)](https://uploaddeimagens.com.br/images/001/406/076/full/usabilidade.png?1525698903)
 
 ### 4.5. Performance
-![](https://uploaddeimagens.com.br/images/001/406/032/original/performance.png?1525696534)
+[![](https://uploaddeimagens.com.br/images/001/406/032/original/performance.png?1525696534)](https://uploaddeimagens.com.br/images/001/406/032/original/performance.png?1525696534)
 ## 5. Resultados
 <p align="justify">
 
