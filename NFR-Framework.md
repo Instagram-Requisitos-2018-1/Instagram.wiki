@@ -2,9 +2,9 @@
 
 Data|Autor(es)|Descrição|Versão
 -|-|-|-
-03/05/2018|Maria Luiza|<p align="justify">Planilha de Requisitos não funcionais|0.1
-06/05/2018|Maria Luiza|<p align="justify">Escrita do propósito, objetivos e metodologia|0.2
-06/05/2018|Gabriela Moraes|<p align="justify">NFR de Performance|0.3
+03/05/2018|Maria Luiza|<p align="justify">Planilha de Requisitos não funcionais</p>|0.1
+06/05/2018|Maria Luiza|<p align="justify">Escrita do propósito, objetivos e metodologia</p>|0.2
+06/05/2018|Gabriela Moraes|<p align="justify">NFR de Performance</p>|0.3
 07/05/2018|Andrew Lucas| Escrita do escopo, resultados, conclusão e inserção das imagens dos modelos|1.0
 
 
@@ -27,17 +27,17 @@ Data|Autor(es)|Descrição|Versão
 ## 1. Introdução
 
 ### 1.1. Propósito
-O documento presente tem a finalidade de apresentar o _NFR Framework_, dividido em metas gerais como Controle de usuário, Segurança, Usabilidade e Perfomance.
+<p align="justify">O documento presente tem a finalidade de apresentar o _NFR Framework_, dividido em metas gerais como Controle de usuário, Segurança, Usabilidade e Perfomance.</p>
  
 ### 1.2. Escopo
-O presente documento indica os requisitos não-funcionais do Instagram, utilizando o _NFR Framework_ através de modelos _Softgoal Interdependency Graph_, divididos em um modelo geral indicando os impactos entre eles, e outros 4 modelos especificos, além da planilha utilizada para organização da elaboração desses modelos.
+<p align="justify">O presente documento indica os requisitos não-funcionais do Instagram, utilizando o _NFR Framework_ através de modelos _Softgoal Interdependency Graph_, divididos em um modelo geral indicando os impactos entre eles, e outros 4 modelos especificos, além da planilha utilizada para organização da elaboração desses modelos.</p>
 
 ## 2. Objetivos
-<p align="justify">O objetivo pretendido com a produção deste artefato é aplicar um foco em requisitos não funcionais, pois a maioria dos artefatos construídos até o presente momento focaram em requisitos funcionais e funcionalidades que a plicação possui. Já que existe a dificuldade por parte dos desenvolvedores de sistematizar e documentar estes requisitos não funcionais. 
+<p align="justify">O objetivo pretendido com a produção deste artefato é aplicar um foco em requisitos não funcionais, pois a maioria dos artefatos construídos até o presente momento focaram em requisitos funcionais e funcionalidades que a plicação possui. Já que existe a dificuldade por parte dos desenvolvedores de sistematizar e documentar estes requisitos não funcionais. </p>
 
 ## 3. Metodologia
-Inicialmente, foi feita uma análise da documentação de [Central de Ajuda](https://help.instagram.com) para analisar os suportes e políticas de privacidade garantida pelo aplicativo. Com isso, foi dividido em metas, operacionalização e propagação por metas, a fim de construir os diagramas.
-
+Inicialmente, foi feita uma análise da documentação de [Central de Ajuda](https://help.instagram.com) para analisar os suportes e políticas de privacidade garantida pelo aplicativo. Com isso, foi dividido em metas, operacionalização e propagação por metas, a fim de construir os diagramas.  
+  
 [![](https://uploaddeimagens.com.br/images/001/406/166/original/NFRplanilha.png?1525702873)](https://uploaddeimagens.com.br/images/001/406/166/original/NFRplanilha.png?1525702873)  
 
 ## 4. NFR
@@ -59,8 +59,8 @@ Inicialmente, foi feita uma análise da documentação de [Central de Ajuda](htt
 
 ## 5. Resultados
 <p align="justify">
-Foram elaborados 4 modelos com _Softgoal Interdependency Graph_, e assim podemos identificar como cada operação impacta na aplicação.
+Foram elaborados 4 modelos com _Softgoal Interdependency Graph_, e assim podemos identificar como cada operação impacta na aplicação.</p>
 
 ## 6. Conclusão
-<p align="justify">
-Com a utilização do _NFR Framework_ foi possível o levantamento dos impactos que um requisito gera em outro requisitos, afetando diretamente na qualidade da aplicação, com isso o _NFR Framework_ mostrou ser mais eficiente para requisitos não-funcionais do que o documento de [Especificação Suplementar](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Especifica%C3%A7%C3%A3o-suplementar)
+
+Com a utilização do _NFR Framework_ foi possível o levantamento dos impactos que um requisito gera em outro requisitos, afetando diretamente na qualidade da aplicação, com isso o _NFR Framework_ mostrou ser mais eficiente para requisitos não-funcionais do que o documento de [Especificação Suplementar](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Especifica%C3%A7%C3%A3o-suplementar)  
