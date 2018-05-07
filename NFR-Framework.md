@@ -35,7 +35,9 @@ O documento presente tem a finalidade de apresentar o _NFR Framework_, dividido 
 <p align="justify">O objetivo pretendido com a produção deste artefato é aplicar um foco em requisitos não funcionais, pois a maioria dos artefatos construídos até o presente momento focaram em requisitos funcionais e funcionalidades que a plicação possui. Já que existe a dificuldade por parte dos desenvolvedores de sistematizar e documentar estes requisitos não funcionais. 
 
 ## 3. Metodologia
-Inicialmente, foi feita uma análise da documentação de [Central de Ajuda](https://help.instagram.com) para analisar os suportes e políticas de privacidade garantida pelo aplicativo. Com isso, foi dividido em metas, operacionalização e propagação por metas, a fim de construir os diagramas.  
+Inicialmente, foi feita uma análise da documentação de [Central de Ajuda](https://help.instagram.com) para analisar os suportes e políticas de privacidade garantida pelo aplicativo. Com isso, foi dividido em metas, operacionalização e propagação por metas, a fim de construir os diagramas.
+
+[![](https://uploaddeimagens.com.br/images/001/406/166/original/NFRplanilha.png?1525702873)](https://uploaddeimagens.com.br/images/001/406/166/original/NFRplanilha.png?1525702873)  
 
 ## 4. NFR
 
