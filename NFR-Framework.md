@@ -9,7 +9,8 @@ Data|Autor(es)|Descrição|Versão
 06/05/2018|Maria Luiza|<p align="justify">NFR de Usabilidade</p>|0.5
 06/05/2018|Natália Rodrigues|<p align="justify">NFR de Segurança</p>|0.6
 06/05/2018|Kamilla Costa|<p align="justify">NFR de Controle de Conteúdo</p>|0.7
-07/05/2018|Andrew Lucas| Escrita do escopo, resultados, conclusão e inserção das imagens dos modelos|**0.8**
+06/05/2018|Lucas Lermen|<p align="justify">NFR Geral</p>|0.8
+07/05/2018|Andrew Lucas| Escrita do escopo, resultados, conclusão e inserção das imagens dos modelos|**0.9**
 
 
 ## Sumário
