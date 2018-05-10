@@ -80,7 +80,7 @@
 ## UC06 -  Enviar foto
 |||
 |--|--|
-|**Descrição**|Esta funcionalidade é responsável por enviar foto a outro usuário por meio do direct na aplicação|
+|**Descrição**|Esta funcionalidade é responsável por enviar foto a outro usuário por meio do direct na aplicação Instagram|
 |**Atores**|Usuário|
 |**Pré-condições**|Usuário deve estar logado na aplicação <br> Usuário deve estar conectado à internet|
 |**Pós-condições**|Usuário consegue enviar uma foto a outro usuário|
