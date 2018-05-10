@@ -66,7 +66,7 @@ O documento está organizado da seguinte maneira:
 <p align="justify">Para que o usuário realize interação com outros usuários cadastrados na aplicação é necessário que ele realize um cadastro.
 
 ### 3.2. Requisito de Usabilidade Dois
-<p align="justify">Para que o usuário realize uma postagem ele deve estar utilizando um dispositivo mobile.
+<p align="justify">Para que o usuário realize uma postagem é necessário que ele esteja utilizando um dispositivo mobile.
 
 ## 4. Confiabilidade
 <p align="justify">As informações pessoais adicionadas pelos usuários não devem ser divulgadas sem autorização prévia desse mesmo usuário. Além disso, sempre que um usuário precise do sistema ele deve estar online.
