@@ -51,7 +51,7 @@ Inicialmente, foi feita uma análise da documentação de [Central de Ajuda](htt
 [![](https://uploaddeimagens.com.br/images/001/406/413/original/GeralEditado.png?1525710317)](https://uploaddeimagens.com.br/images/001/406/413/original/GeralEditado.png?1525710317)
 
 ### 4.2. Controle de conteúdo
-[![](https://uploaddeimagens.com.br/images/001/406/412/original/ControleConteudo2.png?1525710248)](https://uploaddeimagens.com.br/images/001/406/412/original/ControleConteudo2.png?1525710248)
+[![](https://uploaddeimagens.com.br/images/001/410/808/original/ControleConteudo2.png?1525954517)](https://uploaddeimagens.com.br/images/001/410/808/original/ControleConteudo2.png?1525954517)
 
 ### 4.3. Segurança
 [![](http://uploaddeimagens.com.br/images/001/406/357/original/Seguran%C3%A7a.jpg?1525709055)](http://uploaddeimagens.com.br/images/001/406/357/original/Seguran%C3%A7a.jpg?1525709055)
