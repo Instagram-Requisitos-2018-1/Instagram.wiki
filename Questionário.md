@@ -11,9 +11,8 @@ Data|Autor(es)|Descrição|Versão
 1. [Introdução](#1-introdução)  
 2. [Objetivos](#2-objetivos)  
 3. [Metodologia](#3-metodologia)  
-4. [Perguntas](#4-perguntas)   
-5. [Resultados](#5-resultados)  
-6. [Conclusão](#6-conclusão)
+4. [Perguntas e Resultados](#4-perguntas-e-resultados)   
+5. [Conclusão](#5-conclusão)
 
 ## 1. Introdução
 
@@ -27,8 +26,7 @@ O questionário foi elaborado pela plataforma Formulários Google, inicialmente 
 
 Foi muito importante para entender o por quê de algumas pessoas não utilizarem o aplicativo, além de ter conhecimento sobre quais funcionalidades são mais utilizadas e a aceitação delas. Outro aspecto interessante foram as sugestões dadas pelos usuários.
 
-## 4. Perguntas
+## 4. Perguntas e Resultados
+[![](https://uploaddeimagens.com.br/imagens/1-jpg-996e84eb-89f6-493c-b711-178b51b1b131)](https://uploaddeimagens.com.br/imagens/1-jpg-996e84eb-89f6-493c-b711-178b51b1b131)
 
-## 5. Resultado
-
-## 6. Conclusão
+## 5. Conclusão
