@@ -27,7 +27,7 @@ Data|Autor(es)|Descrição|Versão
 7.3. [Interfaces de Software](#73-interfaces-de-software)  
 
 ## 1. Introdução
-<p align="justify">O presente busca identificar requisitos que não são tratados diretamente nas especificações de caso de uso, como requisitos não funcionais, requisitos legais e reguladores, atributos de qualidade, requisitos de compatibilidade e restrições de design entre outros requisitos do Instagram.
+<p align="justify">O presente busca identificar requisitos que não são tratados diretamente nas especificações de caso de uso, como requisitos não funcionais, requisitos legais e reguladores, atributos de qualidade, requisitos de compatibilidade e restrições de design entre outros requisitos do aplicativo Instagram.
 
 ### 1.1. Finalidade
 <p align="justify">Este documento tem como finalidade definir os requisitos do Instagram que não são imediatamente identificados nas Especificação de Casos de Uso. Esses dois documentos, unidos,  agrupam todo o conjunto de requisitos do sistema
@@ -63,7 +63,7 @@ O documento está organizado da seguinte maneira:
 - Linguagem próxima do usuário, o que facilita a compreensão. 
 
 ### 3.1. Requisito de Usabilidade Um
-<p align="justify">Para que o usuário realize interação com outros usuários é necessário que ele realize um cadastro.
+<p align="justify">Para que o usuário realize interação com outros usuários cadastrados na aplicação é necessário que ele realize um cadastro.
 
 ### 3.2. Requisito de Usabilidade Dois
 <p align="justify">Para que o usuário realize uma postagem ele deve estar utilizando um dispositivo mobile.
