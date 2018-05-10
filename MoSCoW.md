@@ -150,3 +150,11 @@
 |6|Editar Email||x|||||
 |7|Editar número de telefone||x||||
 |8|Editar Gênero|x||||||
+
+#### Funcionalidades de  'Convite' da página 'Opções'
+|ID|Descrição|Must|Should|Could|Would|Justificativa|
+|--|--|--|--|--|--|--|
+|1|Convidar amigos do Facebook||x||||
+|2|Convidar amigos de outras redes sociais por meio de link|||x||||
+|3|Seguir pessoas por meio do Facebook||x|||||
+|4|Seguir pessoas por meio da agenda de contatos ||x||||
