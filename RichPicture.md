@@ -51,6 +51,10 @@ Autore(s): Maria Luiza, Andrew, Natália, Gabriela e Kamilla
 Autore(s): Maria Luiza, Gabriela e Andrew
 ![](https://github.com/Instagram-Requisitos-2018-1/Instagram/blob/master/docs/assets/images/richpictures/Rich%20Picture%20-%20Usu%C3%A1rio%20(v.0.1).jpg)
 
+### 4.6. Usuário Comerciante v1.0
+Autor: Kamilla Costa
+[![](https://uploaddeimagens.com.br/images/001/410/864/original/richPicture.jpg?1525957717)](https://uploaddeimagens.com.br/images/001/410/864/original/richPicture.jpg?1525957717) 
+
 ## 5. Resultados
 Requisitos levantados na Pré-Rastreabilidade com RichPicture são mostrados na tabela abaixo.
 
