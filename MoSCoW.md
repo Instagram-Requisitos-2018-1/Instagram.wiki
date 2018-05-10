@@ -207,3 +207,26 @@
 |3|Política de Privacidade|x||||||
 |4|Termos|x|||||
 |5|Bibliotecas de código aberto||x|||||
+
+#### Funcionalidades gerais da página 'Opções'
+|ID|Descrição|Must|Should|Could|Would|Justificativa|
+|--|--|--|--|--|--|--|
+|1|Limpar Histórico de pesquisa|x|||||
+|2|Adicionar conta|x||||||
+|3|Sair da conta do usuário|x||||||
+|4|Sair de todas as contas||x||||
+
+#### Funcionalidades da página 'Perfil'
+|ID|Descrição|Must|Should|Could|Would|Justificativa|
+|--|--|--|--|--|--|--|
+|1|Seguidores|x|||||
+|2|Seguindo|x||||||
+|3|Visualizar Todas as Publicações|x||||||
+|4|Visualizar Publicações em forma de lista||x||||
+|5|Visualizar publicações em que usuário foi marcado|x||||||
+|6|Visualizar Publicações que o usuário salvou|x||||||
+|7|Visualizar Stories antigos|||x|||
+|8|Procurar usuários|x||||||
+|9|Adicionar stories por 24h|x|||||
+|10|Fixar stories no perfil||x|||||
+|11|Alterar conta de usuário||x|||||
