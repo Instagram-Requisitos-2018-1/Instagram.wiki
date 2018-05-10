@@ -1,6 +1,8 @@
 # Argumentação
 1. [Argumentação Diferencial](#argumentação-diferencial)
 2. [Argumentação Dinheiro](#argumentação-dinheiro)
+3. [Argumentação Por quê Web?](#argumentação-por-quê-web?)
+
 #### Argumentação Diferencial 
 - i(p1): Postar fotos e vídeos é o diferencial da aplicação.
 - i(p2): Outras aplicações também possibilitam a postagem de fotos e vídeos.
@@ -9,6 +11,7 @@
 - i(p5): A possibilidade de editar fotos e vídeos, através de efeitos, também atraem mais usuários.
    
 [![](https://uploaddeimagens.com.br/images/001/410/895/full/Argumentacao-diferencial.png?1525959086)](https://uploaddeimagens.com.br/images/001/410/895/full/Argumentacao-diferencial.png?1525959086) 
+
 
 #### Argumentação Dinheiro
 - i(p1): Comerciantes se beneficiam da aplicação promovendo seus produtos através de anúncios.
@@ -19,3 +22,11 @@
 - i(p6): O Instagram é um meio de movimentar o mercado online
 
 [![](https://uploaddeimagens.com.br/images/001/410/902/original/Argumentacao-dinheiro.png?1525959309)](https://uploaddeimagens.com.br/images/001/410/902/original/Argumentacao-dinheiro.png?1525959309) 
+
+
+#### Argumentação Por quê Web?
+- i(p1): A versão mobile abrange as necessidades de todos usuários.
+- i(p2): A versão web possibilita que usuarios que não possuem uma conta no instagram visualizem os conteúdo - públicos dentro da aplicação.
+- i(p3): No aplicativo é necessário login, para acessar qualquer conteúdo dentro do instagram.
+
+[![](https://uploaddeimagens.com.br/images/001/410/921/original/Argumentacao-web.png?1525960408)](https://uploaddeimagens.com.br/images/001/410/921/original/Argumentacao-web.png?1525960408) 
