@@ -1,4 +1,4 @@
-#### Cenário: Seguir usuário
+
 <p align = "justify">“Na página inicial, há a opção de pesquisar amigos, através dessa lupa indicada na imagem abaixo.”
 
 ![](https://raw.githubusercontent.com/wiki/Instagram-Requisitos-2018-1/Instagram/imagens/WhatsApp_Image_2018-03-30_at_11.40.33.jpeg)
