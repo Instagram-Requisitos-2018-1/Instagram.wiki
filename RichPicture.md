@@ -4,7 +4,9 @@ Data|Autor(es)|Descrição|Versão
 -|-|-|-
 09/03/2018|Maria Luiza, Andrew e Gabriela|<p align="justify">Versões 1.0 dos RichPictures</p>|0.1
 20/03/2018|Maria Luiza, Andrew, Gabriela, Natália, Gabriela, Kamilla|<p align="justify">Versões 2.0 dos RichPictures</p>|0.2
-10/05/2018|Kamilla Costa|<p align="justify">Versões 3.0 dos RichPictures</p>|0.2
+10/05/2018|Kamilla Costa|<p align="justify">Versões 3.0 dos RichPictures</p>|0.3
+10/05/2018|Maria Luiza|<p align="justify">Escrita da introdução, metodologia, resultados e conclusão</p>|0.4
+
 ## Sumário
 
 1. [Introdução](#1-introdução)  
@@ -21,10 +23,13 @@ Data|Autor(es)|Descrição|Versão
 6. [Conclusão](#6-conclusão)
 
 ## 1. Introdução
+<p align="justify">A Pré-Rastreabilidade, que é o estudo do domínio a fim de levantar os requisitos. Para isso podem ser aplicadas diversas técnicas, variando de acordo com o contexto e os envolvidos. Duas técnicas foram abordadas neste projeto, como as práticas de Rich Pictures e os modelos de Argumentação.<p/>
 
 ## 2. Objetivos
+<p align="justify">O objetivo da utilização do RicPicture é trazer uma visão mais informal e de alto nível do domínio que será analisado para o levantamento de requisitos.<p /> 
 
 ## 3. Metodologia 
+Inicialmente, alguns membros do grupo se reuniram para a discussão de como seria o RichPicture, acabamos optando pela alternativa de fazer um mapa mental, o que não era o foco e a forma mais correta de utilização dessa técnica. Posteriormente, foi através de reuniões e brainstorming que o grupo conseguiu uma versão melhor do RichPiture. 
 
 ## 4. RichPicture
 
@@ -86,4 +91,4 @@ Ter estatísticas em perfil comercial|Funcional|Versão 2.0
 Patrocinar postagem|Funcional|Versão 2.0
 
 ## 6. Conclusão
-<p align="justify"></p>
+<p align="justify">Através do RichPicture conseguimos compreender melhor o domínio em que serão levantados os requisitos e  várias funcionalidades foram destacadas desde a Pré Rastreabilidade. Isso mostrou que apesar do RichPicture não ser uma técnica complexa, ela é poderosa para entender o contexto de um determinado domínio de forma fácil e rápida.<p />
