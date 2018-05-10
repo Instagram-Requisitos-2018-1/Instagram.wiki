@@ -58,7 +58,7 @@
 ## UC04 - Sair da conversa
  |||
 |--|--|
-|**Descrição**|Esta funcionalidade é responsável por sair de um grupo criado no direct da aplicação|
+|**Descrição**|Esta funcionalidade é responsável por sair de um grupo criado no direct da aplicação Instagram|
 |**Atores**|Usuário|
 |**Pré-condições**|Usuário deve estar logado na aplicação <br> Usuário deve estar conectado à internet <br> Usuário deve estar inserido em um grupo na aplicação|
 |**Pós-condições**|Usuário sai do grupo|
