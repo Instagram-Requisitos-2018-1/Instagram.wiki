@@ -31,7 +31,7 @@ Data|Autor(es)|Descrição|Versão
 
 ## 3. Metodologia 
 
-<p align="justify">O questionário foi elaborado pela plataforma Formulários Google, inicialmente com perguntas voltadas somente para usuários do Instagram buscando informações sobre a usabilidade das funcionalidades do aplicativo, feitas pelos membros do grupo: Maria Luiza, Andrew, Natália e Gabriela. Depois foi validado com o grupo sendo acrescentado perguntas para não usuários e mais perguntas sobre a usabilidade.<p />
+<p align="justify">O questionário foi elaborado pela plataforma Formulários Google, inicialmente com perguntas voltadas somente para usuários do Instagram buscando informações sobre a usabilidade das funcionalidades do aplicativo, feitas pelos membros do grupo: Maria Luiza, Andrew, Natália,Gabriela e Kamilla. Depois foi validado com o grupo sendo acrescentado perguntas para não usuários e mais perguntas sobre a usabilidade.<p />
 
 ## 4. Perguntas
 
