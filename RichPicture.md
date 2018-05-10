@@ -2,10 +2,8 @@
 
 Data|Autor(es)|Descrição|Versão
 -|-|-|-
-28/03/2018|Maria Luiza, Natalia, Andrew e Gabriela|<p align="justify">Criação do questionário </p>|0.1
-30/03/2018|Kamilla e Gabriela|<p align="justify">Modificações do questionário </p>|0.2
-07/04/2018|Maria Luiza|<p align="justify">Escrita de metodologia e introdução</p>|0.3
-10/05/2018|Maria Luiza|<p align="justify">Inserção das perguntas, Resultados e conclusão</p>|0.4
+09/03/2018|Maria Luiza, Andrew e Gabriela|<p align="justify">Versões 1.0 dos RichPictures</p>|0.1
+20/03/2018|Maria Luiza, Andrew, Gabriela, Natália, Gabriela, Kamilla|<p align="justify">Versões 2.0 dos RichPictures</p>|0.2
 
 ## Sumário
 
@@ -60,11 +58,30 @@ Requisitos|Tipo|Versão
 Postar foto/vídeo|Funcional|Versão 1.0
 Visualizar postagem|Funcional|Versão 1.0
 Excluir postagem|Funcional|Versão 1.0
-Excluir postagem|Funcional|Versão 1.0
-Excluir postagem|Funcional|Versão 1.0
-Excluir postagem|Funcional|Versão 1.0
-Excluir postagem|Funcional|Versão 1.0
-Excluir postagem|Funcional|Versão 1.0
+Editar foto/vídeo|Funcional|Versão 1.0
+Salvar postagem|Funcional|Versão 1.0
+Compartilhar postagem|Funcional|Versão 1.0
+Editar postagem|Funcional|Versão 1.0
+Seguir usuário|Funcional|Versão 1.0
+Pesquisar|Funcional|Versão 1.0
+Desenvolver mobile|Não Funcional|Versão 1.0
+Desenvolver web|Não Funcional|Versão 1.0
+Comentar postagem|Funcional|Versão 1.0
+Curtir postagem|Funcional|Versão 1.0
+Enviar mensagem|Funcional|Versão 1.0
+Referenciar pessoa|Funcional|Versão 1.0
+Referenciar lugar|Funcional|Versão 1.0
+Aplicar filtros às fotos/vídeos|Funcional|Versão 1.0
+Acompanhar atividades|Funcional|Versão 1.0
+Receber notificações|Funcional|Versão 1.0
+Editar perfil|Funcional|Versão 1.0
+Realizar transmissão ao vivo|Funcional|Versão 1.0
+Realizar stories|Funcional|Versão 1.0
+Compartilhar com outras redes sociais|Funcional|Versão 1.0
+Referenciar Hashtag|Funcional|Versão 2.0
+Realizar login|Funcional|Versão 2.0
+Ter estatísticas em perfil comercial|Funcional|Versão 2.0
+Patrocinar postagem|Funcional|Versão 2.0
 
 ## 6. Conclusão
 <p align="justify"></p>
