@@ -158,3 +158,20 @@
 |2|Convidar amigos de outras redes sociais por meio de link|||x||||
 |3|Seguir pessoas por meio do Facebook||x|||||
 |4|Seguir pessoas por meio da agenda de contatos ||x||||
+
+#### Funcionalidades do tópico 'Conta' da página 'Opções'
+|ID|Descrição|Must|Should|Could|Would|Justificativa|
+|--|--|--|--|--|--|--|
+|1|Modo de Permissão para adicionar fotos ao perfil do usuário que foi marcado|x|||||
+|2|Postagens Salvas|x||||||
+|3|Ocultar histórias de pessoas específicas||x|||||
+|4|Modo de Permissão para recebimento de mensagens por Direct|x|||||
+|5|Modo de Salvar publicações|x||||||
+|6|Mode de compartilhar história com seguidores e Facebook||x|||||
+|7|Editar perfil|x|||||
+|8|Alterar Senha|x||||||
+|9|Autenticação de dois fatores (código para confirmação de login)||x||||
+|10|Publicações que o usuário curtiu|x||||||
+|11|Usuários bloqueados|x||||||
+|12|Mudar para perfil comercial|x|||||
+|13|Conta Privada x Conta Publica|x||||||
