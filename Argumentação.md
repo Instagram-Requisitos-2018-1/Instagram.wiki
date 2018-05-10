@@ -2,10 +2,9 @@
 
 Data|Autor(es)|Descrição|Versão
 -|-|-|-
-09/03/2018|Maria Luiza, Andrew e Gabriela|<p align="justify">Versões 1.0 dos RichPictures</p>|0.1
-20/03/2018|Maria Luiza, Andrew, Gabriela, Natália, Gabriela, Kamilla|<p align="justify">Versões 2.0 dos RichPictures</p>|0.2
-10/05/2018|Kamilla Costa|<p align="justify">Versões 3.0 dos RichPictures</p>|0.3
-10/05/2018|Maria Luiza|<p align="justify">Escrita da introdução, metodologia, resultados e conclusão</p>|0.4
+20/03/2018|Maria Luiza e Andrew|<p align="justify">Argumentação Diferencial e de Dinehiro</p>|0.1
+20/03/2018|Maria Luiza, Andrew, Natália, Gabriela, Kamilla, Lucas Penido e Lucas Lermen|<p align="justify">Demais argumentaões</p>|0.2
+21/03/2018|Maria Luiza e Andrew|<p align="justify">Todos os diagramas</p>|0.3
 
 ## Sumário
 
@@ -26,6 +25,7 @@ Data|Autor(es)|Descrição|Versão
 <p align="justify"><p /> 
 
 ## 3. Metodologia 
+<p align="justify"><p /> 
 
 ## 4. Argumentação
 
