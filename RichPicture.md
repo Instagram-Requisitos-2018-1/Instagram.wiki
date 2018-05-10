@@ -30,30 +30,27 @@ Data|Autor(es)|Descrição|Versão
 
 ### 4.1. App v1.0
 Autore(s): Maria Luiza, Gabriela Chaves e Andrew Lucas 
-![](https://github.com/Instagram-Requisitos-2018-1/Instagram/blob/master/docs/assets/images/richpictures/Rich%20Picture%20-%20App%20(v.0.1).jpg)
+[![](https://uploaddeimagens.com.br/images/001/411/037/original/App%28v1%29.jpg?1525963953)](https://uploaddeimagens.com.br/images/001/411/037/original/App%28v1%29.jpg?1525963953)
 
 ### 4.2. App v2.0
 Autore(s): Kamilla Costa e Maria Luiza
-![](https://github.com/Instagram-Requisitos-2018-1/Instagram/blob/master/docs/assets/images/richpictures/Rich%20Picture%20-%20App%20(v.0.2).jpg)
-
+[![](https://uploaddeimagens.com.br/images/001/411/036/original/Rich_Picture_-_App_%28v2%29.jpg?1525963935)](https://uploaddeimagens.com.br/images/001/411/036/original/Rich_Picture_-_App_%28v2%29.jpg?1525963935)
 
 ### 4.3. Postagem v1.0
 Autore(s): Maria Luiza, Gabriela Chaves e Andrew Lucas 
-![](https://github.com/Instagram-Requisitos-2018-1/Instagram/blob/master/docs/assets/images/richpictures/Rich%20Picture%20-%20Postagem%20(v.0.1).jpg)
-
+[![](https://uploaddeimagens.com.br/images/001/411/035/original/Rich_Picture_-_Postagem_%28v1%29.jpg?1525963890)](https://uploaddeimagens.com.br/images/001/411/035/original/Rich_Picture_-_Postagem_%28v1%29.jpg?1525963890)
 
 ### 4.4. Postagem v2.0
 Autore(s): Maria Luiza, Andrew, Natália, Gabriela e Kamilla
-![](https://github.com/Instagram-Requisitos-2018-1/Instagram/blob/master/docs/assets/images/richpictures/Rich%20Picture%20-%20Postagem%20(v.0.2).jpg)
-
+[![](https://uploaddeimagens.com.br/images/001/411/034/original/Rich_Picture_-_Postagem_%28v2%29.jpg?1525963850)](https://uploaddeimagens.com.br/images/001/411/034/original/Rich_Picture_-_Postagem_%28v2%29.jpg?1525963850)
 
 ### 4.5. Usuário v1.0
 Autore(s): Maria Luiza, Gabriela e Andrew
-![](https://github.com/Instagram-Requisitos-2018-1/Instagram/blob/master/docs/assets/images/richpictures/Rich%20Picture%20-%20Usu%C3%A1rio%20(v.0.1).jpg)
+[![](https://uploaddeimagens.com.br/images/001/411/033/original/Rich_Picture_-_Usu%C3%A1rio_%28v1%29.jpg?1525963835)](https://uploaddeimagens.com.br/images/001/411/033/original/Rich_Picture_-_Usu%C3%A1rio_%28v1%29.jpg?1525963835)
 
 ### 4.6. Usuário Comerciante v1.0
 Autor: Kamilla Costa
-[![](https://uploaddeimagens.com.br/images/001/410/864/original/richPicture.jpg?1525957717)](https://uploaddeimagens.com.br/images/001/410/864/original/richPicture.jpg?1525957717) 
+
 
 ## 5. Resultados
 Requisitos levantados na Pré-Rastreabilidade com RichPicture são mostrados na tabela abaixo.
