@@ -26,7 +26,7 @@
 ## UC01 - Criar grupo no Direct
  |||
 |--|--|
-|**Descrição**|Esta funcionalidade é responsável por criar um grupo no direct da aplicação|
+|**Descrição**|Esta funcionalidade é responsável por criar um grupo no direct da aplicação Instagram|
 |**Atores**|Usuário|
 |**Pré-condições**|Usuário deve estar logado na aplicação <br> Usuário deve estar conectado à internet|
 |**Pós-condições**|Grupo é criado <br> Usuário e outros usuários podem conversar em uma mesma aba de conversa|
