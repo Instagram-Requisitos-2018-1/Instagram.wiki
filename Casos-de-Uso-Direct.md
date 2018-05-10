@@ -69,7 +69,7 @@
 ## UC05 - Mandar Direct
  |||
 |--|--|
-|**Descrição**|Esta funcionalidade é responsável por mandar mensagens a outro usuário da aplicação|
+|**Descrição**|Esta funcionalidade é responsável por mandar mensagens a outro usuário da aplicação Instagram|
 |**Atores**|Usuário|
 |**Pré-condições**|Usuário deve estar logado na aplicação <br> Usuário deve estar conectado à internet <br> Usuário deve estar inserido em um grupo na aplicação|
 |**Pós-condições**|Usuário consegue se comunicar com outro usuário|
