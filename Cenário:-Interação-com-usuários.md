@@ -1,4 +1,4 @@
-#### Cenário: Interação com usuários
+
 <p align = "justify">“As publicações podem ser encontradas tanto no feed do usuário quanto na área de pesquisas”
 
 ![](https://raw.githubusercontent.com/wiki/Instagram-Requisitos-2018-1/Instagram/imagens/Imagem1.png)
