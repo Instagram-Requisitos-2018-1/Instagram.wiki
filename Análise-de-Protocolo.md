@@ -9,86 +9,11 @@
 
 # Análise de Protocolo
 
-#### Cenário: Postar Foto e Vídeo
-<p align = "justify">“A tela inicial da aplicação mostra o feed e os stories, você tem a opção de ver o seu perfil, explorar publicações, hashtags, outros perfis, etc., a opção de ver notificações e de adicionar novas postagens”.
+[Cenário: Postar Foto e Vídeo](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cen%C3%A1rio:-Postar-Foto-e-V%C3%ADdeo)
 
-![](https://raw.githubusercontent.com/wiki/Instagram-Requisitos-2018-1/Instagram/imagens/WhatsApp_Image_2018-03-27_at_22.00.33.jpeg)
+[Cenário: Seguir usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cen%C3%A1rio:-Seguir-usu%C3%A1rio)
 
-
-
-<p align = "justify">“Ao clicar no botão do meio (+), sou redirecionada para uma página onde eu posso escolher fotos e vídeos da minha galeria ou capturar as mídias direto da câmera do meu celular”.
-
-![](https://raw.githubusercontent.com/wiki/Instagram-Requisitos-2018-1/Instagram/imagens/WhatsApp_Image_2018-03-27_at_22.09.11.jpeg)
-
-
-
-<p align = "justify">“Depois de selecionar a foto que desejo postar, é mostrada uma página onde eu posso editar a foto que escolhi. Eu tenho várias opções de efeitos e ajustes da imagem”.
-
-1            |  2
-:-------------------------:|:-------------------------:
-![](https://raw.githubusercontent.com/wiki/Instagram-Requisitos-2018-1/Instagram/imagens/WhatsApp_Image_2018-03-27_at_22.09.54.jpeg)  | ![](https://raw.githubusercontent.com/wiki/Instagram-Requisitos-2018-1/Instagram/imagens/WhatsApp_Image_2018-03-27_at_22.10.24.jpeg)
-
-
-<p align = "justify">“Depois de editar a minha foto e clicar em ‘Avançar’, aparece uma tela onde eu posso editar a legenda, colocar hashtags, marcar pessoas, adicionar localização e selecionar as opções de compartilhar com outras redes sociais, como o Facebook, o Twitter ou o Tumblr”.
-
-![](https://raw.githubusercontent.com/wiki/Instagram-Requisitos-2018-1/Instagram/imagens/WhatsApp_Image_2018-03-27_at_22.10.46.jpeg)
-
-
-<p align = "justify">“Adicionadas todas as minhas preferências à publicação, eu clico no botão ‘Compartilhar’,  a foto é postada e eu sou redirecionada para a página inicial, onde posso ver o feed e minha publicação nele”.
-
-![](https://raw.githubusercontent.com/wiki/Instagram-Requisitos-2018-1/Instagram/imagens/WhatsApp_Imag_2018-03-27_at_22.11.24.jpeg)
-
-#### Cenário: Seguir usuário
-<p align = "justify">“Na página inicial, há a opção de pesquisar amigos, através dessa lupa indicada na imagem abaixo.”
-
-![](https://raw.githubusercontent.com/wiki/Instagram-Requisitos-2018-1/Instagram/imagens/WhatsApp_Image_2018-03-30_at_11.40.33.jpeg)
-
-<p align = "justify">“Ao clicar na lupa, sou redirecionada para esta página onde eu posso visualizar as postagens mais populares do instagram.”
-
-![](https://raw.githubusercontent.com/wiki/Instagram-Requisitos-2018-1/Instagram/imagens/WhatsApp_Image_2018-03-30_at_11.40.33_1.jpeg)
-
-<p align = "justify">“Ao clicar na pesquisa aparece sugestões de seguidores e pesquisas recentes”.
-
-![](https://raw.githubusercontent.com/wiki/Instagram-Requisitos-2018-1/Instagram/imagens/WhatsApp_Image_2018-03-30_at_11.40.34.jpeg)
-
-<p align = "justify">“Ao pesquisar um usuário e encontrá-lo, sou redirecionada para o perfil dele, podendo segui-lo.”
-
-![](https://raw.githubusercontent.com/wiki/Instagram-Requisitos-2018-1/Instagram/imagens/WhatsApp_Image_2018-03-30_at_11.40.35.jpeg)
-
-<p align = "justify">“Ao clicar na opção de seguir, aparecem sugestões de seguidores relacionados àquele usuário que eu posso seguir.”
-
-![](https://raw.githubusercontent.com/wiki/Instagram-Requisitos-2018-1/Instagram/imagens/WhatsApp_Image_2018-03-30_at_11.40.36.jpeg)
-
-#### Cenário: Concorrência stories (Instagram x SnapChat)
-<p align = "justify">“Estas são as telas iniciais de ambos aplicativos, no qual a tela inicial do instagram apresenta no canto superior um ícone contendo minha foto e um sinal de adição ( + ) indicando onde devo clicar caso deseje adicionar uma foto ou vídeo para permanecer na barra de stories durante 24h. Já no aplicativo SnapChat, ao clicar no ícone da aplicação em sua área de trabalho, automaticamente sou direcionado a área de postagem (câmera) ”.
-
-Instagram            | Snapchat
-:-------------------------:|:-------------------------:
-![](https://raw.githubusercontent.com/wiki/Instagram-Requisitos-2018-1/Instagram/imagens/Screenshot_20180330-201233.jpg)  | ![](https://raw.githubusercontent.com/wiki/Instagram-Requisitos-2018-1/Instagram/imagens/Screenshot_20180330-133931.jpg)
-
-<p align = "justify">“Ao ser direcionado a câmera do aplicativo instagram, é possível escolher que tipo de stories desejo fazer, como por exemplo: Ao Vivo, Normal, boomerang, SuperZoom, Rebobinar e Mãos Livres e ainda adicionar filtros e stickers em todas as opções de postagem. Já no SnapChat as opções são Foto e Vídeo ”.
-
-Instagram            | Snapchat
-:-------------------------:|:-------------------------:
-![](https://raw.githubusercontent.com/wiki/Instagram-Requisitos-2018-1/Instagram/imagens/Screenshot_20180330-195908.jpg) | ![](https://raw.githubusercontent.com/wiki/Instagram-Requisitos-2018-1/Instagram/imagens/Screenshot_20180330-195633.jpg)
-
-<p align = "justify">“Além das opções de postagem tanto o Instagram quanto o SnapChat contam com filtros extras interativos sobre imagens capturadas pela câmera ”.
-
-Instagram            | Snapchat
-:-------------------------:|:-------------------------:
-![](https://raw.githubusercontent.com/wiki/Instagram-Requisitos-2018-1/Instagram/imagens/Screenshot_20180330-135136.jpg) | ![](https://raw.githubusercontent.com/wiki/Instagram-Requisitos-2018-1/Instagram/imagens/Screenshot_20180330-135117.jpg)
-
-<p align = "justify">“Além de poder tirar a foto ou gravar um vídeo no momento em que desejo postar, é possível utilizar o recurso de escolher as fotos ou vídeos a partir de minha biblioteca pessoal. No instagram, a biblioteca conta com todas as imagens salvas em meu celular, assim como o SnapChat que vem separado por meio de abas as imagens gerais, os prints e vídeos”.
-
-Instagram            | Snapchat
-:-------------------------:|:-------------------------:
-![](https://raw.githubusercontent.com/wiki/Instagram-Requisitos-2018-1/Instagram/imagens/Screenshot_20180330-202907.jpg) | ![](https://raw.githubusercontent.com/wiki/Instagram-Requisitos-2018-1/Instagram/imagens/Screenshot_20180330-134531.jpg)
-
-<p align = "justify">“Logo após selecionar a imagem ou vídeo, tenho a opção no Instagram de adicionar adesivos, escrever sobre a postagem com diferentes tipos de fontes e marcar outros usuários assim como adicionar gifs. Já no SnapChat é possível escrever sobre a postagem, recortar e transformar a imagem em um adesivo, adicionar um link a imagem e adicionar o adesivo desejado. Logo após realizar todas as edições, tanto o Instagram quanto o SnapChat possui a opção de enviar para outro usuário, salvar a postagem ou adicionar a minha história que permanecerá durante 24h na barra dos Stories presente na aplicação ”.
-
-Instagram            | Snapchat
-:-------------------------:|:-------------------------:
-![](https://raw.githubusercontent.com/wiki/Instagram-Requisitos-2018-1/Instagram/imagens/Screenshot_20180330-210255_1.jpg) | ![](https://raw.githubusercontent.com/wiki/Instagram-Requisitos-2018-1/Instagram/imagens/Screenshot_20180330-195717.jpg)
+[Cenário: Concorrência stories (Instagram x SnapChat)](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cen%C3%A1rio:-Concorr%C3%AAncia-stories-(Instagram-x-SnapChat))
 
 #### Cenário: Interação com usuários
 <p align = "justify">“As publicações podem ser encontradas tanto no feed do usuário quanto na área de pesquisas”
