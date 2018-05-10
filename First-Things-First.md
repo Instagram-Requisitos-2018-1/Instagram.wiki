@@ -18,7 +18,7 @@ Data|Autor(es)|Descrição|Versão
 4.4. [Direct](#44-direct)<br />
 4.5. [Stories](#45-stories)<br />
 4.6. [Explorar](#46-explorar)<br />
-4.7. [Total](#46-total)
+4.7. [Total](#47-total)
 5. [Resultados](#5-resultados)
 6. [Conclusão](#6-conclusão)
 
