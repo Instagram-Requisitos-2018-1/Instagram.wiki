@@ -23,7 +23,7 @@
 |**Pré-condições**|Usuário deve estar logado na aplicação <br> Usuário deve estar conectado à internet|
 |**Pós-condições**|O usuário terá sua foto ou vídeo publicada em seu feed.|
 |**Fluxo principal**|**[FP01] Este fluxo se inicia quando o usuário deseja deixar de seguir outro usuário:**<br>1.Usuário clica no ‘+’ na página principal<br>2.Usuário escolhe uma foto ou vídeo de sua galeria<br>3.Usuário edita foto escolhendo filtros e efeitos **[UC05]**<br>Usuário clica em “Postar”**[FE01]**|
-|**Fluxo Alternativo**|**[FA01]Usuário tira foto ou grava um vídeo[UC03]**<br>No passo 2 do fluxo principal o usuário tem a opção de tirar uma foto ou gravar um vídeo e retorna ao fluxo principal no passo 3.<br>**[FA02] Usuário adiciona uma legenda[UC06]**<br>No passo 4 do fluxo principal o usuário tem a opção de adicionar uma legenda e retorna ao fluxo principal no passo 4 para finalizar a postagem.<br>**[FA03] Usuário marca pessoas ou lugares[UC07]**<br>No passo 4 do fluxo principal o usuário tem a opção de marcar uma pessoa ou um lugar associado aquela postagem e retorna ao fluxo principal no passo 4 para finalizar a postagem.<br>**[FA04] Usuário compartilha com outras redes sociais (Facebook, Tumblr e Twitter)[UC08]**<br>No passo 4 do fluxo principal o usuário tem a opção de compartilhar a postagem com outras redes sociais (Facebook, Tumblr e Twitter) e retorna ao fluxo principal no passo 4 para finalizar a postagem.|
+|**Fluxo Alternativo**|**[FA01]Usuário tira foto ou grava um vídeo[UC03]**<br>No passo 2 do fluxo principal o usuário tem a opção de tirar uma foto ou gravar um vídeo e retorna ao fluxo principal no passo 3.<br>**[FA02] Usuário adiciona uma legenda[UC06]**<br>No passo 4 do fluxo principal o usuário tem a opção de adicionar uma legenda e retorna ao fluxo principal no passo 4 para finalizar a postagem.<br>**[FA03] Usuário marca pessoas ou lugares[UC07]**<br>No passo 4 do fluxo principal o usuário tem a opção de marcar uma pessoa ou um lugar associado aquela postagem e retorna ao fluxo principal no passo 4 para finalizar a postagem.<br>**[FA04] Usuário compartilha com outras redes sociais (Facebook, Tumblr e Twitter)[UC08]**<br>No passo 4 do fluxo principal o usuário tem a opção de compartilhar a postagem com outras redes sociais (Facebook,Tumblr e Twitter) e retorna ao fluxo principal no passo 4 para finalizar a postagem.|
 |**Fluxo de exceção**|**[FE01] Verificação de conexão à internet**<br>No passo 3 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se não, o sistema não permitirá que um usuário poste uma foto ou vídeo|
 
 ## UC02 - Escolher Foto/Vídeo
@@ -43,7 +43,7 @@
 |**Atores**|Usuário|
 |**Pré-condições**|Usuário deve estar logado na aplicação|
 |**Pós-condições**|O usuário terá uma foto/vídeo disponível.|
-|**Fluxo principal**|**[FP01] Este fluxo se inicia quando o usuário deseja deixar de seguir outro usuário:**<br>1.Usuário clica no ‘+’ na página principal<br>2.Usuário clica em foto/vídeo|
+|**Fluxo principal**|**[FP01] Este fluxo se inicia quando o usuário deseja deixar de seguir outro usuário:**<br>1.Usuário clica no ‘+’ na página principal<br>2.Usuário clica em foto/vídeo.|
 
 
 
@@ -54,7 +54,7 @@
 |**Atores**|Usuário|
 |**Pré-condições**|Usuário deve estar logado na aplicação e deve ter ao menos uma foto/vídeo na galeria para ser selecionada.|
 |**Pós-condições**|O usuário deve ter uma foto/vídeo da sua galeria disponível.|
-|**Fluxo principal**|**[FP01] Este fluxo se inicia quando o usuário deseja deixar de seguir outro usuário:**<br>1.Usuário clica no ‘+’ na página principal<br>2.Usuário escolhe a sua foto ou o seu vídeo para publicar|
+|**Fluxo principal**|**[FP01] Este fluxo se inicia quando o usuário deseja deixar de seguir outro usuário:**<br>1.Usuário clica no ‘+’ na página principal<br>2.Usuário escolhe a sua foto ou o seu vídeo para publicar.|
 
 ## UC05 - Editar Foto/Vídeo
  |||
@@ -95,5 +95,5 @@
 |**Pré-condições**|O usuário deve estar logado na aplicação e deve ter ao menos uma foto/vídeo.<br>O usuário deve estar na tela de edição de foto|
 |**Pós-condições**|O usuário deve ter uma foto/vídeo publicado em suas outras redes sociais|
 |**Fluxo principal**|**FP01 - Fluxo Principal**<br>Usuário avança para próxima etapa<br>Usuário clica nas redes sociais que deseja compartilhar a foto/vídeo<br>Usuário compartilha foto/vídeo|
-|**Fluxo alternativos**|**FA01 - Fluxo Alternativo**<br>No passo 2 caso o usuário ainda não tenha vinculado sua conta instagram aquela rede social selecionada, uma tela de autorização/vinculação será exibida para o usuário se autorizar, e retornar ao fluxo principal no passo 3.|
+|**Fluxo alternativos**|**FA01 - Fluxo Alternativo**<br>No passo 2 caso o usuário ainda não tenha vinculado sua conta instagram à rede social selecionada, uma tela de autorização/vinculação será exibida para o usuário se autorizar, e retornar ao fluxo principal no passo 3.|
 |**Fluxo de exceção**|**[FE01] Verificação de conexão à internet**<br>No passo 3 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se não, o sistema não permitirá que um usuário poste uma foto ou vídeo.|
