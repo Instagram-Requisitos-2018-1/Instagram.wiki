@@ -162,7 +162,7 @@ Inicialmente, para elaboração deste documento foram discutidos todos os possí
 |||
 |--|--|
 |**Sinônimo**|Pesquisar|
-|**Noção**|Página no qual o [usuário](#usuário) tem disponível em geral a [postagem](#postagem) de certos usuários públicos do instagram;<br />As publicações exibidas são baseadas nas pesquisas e principais interações do [usuário](#usuário);|
+|**Noção**|Página no qual o [usuário](#usuário) tem disponível a [postagem](#postagem) de certos usuários públicos do instagram;<br />As publicações exibidas são baseadas nas pesquisas e principais interações do [usuário](#usuário);|
 |**Impacto**|O [usuário](#usuário) pode [curtir](#curtir) e [comentar](#comentar) as [postagens](#postagem) assim como [seguir](#seguir) os [perfis](#perfil) dos [usuários](#usuario) apresentados;<br />O [usuário](#usuário) pode pesquisar outros [usuários](#usuario);|
 |||
 
