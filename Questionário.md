@@ -6,6 +6,7 @@ Data|Autor(es)|Descrição|Versão
 30/03/2018|Kamilla e Gabriela|<p align="justify">Modificações do questionário no contexto de não usuário</p>|0.2
 07/04/2018|Maria Luiza|<p align="justify">Escrita de metodologia e introdução</p>|0.3
 10/05/2018|Maria Luiza|<p align="justify">Inserção das perguntas, Resultados e conclusão</p>|0.4
+10/05/2018|Maria Luiza|<p align="justify">Inserção de novas perguntas referentes à nova funcionalidade</p>|0.4
 
 ## Sumário
 
@@ -17,6 +18,7 @@ Data|Autor(es)|Descrição|Versão
 4.2. [Perguntas para entender o perfil  dos usuários do Instagram](#42-perguntas-para-entender-o-perfil-dos-usuários-do-Instagram)<br />
 4.3. [Perguntas sobre as opiniões dos usuários a partir de sua experiência](#43-perguntas-sobre-as-opiniões-dos-usuários-a-partir-de-sua-experiência)<br />
 4.4. [Perguntas para não usuários do Instagram](#44-perguntas-para-não-usuários-do-Instagram)
+4.5. [Perguntas sobre uma nova funcionalidade](#44-perguntas-sobre-uma-nova-funcionalidade)
 5. [Resultados](#5-resultados)
 6. [Conclusão](#6-conclusão)
 
@@ -25,7 +27,7 @@ Data|Autor(es)|Descrição|Versão
 <p align="justify">Para a elicitação de requisitos o grupo optou pela realização de um questionário, já que o Instagram está entre os 5 aplicativos mais baixados no mundo, com mais de 500 milhões de usuários. Devido a esse número exorbitante de usuários, optamos por utilizar este mecanismo poderoso para elicitar requisitos entre muitos usuários.<p />
 
 ## 2. Objetivos
-<p align="justify">O objetivo de utilizar o questionário é entender os perfis dos usuários que utilizam o Instagram, ter conhecimento sobre quais funcionalidades são mais utilizadas e entender o por quê das pessoas que não utilizam a aplicação. Além de compreender melhor a usabilidade do Instagram a partir da experiência do usuário e oportunidade de sugestões dos usuários para melhoria do Instagram.<p />
+<p align="justify">O objetivo de utilizar o questionário é entender os perfis dos usuários que utilizam o Instagram, ter conhecimento sobre quais funcionalidades são mais utilizadas e entender o por quê das pessoas que não utilizam a aplicação. Além de compreender melhor a usabilidade do Instagram a partir da experiência do usuário, oportunidade de sugestões dos usuários para melhoria do Instagram e novas funcionalidades que podiam ser inseridas na aplicação.<p />
 
 ## 3. Metodologia 
 
@@ -84,6 +86,11 @@ Data|Autor(es)|Descrição|Versão
 [![](https://uploaddeimagens.com.br/images/001/410/788/original/19.jpg?1525953380)](https://uploaddeimagens.com.br/images/001/410/788/original/19.jpg?1525953380)
 
 [![](https://uploaddeimagens.com.br/images/001/410/787/original/20.jpg?1525953365)](https://uploaddeimagens.com.br/images/001/410/787/original/20.jpg?1525953365)
+
+### 4.5. Perguntas sobre uma nova funcionalidade
+[![](https://uploaddeimagens.com.br/images/001/411/064/original/25.jpg?1525965047)](https://uploaddeimagens.com.br/images/001/411/064/original/25.jpg?1525965047)
+
+[![](https://uploaddeimagens.com.br/images/001/411/066/original/26.jpg?1525965107)](https://uploaddeimagens.com.br/images/001/411/066/original/26.jpg?1525965107)
 
 ## 5. Resultados
 Além dos requisitos já levantados na Pré-Rastreabilidade com [RichPicture](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/RichPicture) e [Argumentação](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Argumenta%C3%A7%C3%A3o), foram encontrados mais requisitos com a utilização do questionário, mostrados na tabela abaixo.
