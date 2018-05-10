@@ -49,7 +49,7 @@
 ## UC03 - Editar perfil
 |||
 |--|--|
-|**Descrição**|Esta funcionalidade é responsável por editar o perfil do usuário.|
+|**Descrição**|Esta funcionalidade é responsável por editar o perfil do usuário na aplicação.|
 |**Atores**|Usuário|
 |**Pré-condições**|Usuário deve estar logado na aplicação <br> Usuário deve estar conectado à internet<br>Usuário deve estar em seu perfil|
 |**Pós-condições**|Usuário terá seus dados atualizados|
@@ -60,7 +60,7 @@
 ## UC04 - Seguir usuário
 |||
 |--|--|
-|**Descrição**|Esta funcionalidade é responsável por seguir usuário.|
+|**Descrição**|Esta funcionalidade é responsável por seguir outro usuário na aplicação.|
 |**Atores**|Usuário|
 |**Pré-condições**|Usuário deve estar logado na aplicação <br> Usuário deve estar conectado à internet|
 |**Pós-condições**|Usuário estará seguindo o usuário que deseja, caso este seja um perfil público, e caso seja um perfil privado, uma solicitação será enviada|
