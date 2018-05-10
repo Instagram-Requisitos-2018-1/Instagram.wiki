@@ -17,7 +17,7 @@ Data|Autor(es)|Descrição|Versão
 4.1. [Pergunta sobre utilização do Instagram](#41-pergunta-sobre-utilização-do-Instragram)<br/> 
 4.2. [Perguntas para entender o perfil  dos usuários do Instagram](#42-perguntas-para-entender-o-perfil-dos-usuários-do-Instagram)<br />
 4.3. [Perguntas sobre as opiniões dos usuários a partir de sua experiência](#43-perguntas-sobre-as-opiniões-dos-usuários-a-partir-de-sua-experiência)<br />
-4.4. [Perguntas para não usuários do Instagram](#44-perguntas-para-não-usuários-do-Instagram)
+4.4. [Perguntas para não usuários do Instagram](#44-perguntas-para-não-usuários-do-Instagram)<br />
 4.5. [Perguntas sobre uma nova funcionalidade](#44-perguntas-sobre-uma-nova-funcionalidade)
 5. [Resultados](#5-resultados)
 6. [Conclusão](#6-conclusão)
