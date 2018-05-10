@@ -3,7 +3,7 @@
 Data|Autor(es)|Descrição|Versão
 -|-|-|-
 28/03/2018|Maria Luiza, Natalia, Andrew e Gabriela|<p align="justify">Criação do questionário </p>|0.1
-30/03/2018|Kamilla e Gabriela|<p align="justify">Modificações do questionário </p>|0.2
+30/03/2018|Kamilla e Gabriela|<p align="justify">Modificações do questionário no contexto de não usuário</p>|0.2
 07/04/2018|Maria Luiza|<p align="justify">Escrita de metodologia e introdução</p>|0.3
 10/05/2018|Maria Luiza|<p align="justify">Inserção das perguntas, Resultados e conclusão</p>|0.4
 
