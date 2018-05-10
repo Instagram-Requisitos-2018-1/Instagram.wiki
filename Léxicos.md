@@ -262,7 +262,7 @@ Inicialmente, para elaboração deste documento foram discutidos todos os possí
 |||
 |--|--|
 |**Noção**|São ações relacionadas ao [usuário](#usuario) e seus seguidores;<br />Nesta página existem duas abas, no qual está referenciando as interações do [usuário](#usuario) assim como as interações dos seguidores deste [usuário](#usuario);|
-|**Impacto**|As ações de curtir, comentar, marcar [usuário](#usuario) estão todas registradas na aba de interações ‘Você’;<br />As ações dos seguidores do [usuário](#usuario) que envolvem curtida, comentário e curtidas em comentários estão presentes na aba ‘Seguidores’;<br />No momento em que o [usuário](#usuario) ou seu seguidor interage com uma [postagem](#postagem), cada ação é apresentada nesta aba de acordo com o tempo no qual determinada ação foi realizada;<br />Esta página é atualizada a todo momento no qual ações anteriores são substituídas por ações recentes;|
+|**Impacto**|As ações de curtir, comentar, marcar [usuário](#usuario) estão todas registradas na aba de interações "Você";<br />As ações dos seguidores do [usuário](#usuario) que envolvem curtida, comentário e curtidas em comentários estão presentes na aba ‘Seguidores’;<br />No momento em que o [usuário](#usuario) ou seu seguidor interage com uma [postagem](#postagem), cada ação é apresentada nesta aba de acordo com o tempo no qual determinada ação foi realizada;<br />Esta página é atualizada a todo momento no qual ações anteriores são substituídas por ações recentes;|
 |||
 
 ### Reportar
