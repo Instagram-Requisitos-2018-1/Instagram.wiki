@@ -93,7 +93,7 @@ Data|Autor(es)|Descrição|Versão
 [![](https://uploaddeimagens.com.br/images/001/411/066/original/26.jpg?1525965107)](https://uploaddeimagens.com.br/images/001/411/066/original/26.jpg?1525965107)
 
 ## 5. Resultados
-Além dos requisitos já levantados na Pré-Rastreabilidade com [RichPicture](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/RichPicture) e [Argumentação](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Argumenta%C3%A7%C3%A3o), foram encontrados mais requisitos com a utilização do questionário, mostrados na tabela abaixo.Nossos resultados foram baseados na resposta de 139 participantes do questionário elaborado
+Além dos requisitos já levantados na Pré-Rastreabilidade com [RichPicture](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/RichPicture) e [Argumentação](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Argumenta%C3%A7%C3%A3o), foram encontrados mais requisitos com a utilização do questionário, mostrados na tabela abaixo.
 
 Requisitos|Tipo
 -|-
@@ -102,6 +102,7 @@ Recomendar seguidores|Funcional
 Divulgar através da funcionalidade shopping|Funcional
 Usabilidade|Não Funcional
 
+Nossos resultados foram baseados na resposta de 139 participantes do questionário elaborado
 
 ## 6. Conclusão
 <p align="justify">A utilização do questionário foi de extrema importância para confirmar os requisitos já levantados na Pré Rastreabilidade e atingir os objetivos estabelecidos neste documento.</p>
