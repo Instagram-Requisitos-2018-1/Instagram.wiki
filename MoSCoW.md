@@ -8,8 +8,8 @@
 |31/03/2018|Maria Luiza e Natalia|0.6|Refatoração do Moscow|
 |01/04/2018|Gabriela Moraes|0.7||
 |01/04/2018|Andrew Lucas|0.8||
-|04/04/2018|Andrew Lucas|0.9||
-|10/05/2018|Kamilla Costa|1.0||
+|04/04/2018|Andrew Lucas|1.0||
+|10/05/2018|Kamilla Costa|2.0||
 
 # MoSCoW
 
