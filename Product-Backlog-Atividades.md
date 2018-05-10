@@ -10,9 +10,9 @@
 - [US80 - Denunciar um perfil](#us80---denunciar-um-perfil)
 
 ### US75 - Visualizar atividade dos seguidores
-* [ ] Devem ser exibidas as interações de quem o usuário segue.
+* [ ] Devem ser exibidas as interações de quem o usuário segue na aplicação.
 * [ ] A publicação que o seguidor interagiu pode ser acessada através do painel de atividade.
-* [ ] O perfil do seguidor pode ser acessado através do nome de usuário dele no painel de atividade.
+* [ ] O perfil do seguidor pode ser acessado através do nome de usuário dele no painel de atividades.
 
 ### US76 - Visualizar própria atividade
 * [ ] Devem ser exibidas as interações do próprio usuário.
