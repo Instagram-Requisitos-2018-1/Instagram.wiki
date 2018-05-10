@@ -92,7 +92,7 @@
 |**Atores**|Usuário|
 |**Pré-condições**|O usuário deve estar logado na aplicação e deve ter capturado uma foto/vídeo|
 |**Pós-condições**|O usuário deverá a foto/vídeo capturado salvo na sua galeria|
-|**Fluxo principal**|1. O usuário clica em “Salvar” no canto inferior esquerdo da página<br>2. Foto/vídeo é salvo na galeria|
+|**Fluxo principal**|1. O usuário clica em “Salvar” no canto inferior direito da página<br>2. Foto/vídeo é salvo na galeria|
 
 ## UC08 - Visualizar Stories Publicado
 |||
