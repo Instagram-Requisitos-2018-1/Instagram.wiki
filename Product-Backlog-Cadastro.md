@@ -15,7 +15,7 @@
 * [ ] A funcionalidade deve direcionar o usuário para a tela inicial da aplicação.
 
 ### US02 - Me cadastrar utilizando os dados da minha conta Facebook
-* [ ] A funcionalidade deve exibir a opção de se cadastrar um novo usuário por meio do vínculo com uma conto do Facebook.
+* [ ] A funcionalidade deve exibir a opção de se cadastrar um novo usuário por meio do vínculo com uma conta do Facebook.
 * [ ] A funcionalidade deve vincular as duas contas e utilizar as informações pessoais para criação de conta.
 * [ ] A funcionalidade deve exibir tela de configuração de senha e nome de usuário.
 * [ ] A funcionalidade deve exibir opção de adicionar foto de perfil.
