@@ -4,7 +4,7 @@ Data|Autor(es)|Descrição|Versão
 -|-|-|-
 09/03/2018|Maria Luiza, Andrew e Gabriela|<p align="justify">Versões 1.0 dos RichPictures</p>|0.1
 20/03/2018|Maria Luiza, Andrew, Gabriela, Natália, Gabriela, Kamilla|<p align="justify">Versões 2.0 dos RichPictures</p>|0.2
-
+10/05/2018|Kamilla Costa|<p align="justify">Versões 3.0 dos RichPictures</p>|0.2
 ## Sumário
 
 1. [Introdução](#1-introdução)  
