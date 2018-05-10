@@ -11,7 +11,7 @@
 ### US70 - Pesquisar usuário
 * [ ] Deve ser exibida uma caixa de texto para o usuário digitar o nome que deseja procurar
 * [ ] Devem ser exibidas sugestões de pessoas ao clicar na caixa de texto
-* [ ] No caso de conta oficial deve ser exibido um ícone ao lado do nome
+* [ ] No caso de conta oficial deve ser exibido um ícone ao lado do nome usuário pesquisado
 * [ ] Deve ser exibido a quantidade de posts novos dos usuários sugeridos
 * [ ] Ao clicar em um usuário deve ser exibido seu perfil
 
