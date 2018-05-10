@@ -37,11 +37,11 @@
 ## UC02 - Alterar nome do grupo
  |||
 |--|--|
-|**Descrição**|Esta funcionalidade é responsável por alterar nome do grupo criado no direct da aplicação|
+|**Descrição**|Esta funcionalidade é responsável por alterar nome do grupo criado no direct da aplicação Instagram|
 |**Atores**|Usuário|
 |**Pré-condições**|Usuário deve estar logado na aplicação <br> Usuário deve estar conectado à internet|
 |**Pós-condições**|Nome do grupo é alterado|
-|**Fluxo principal**|**[FP01] Este fluxo se inicia quando o usuário deseja alterar nome do grupo no direct:**<br>1. O Usuário deve clicar no ícone de configurações de grupo (i)<br>2. Usuário deve inserir novo nome referente ao grupo na primeira linha existente na página de configurações **[FE01]**|
+|**Fluxo principal**|**[FP01] Este fluxo se inicia quando o usuário deseja alterar nome do grupo no direct:**<br>1. O Usuário deve clicar no ícone de configurações de grupo "(i)" <br>2. Usuário deve inserir novo nome referente ao grupo na primeira linha existente na página de configurações **[FE01]**|
 |**Fluxo de exceção**|**[FE01] Verificação de conexão à internet**<br>No passo 2 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se não, o nome do grupo só poderá ser alterado no momento em que o usuário obtiver conexão com a internet.|
 
 ## UC03 - Adicionar pessoas
