@@ -22,13 +22,14 @@ Data|Autor(es)|Descrição|Versão
 
 ## 1. Introdução
 
-Para a elicitação de requisitos o grupo optou pela realização de um questionário, já que o Instagram está entre os 5 aplicativos mais baixados no mundo, com mais de 500 milhões de usuários. Devido a esse número exorbitante de usuários, optamos por utilizar este mecanismo poderoso para elicitar requisitos entre muitos usuários.
+<p align="justify">Para a elicitação de requisitos o grupo optou pela realização de um questionário, já que o Instagram está entre os 5 aplicativos mais baixados no mundo, com mais de 500 milhões de usuários. Devido a esse número exorbitante de usuários, optamos por utilizar este mecanismo poderoso para elicitar requisitos entre muitos usuários.<p />
 
 ## 2. Objetivos
+<p align="justify">O objetivo de utilizar o questionário é entender os perfis dos usuários que utilizam o Instagram, ter conhecimento sobre quais funcionalidades são mais utilizadas e entender o por quê das pessoas que não utilizam a aplicação. Além de compreender melhor a usabilidade do Instagram a partir da experiência do usuário e oportunidade de sugestões dos usuários para melhoria do Instagram.<p />
 
 ## 3. Metodologia 
 
-O questionário foi elaborado pela plataforma Formulários Google, inicialmente com perguntas voltadas somente para usuários do Instagram buscando informações sobre a usabilidade das funcionalidades do aplicativo, feitas pelos membros do grupo: Maria Luiza, Andrew, Natália e Gabriela. Depois foi validado com o grupo sendo acrescentado perguntas para não usuários e mais perguntas sobre a usabilidade. 
+<p align="justify">O questionário foi elaborado pela plataforma Formulários Google, inicialmente com perguntas voltadas somente para usuários do Instagram buscando informações sobre a usabilidade das funcionalidades do aplicativo, feitas pelos membros do grupo: Maria Luiza, Andrew, Natália e Gabriela. Depois foi validado com o grupo sendo acrescentado perguntas para não usuários e mais perguntas sobre a usabilidade.<p />
 
 ## 4. Perguntas
 
@@ -96,4 +97,4 @@ Usabilidade|Não Funcional
 
 
 ## 6. Conclusão
-<p align="justify">A utilização do questionário foi de extrema importância para confirmar os requisitos já levantados na Pré Rastreabilidade, entender os perfis dos usuários que utilizam o Instagram, ter conhecimento sobre quais funcionalidades são mais utilizadas e entender o por quê das pessoas que não utilizam a aplicação. Além de compreender melhor a usabilidade do Instagram a partir da experiência do usuário e oportunidade de sugestões dos usuários para melhoria do Instagram.</p>
+<p align="justify">A utilização do questionário foi de extrema importância para confirmar os requisitos já levantados na Pré Rastreabilidade e atingir os objetivos estabelecidos neste documento.</p>
