@@ -1,4 +1,4 @@
-#### Cenário: Postar Foto e Vídeo
+
 <p align = "justify">“A tela inicial da aplicação mostra o feed e os stories, você tem a opção de ver o seu perfil, explorar publicações, hashtags, outros perfis, etc., a opção de ver notificações e de adicionar novas postagens”.
 
 ![](https://raw.githubusercontent.com/wiki/Instagram-Requisitos-2018-1/Instagram/imagens/WhatsApp_Image_2018-03-27_at_22.00.33.jpeg)
