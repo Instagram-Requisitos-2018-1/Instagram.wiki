@@ -19,13 +19,13 @@ Data|Autor(es)|Descrição|Versão
 5. [Conclusão](#5-conclusão)
 
 ## 1. Introdução
-<p align="justify"><p/>
+<p align="justify">A Pré-Rastreabilidade, que é o estudo do domínio a fim de levantar os requisitos. Para isso podem ser aplicadas diversas técnicas, variando de acordo com o contexto e os envolvidos. Duas técnicas foram abordadas neste projeto, como as práticas de Rich Pictures e os modelos de Argumentação.<p/>
 
 ## 2. Objetivos
-<p align="justify"><p /> 
+<p align="justify">O objetivo da utilização da técnica de Argumentação é trazer uma visão mais técnica e complexa de resolução de conflitos entre argumentos utilizados em um determinado domínio que será analisado para o levantamento de requisitos.<p /> 
 
 ## 3. Metodologia 
-<p align="justify"><p /> 
+<p align="justify">Foram feitos os argumentos por parte de cada membro do grupo para cada tema proposto e com esses argumentos foram feitos os diagramas para cada um deles.<p /> 
 
 ## 4. Argumentação
 
@@ -64,6 +64,6 @@ Data|Autor(es)|Descrição|Versão
 [![](https://uploaddeimagens.com.br/images/001/410/935/original/Argumentacao-direct.png?1525960824)](https://uploaddeimagens.com.br/images/001/410/935/original/Argumentacao-direct.png?1525960824) 
 
 ## 5. Conclusão
-<p align="justify"><p />
+<p align="justify">Foi importante para a solução de conflitos sobre temas relevantes do domínio em questão. A argumentação se mostrou uma arma poderosa para conflitos de argumentos de um determinado tema.<p />
 
 
