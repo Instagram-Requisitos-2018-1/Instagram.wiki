@@ -2,7 +2,7 @@
 
 Data|Autor(es)|Descrição|Versão
 -|-|-|-
-20/03/2018|Maria Luiza e Andrew|<p align="justify">Argumentação Diferencial e de Dinehiro</p>|0.1
+20/03/2018|Maria Luiza e Andrew|<p align="justify">Argumentação Diferencial e de Dinheiro</p>|0.1
 20/03/2018|Maria Luiza, Andrew, Natália, Gabriela, Kamilla, Lucas Penido e Lucas Lermen|<p align="justify">Demais argumentaões</p>|0.2
 21/03/2018|Maria Luiza e Andrew|<p align="justify">Todos os diagramas</p>|0.3
 10/05/2018|Kamilla|<p align="justify">Inserção dos argumentos e dos diagramas</p>|0.4
