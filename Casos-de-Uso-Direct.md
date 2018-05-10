@@ -117,7 +117,7 @@
 |**Pré-condições**|Usuário deve estar logado na aplicação <br> Usuário deve estar conectado à internet|
 |**Pós-condições**|Usuário consegue curtir o comentário de outro usuário|
 |**Fluxo principal**|**[FP01] Este fluxo se inicia quando o usuário deseja curtir o comentário de outro usuário  no chat do direct:**<br>1. O Usuário deve estar conversando com outro usuário pelo direct<br>2. O Usuário clica no ícone de curtir que possui a forma de um coração e interage com o comentário do outro usuário **[FE01]**|
-|**Fluxo de exceção**|**[FE01] Verificação de conexão à internet:**<br>	No passo 2 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se não, o usuário não conseguirá curtir o comentário do outro usuário no chat|
+|**Fluxo de exceção**|**[FE01] Verificação de conexão à internet:**<br>	No passo 2 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se não, o usuário não conseguirá curtir o comentário do outro usuário no chat.|
 		
 ## UC10 - Bloquear usuário.
 |||
@@ -127,7 +127,7 @@
 |**Pré-condições**|Usuário deve estar logado na aplicação <br> Usuário deve estar conectado à internet|
 |**Pós-condições**|Usuário consegue bloquear outro usuário no direct|
 |**Fluxo principal**|**[FP01] Este fluxo se inicia quando o usuário deseja bloquear outro usuário  no chat do direct:**<br>1. O Usuário deve entrar no chat do usuário que deseja bloquear<br>2. O Usuário deve clicar no ícone de configurações (i)<br>3. Em seguida o usuário deve clicar em ‘Bloquear usuário’. Logo o usuário estará bloqueado **[FE01]**|
-|**Fluxo de exceção**|**[FE01] Verificação de conexão à internet:**<br>No passo 3 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se não, o usuário não conseguirá bloquear outro usuário no chat|
+|**Fluxo de exceção**|**[FE01] Verificação de conexão à internet:**<br>No passo 3 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se não, o usuário não conseguirá bloquear outro usuário no chat.|
 
 ## UC11 - Denunciar Usuário.
 |||
@@ -136,7 +136,7 @@
 |**Atores**|Usuário|
 |**Pré-condições**|Usuário deve estar logado na aplicação <br> Usuário deve estar conectado à internet|
 |**Pós-condições**|Usuário recebe uma notificação perguntando se é Spam ou Impróprio<br>Usuário denuncia outro usuário|
-|**Fluxo principal**|**[FP01]Este fluxo se inicia quando o usuário deseja denunciar outro usuário no chat do direct:**<br>1. O Usuário deve entrar no chat do usuário que deseja denunciar<br>2. O Usuário deve clicar no ícone de configurações de grupo (i)<br>3. Em seguida o usuário deve clicar em ‘Denunciar...’<br>4. Usuário é notificado perguntando se a denúncia é em relação a spam ou conteúdo impróprio<br>5. Denuncia é realizada **[FE01]**|
+|**Fluxo principal**|**[FP01]Este fluxo se inicia quando o usuário deseja denunciar outro usuário no chat do direct:**<br>1. O Usuário deve entrar no chat do usuário que deseja denunciar<br>2. O Usuário deve clicar no ícone de configurações de grupo "(i)"<br>3. Em seguida o usuário deve clicar em ‘Denunciar...’<br>4. Usuário é notificado perguntando se a denúncia é em relação a spam ou conteúdo impróprio<br>5. Denuncia é realizada **[FE01]**|
 |**Fluxo de exceção**|**[FE01] Verificação de conexão à internet:**<br>No passo 5 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se não, o usuário não conseguirá denunciar outro usuário no chat.|
 
 ## UC12 - Selecionar usuário para iniciar chat.
