@@ -13,5 +13,5 @@
 * [ ] A funcionalidade deve direcionar o usuário para a tela inicial da aplicação.
 
 ### US04 - Realizar login utilizando o Facebook
-* [ ] A funcionalidade deve exibir um botão que permite ao usuário se logar na aplicação por meio do vínculo com o Facebook.
+* [ ] A funcionalidade deve exibir um botão que permite ao usuário se logar na aplicação por meio do vínculo de uma conta do Facebook.
 * [ ] A funcionalidade deve direcionar o usuário para a tela inicial da aplicação.
