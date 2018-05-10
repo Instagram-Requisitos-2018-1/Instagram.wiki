@@ -192,4 +192,9 @@
 |11|Salvar vídeos após publicar|x||||||
 |12|Mostrar status da atividade|x|||||
 
+#### Funcionalidades do tópico 'Suporte' da página 'Opções'
+|ID|Descrição|Must|Should|Could|Would|Justificativa|
+|--|--|--|--|--|--|--|
+|1|Central de Ajuda|x|||||
+|2|Relatar um problema|x||||||
 
