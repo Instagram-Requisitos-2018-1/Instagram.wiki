@@ -7,6 +7,8 @@
 |30/03/2018|Lucas Lermen|Interação com usuários|0.4|
 |01/04/2018|Lucas Penido|Cenário: Direct (mensagens)|0.5|
 |10/05/2018|Kamilla Costa|Adicionando estrutura de documento e linkando páginas de análises|0.6|
+|10/05/2018|Maria Luiza|Adicionando resultados|0.7|
+
 # Sumário
 1. [Introdução](#1-introdução)  
 1.1. [Propósito](#11-propósito)  
@@ -43,7 +45,25 @@
 [Cenário: Direct (mensagens)](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cen%C3%A1rio:-Direct-(mensagens))
 
 ## 5. Resultados
-<p align="justify">Com a análise feita, foram realizados 5 análises de protocolo, fazendo com que as interações feitas entre o usuário e alguns fluxos de navegação fosse bem compreendidos.
+<p align="justify">Com a análise feita, foram realizados 5 análises de protocolo, fazendo com que as interações feitas entre o usuário e alguns fluxos de navegação fosse bem compreendidos. Os requisitos encontrados com essa técnica estão elicitados abaixo na tabela.<p />
+
+Requisitos|Tipo|Cenário
+-|-|-
+Aplicar filtros no stories|Funcional|Cenário Concorrência de Stories
+Aplicar efeitos nos stories|Funcional|Cenário Concorrência de Stories
+Escolher foto/vídeo para postar no stories|Funcional|Cenário Concorrência de Stories
+Escolher foto/vídeo para postar no feed|Funcional|Cenário de Postar foto/vídeo
+Aplicar efeitos na foto/vídeo|Funcional|Cenário de Postar foto/vídeo
+Ajustar foto/vídeo|Funcional|Cenário de Postar foto/vídeo
+Adicionar legenda na postagem|Funcional|Cenário de Postar foto/vídeo
+Escolher pessoa para compartilhar postagem|Funcional|Cenário de Interação com usuários
+Criar grupo no direct|Funcional|Cenário de Direct
+Enviar foto/vídeo no direct|Funcional|Cenário de Direct
+Responder stories pelo direct|Funcional|Cenário de Direct
+Curtir mensagem|Funcional|Cenário de Direct
+Compartilhar stories|Funcional|Cenário de Direct
+Selecionar um usuário para mandar um direct|Funcional|Cenário de Direct
+Enviar stories no direct|Funcional|Cenário de Direct
 
 ## 6. Conclusões
 <p align="justify">Ao decorrer da análise de protocolo foi possível elicitar o fluxo de navegação existente para cada um dos cenários explorados.
