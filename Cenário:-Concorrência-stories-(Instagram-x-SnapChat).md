@@ -1,4 +1,4 @@
-#### Cenário: Concorrência stories (Instagram x SnapChat)
+
 <p align = "justify">“Estas são as telas iniciais de ambos aplicativos, no qual a tela inicial do instagram apresenta no canto superior um ícone contendo minha foto e um sinal de adição ( + ) indicando onde devo clicar caso deseje adicionar uma foto ou vídeo para permanecer na barra de stories durante 24h. Já no aplicativo SnapChat, ao clicar no ícone da aplicação em sua área de trabalho, automaticamente sou direcionado a área de postagem (câmera) ”.
 
 Instagram            | Snapchat
