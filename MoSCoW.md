@@ -175,3 +175,21 @@
 |11|Usuários bloqueados|x||||||
 |12|Mudar para perfil comercial|x|||||
 |13|Conta Privada x Conta Publica|x||||||
+
+#### Funcionalidades do tópico 'Configurações' da página 'Opções'
+|ID|Descrição|Must|Should|Could|Would|Justificativa|
+|--|--|--|--|--|--|--|
+|1|Contas Vinculadas||x||||
+|2|Contatos|||x||||
+|3|Idioma|x||||||
+|4|Notificações push|x|||||
+|5|Notificação por email e sms||||||x|
+|6|Uso de dados de celular|x||||||
+|7|Comentários|x|||||
+|8|Atualização de aplicativos||x|||||
+|9|salvar fotos originais|x|||||
+|10|salvar fotos publicadas|x||||||
+|11|Salvar vídeos após publicar|x||||||
+|12|Mostrar status da atividade|x|||||
+
+
