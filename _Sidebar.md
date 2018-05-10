@@ -8,6 +8,7 @@
 #### Módulo 3 - Elicitação
 - [:pencil: Questionário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Questionário)
 - [:page_facing_up: Análise de Protocolo](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Análise-de-Protocolo)
+#### Priorização
 - [:page_with_curl: MoSCoW](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/MoSCoW)
 - [:page_with_curl: First Things First](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/First-Things-First)
 #### Módulo 4 - Modelagem
