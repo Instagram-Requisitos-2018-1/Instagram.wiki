@@ -30,7 +30,7 @@ Data|Autor(es)|Descrição|Versão
 <p align="justify">O presente busca identificar requisitos que não são tratados diretamente nas especificações de caso de uso, como requisitos não funcionais, requisitos legais e reguladores, atributos de qualidade, requisitos de compatibilidade e restrições de design entre outros requisitos do aplicativo Instagram.
 
 ### 1.1. Finalidade
-<p align="justify">Este documento tem como finalidade definir os requisitos do Instagram que não são imediatamente identificados nas Especificação de Casos de Uso. Esses dois documentos, unidos,  agrupam todo o conjunto de requisitos do sistema
+<p align="justify">Este documento tem como finalidade definir os requisitos do Instagram que não são imediatamente identificados nas Especificação de Casos de Uso. Esses dois documentos, unidos,  agrupam todo o conjunto de requisitos do sistema.
 
 ### 1.2. Escopo
 <p align="justify">O Instagram é uma rede social online com foco no compartilhamento de fotos e vídeos entre seus usuários.
