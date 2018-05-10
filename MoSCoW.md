@@ -9,6 +9,7 @@
 |01/04/2018|Gabriela Moraes|0.7||
 |01/04/2018|Andrew Lucas|0.8||
 |04/04/2018|Andrew Lucas|0.9||
+|10/05/2018|Kamilla Costa|1.0||
 
 # MoSCoW
 
@@ -137,3 +138,15 @@
 |1|Visualizar atividade dos seguidores||x||||
 |2|Visualizar própria atividade||x|||||
 |3|Receber notificações||x|||||
+
+#### Funcionalidades de 'Editar Perfil' dá página de Perfil do usuário
+|ID|Descrição|Must|Should|Could|Would|Justificativa|
+|--|--|--|--|--|--|--|
+|1|Alterar Foto|x|||||
+|2|Alterar Nome||x|||||
+|3|Adicionar/Alterar Site|||x||||
+|4|Adicionar/Alterar Biografia||||x||
+|5|Experimentar Ferramentas de negócio (Perfil Comercial)|||x||||
+|6|Editar Email||x|||||
+|7|Editar número de telefone||x||||
+|8|Editar Gênero|x||||||
