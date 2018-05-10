@@ -14,9 +14,6 @@
    
 [![](https://uploaddeimagens.com.br/images/001/410/895/full/Argumentacao-diferencial.png?1525959086)](https://uploaddeimagens.com.br/images/001/410/895/full/Argumentacao-diferencial.png?1525959086) 
 
-
-
-
 #### Argumentação Dinheiro
 - i(p1): Comerciantes se beneficiam da aplicação promovendo seus produtos através de anúncios.
 - i(p2): Usuários não gostam de excesso de anúncios.
