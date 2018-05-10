@@ -28,7 +28,7 @@
 <p align="justify">O objetivo pretendido com a produção deste artefato é aplicar modelagem de requisitos que sejam capazes de representar características ou comportamentos do software estudado por meio da implementação da análise de protocolo, utilizados para elicitar o fluxo da aplicação.
 
 ## 3. Metodologia
-<p align="justify">Inicialmente, para elaboração deste documento foram discutidos todos os possíveis cenários dispostos na aplicação que poderíamos navegar e registrar seu fluxo, em seguida nos dividimos para a realização dos mesmos de modo que todos fossem apresentados da forma mais clara possível.
+<p align="justify">Inicialmente, para elaboração deste documento foram discutidos os cenários dispostos na aplicação que poderíamos navegar e registrar seu fluxo, em seguida nos dividimos para a realização dos mesmos de modo que todos fossem apresentados da forma mais clara possível.
 
 ## 4. Análises de Protocolo
 
