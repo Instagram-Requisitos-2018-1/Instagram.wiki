@@ -15,7 +15,8 @@ Data|Autor(es)|Descrição|Versão
 4.2. [App v2.0](#42-app-v2.0)<br />
 4.3. [Postagem v1.0](#43-postagem-v1.0)<br />
 4.4. [Postagem v2.0](#44-postagem-v2.0)<br />
-4.5. [Usuário v1.0](#45-usuário-v2.0)
+4.5. [Usuário v1.0](#45-usuário-v2.0)<br />
+4.6. [Usuário Comerciante v1.0](#46-usuárioComerciante-v1.0)
 5. [Resultados](#5-resultados)
 6. [Conclusão](#6-conclusão)
 
