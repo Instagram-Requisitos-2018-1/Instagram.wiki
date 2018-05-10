@@ -198,3 +198,12 @@
 |1|Central de Ajuda|x|||||
 |2|Relatar um problema|x||||||
 
+
+#### Funcionalidades do tópico 'Configurações' da página 'Opções'
+|ID|Descrição|Must|Should|Could|Would|Justificativa|
+|--|--|--|--|--|--|--|
+|1|Anúncios||x||||
+|2|Blogue||x|||||
+|3|Política de Privacidade|x||||||
+|4|Termos|x|||||
+|5|Bibliotecas de código aberto||x|||||
