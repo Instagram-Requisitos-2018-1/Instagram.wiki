@@ -72,4 +72,4 @@ Inicialmente, dividimos as funcionalidades do [Moscow](https://github.com/Instag
 |US13|2|Alterar perfil (CRUD de perfil)|
 
 ## 6. Conclusão
-<p align="justify">Obtivemos 80 Histórias de Usuário com seus respectivos critérios de aceitação e  o planejamento da Sprint 1.
+<p align="justify">Obtivemos 80 Histórias de Usuário com seus respectivos critérios de aceitação e o planejamento da Sprint 1.
