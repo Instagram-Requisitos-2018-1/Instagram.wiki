@@ -43,7 +43,7 @@ Data|Autor(es)|Descrição|Versão
 ## 3. Metodologia
 Inicialmente, foi feita uma análise da documentação de [Central de Ajuda](https://help.instagram.com) para analisar os suportes e políticas de privacidade garantida pelo aplicativo. Com isso, foi dividido em metas, operacionalização e propagação por metas, a fim de construir os diagramas.  
   
-[![](https://uploaddeimagens.com.br/images/001/406/166/original/NFRplanilha.png?1525702873)](https://uploaddeimagens.com.br/images/001/406/166/original/NFRplanilha.png?1525702873)  
+[![](https://uploaddeimagens.com.br/images/001/410/842/original/metasaqui.jpg?1525956453)](https://uploaddeimagens.com.br/images/001/410/842/original/metasaqui.jpg?1525956453)  
 
 ## 4. NFR
 
