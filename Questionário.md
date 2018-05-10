@@ -5,7 +5,7 @@ Data|Autor(es)|Descrição|Versão
 28/03/2018|Maria Luiza, Natalia, Andrew e Gabriela|<p align="justify">Criação do questionário </p>|0.1
 30/03/2018|Kamilla e Gabriela|<p align="justify">Modificações do questionário </p>|0.2
 07/04/2018|Maria Luiza|<p align="justify">Escrita de metodologia e introdução</p>|0.3
-10/05/2018|Maria Luiza|<p align="justify">Inserção das perguntas</p>|0.4
+10/05/2018|Maria Luiza|<p align="justify">Inserção das perguntas, Resultados e conclusão</p>|0.4
 
 ## Sumário
 
@@ -13,10 +13,10 @@ Data|Autor(es)|Descrição|Versão
 2. [Objetivos](#2-objetivos)  
 3. [Metodologia](#3-metodologia)  
 4. [Perguntas](#4-perguntas)<br/>
-4.1. [Pergunta sobre utilização do Instagram](#41-pergunta-sobre-utilização-do-instragram)<br/> 
-4.2. [Perguntas para entender o perfil  dos usuários do Instagram](#42-perguntas-para-entender-o-perfil-dos-usuários-do-instagram)<br />
+4.1. [Pergunta sobre utilização do Instagram](#41-pergunta-sobre-utilização-do-Instragram)<br/> 
+4.2. [Perguntas para entender o perfil  dos usuários do Instagram](#42-perguntas-para-entender-o-perfil-dos-usuários-do-Instagram)<br />
 4.3. [Perguntas sobre as opiniões dos usuários a partir de sua experiência](#43-perguntas-sobre-as-opiniões-dos-usuários-a-partir-de-sua-experiência)<br />
-4.4. [Perguntas para não usuários do Instagram](#44-perguntas-para-não-usuários-do-instagram)
+4.4. [Perguntas para não usuários do Instagram](#44-perguntas-para-não-usuários-do-Instagram)
 5. [Resultados](#5-resultados)
 6. [Conclusão](#6-conclusão)
 
@@ -96,4 +96,4 @@ Usabilidade|Não Funcional
 
 
 ## 6. Conclusão
-<p align="justify">A utilização do questionário foi de extrema importância para confirmar os requisitos já levantados na Pré Rastreabilidade, entender os perfis dos usuários que utilizam o Instagram, ter conhecimento sobre quais funcionalidades são mais utilizadas e entender o por quê das pessoas que não utilizam a aplicação. Além de compreender melhor a usabilidade do Instagram a partir da experiência do usuário e oportunidade de sugestões dos usuários para melhoria do Instagram.
+<p align="justify">A utilização do questionário foi de extrema importância para confirmar os requisitos já levantados na Pré Rastreabilidade, entender os perfis dos usuários que utilizam o Instagram, ter conhecimento sobre quais funcionalidades são mais utilizadas e entender o por quê das pessoas que não utilizam a aplicação. Além de compreender melhor a usabilidade do Instagram a partir da experiência do usuário e oportunidade de sugestões dos usuários para melhoria do Instagram.</p>
