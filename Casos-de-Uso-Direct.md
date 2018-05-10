@@ -47,11 +47,11 @@
 ## UC03 - Adicionar pessoas
  |||
 |--|--|
-|**Descrição**|Esta funcionalidade é responsável por adicionar pessoas ao grupo no direct da aplicação|
+|**Descrição**|Esta funcionalidade é responsável por adicionar pessoas ao grupo no direct da aplicação Instagram|
 |**Atores**|Usuário|
 |**Pré-condições**|Usuário deve estar logado na aplicação <br> Usuário deve estar conectado à internet <br> Usuário deve estar inserido em um grupo na aplicação|
 |**Pós-condições**|Pessoas são adicionadas ao grupo<br>Usuário e outras pessoas podem conversar na mesma aba do chat|
-|**Fluxo principal**|**[FP01] Este fluxo se inicia quando o usuário deseja adicionar pessoas ao grupo no direct:**<br>1. O Usuário deve clicar no ícone do direct<br>2. O Usuário deve clicar no ícone de configurações de grupo (i)<br>3. Usuário seleciona os usuários que deseja que façam parte do grupo<br>4. Usuário é notificado antes de concluir a ação de que o novo usuário inserido poderá ter acesso a todas as mensagens anteriores<br>5. Usuário adiciona novas pessoas ao grupo **[FE01]**|
+|**Fluxo principal**|**[FP01] Este fluxo se inicia quando o usuário deseja adicionar pessoas ao grupo no direct:**<br>1. O Usuário deve clicar no ícone do direct<br>2. O Usuário deve clicar no ícone de configurações de grupo "(i)"<br>3. Usuário seleciona os usuários que deseja que façam parte do grupo<br>4. Usuário é notificado antes de concluir a ação de que o novo usuário inserido poderá ter acesso a todas as mensagens anteriores<br>5. Usuário adiciona novas pessoas ao grupo **[FE01]**|
 |**Fluxo Alternativo**|**[FA01]Usuário deve deslizar para a esquerda quando se encontra no feed**<br>O próximo passo é retornado ao passo 2 do fluxo principal|
 |**Fluxo de exceção**|**[FE01] Verificação de conexão à internet**<br>No passo 2 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se não, o nome do grupo só poderá ser alterado no momento em que o usuário obtiver conexão com a internet.|
 
