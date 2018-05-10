@@ -12,8 +12,13 @@ Data|Autor(es)|Descrição|Versão
 1. [Introdução](#1-introdução)  
 2. [Objetivos](#2-objetivos)  
 3. [Metodologia](#3-metodologia)  
-4. [Perguntas e Resultados](#4-perguntas-e-resultados)   
-5. [Conclusão](#5-conclusão)
+4. [Perguntas](#4-perguntas)<br/>
+4.1. [Pergunta sobre utilização do Instagram](#41-pergunta-sobre-utilização-do-instragram)<br/> 
+4.2. [Perguntas para entender o perfil  dos usuários do Instagram](#42-perguntas-para-entender-o-perfil-dos-usuários-do-instagram)<br />
+4.3. [Perguntas sobre as opiniões dos usuários a partir de sua experiência](#43-perguntas-sobre-as-opiniões-dos-usuários-a-partir-de-sua-experiência)<br />
+4.4. [Perguntas para não usuários do Instagram](#44-perguntas-para-não-usuários-do-instagram)
+5. [Resultados](#5-resultados)
+6. [Conclusão](#6-conclusão)
 
 ## 1. Introdução
 
@@ -25,9 +30,7 @@ Para a elicitação de requisitos o grupo optou pela realização de um question
 
 O questionário foi elaborado pela plataforma Formulários Google, inicialmente com perguntas voltadas somente para usuários do Instagram buscando informações sobre a usabilidade das funcionalidades do aplicativo, feitas pelos membros do grupo: Maria Luiza, Andrew, Natália e Gabriela. Depois foi validado com o grupo sendo acrescentado perguntas para não usuários e mais perguntas sobre a usabilidade. 
 
-Foi muito importante para entender o por quê de algumas pessoas não utilizarem o aplicativo, além de ter conhecimento sobre quais funcionalidades são mais utilizadas e a aceitação delas. Outro aspecto interessante foram as sugestões dadas pelos usuários.
-
-## 4. Perguntas e Resultados
+## 4. Perguntas
 
 ### 4.1. Pergunta sobre utilização do Instagram
 [![](https://uploaddeimagens.com.br/images/001/410/757/original/1.jpg?1525952273)](https://uploaddeimagens.com.br/images/001/410/757/original/1.jpg?1525952273)
@@ -81,4 +84,16 @@ Foi muito importante para entender o por quê de algumas pessoas não utilizarem
 
 [![](https://uploaddeimagens.com.br/images/001/410/787/original/20.jpg?1525953365)](https://uploaddeimagens.com.br/images/001/410/787/original/20.jpg?1525953365)
 
-## 5. Conclusão
+## 5. Resultados
+Além dos requisitos já levantados na Pré-Rastreabilidade com [RichPicture](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/RichPicture) e [Argumentação](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Argumenta%C3%A7%C3%A3o), foram encontrados mais requisitos com a utilização do questionário, mostrados na tabela abaixo.
+
+Requisitos|Tipo
+-|-
+Aplicar efeitos nas fotos/vídeos|Funcional
+Recomendar seguidores|Funcional
+Divulgar através da funcionalidade shopping|Funcional
+Usabilidade|Não Funcional
+
+
+## 6. Conclusão
+<p align="justify">A utilização do questionário foi de extrema importância para confirmar os requisitos já levantados na Pré Rastreabilidade, entender os perfis dos usuários que utilizam o Instagram, ter conhecimento sobre quais funcionalidades são mais utilizadas e entender o por quê das pessoas que não utilizam a aplicação. Além de compreender melhor a usabilidade do Instagram a partir da experiência do usuário e oportunidade de sugestões dos usuários para melhoria do Instagram.
