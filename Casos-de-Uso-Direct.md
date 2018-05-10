@@ -107,7 +107,7 @@
 |**Pré-condições**|Usuário deve estar logado na aplicação <br> Usuário deve estar conectado à internet|
 |**Pós-condições**|Usuário consegue enviar imagem de sua galeria a outro usuário|
 |**Fluxo principal**|**[FP01]Este fluxo se inicia quando o usuário deseja enviar imagem de sua galeria a outro usuário  pelo direct:**<br>1. O Usuário deve clicar ou pesquisar pelo usuário que deseja enviar uma imagem de sua galeria <br>2. O Usuário clica no ícone da galeria<br>3. O Usuário escolhe imagem que deseja enviar e encaminha **[FE01]**|
-|**Fluxo de exceção**|**[FE01] Verificação de conexão à internet:**<br>	No passo 3 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se não, a imagem não será enviada|
+|**Fluxo de exceção**|**[FE01] Verificação de conexão à internet:**<br>	No passo 3 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se não, a imagem não será enviada.|
 
 ## UC09 - Curtir mensagem no direct
 |||
