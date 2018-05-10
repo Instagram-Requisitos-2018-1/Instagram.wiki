@@ -26,7 +26,7 @@
 
 ### US07 - Mudar tipo de Perfil
 * [ ] A funcionalidade deve exibir um botão com a opção de mudar para perfil comercial.
-* [ ] A funcionalidade deve exibir uma mensagem de boas vindas às ferramentas de negócios do instagram e um botão de continuar.
+* [ ] A funcionalidade deve exibir uma mensagem de boas vindas às ferramentas de negócios do instagram e um botão de continuar para que o usuário possa prosseguir.
 * [ ] A funcionalidade deve exibir o passo a passo sobre o funcionamento da conta comercial e um botão de continuar a cada informação.
 * [ ] A funcionalidade deve ser vinculada a uma página no facebook e deve oferecer ao usuário a opção de escolher esta página.
 * [ ] A funcionalidade deve exibir ao usuário uma notificação pedindo a permissão para que o instagram gerencie as páginas e publique o que o usuário gerência, assim como um botão de aceitar ou recusar por um tempo.
@@ -69,7 +69,7 @@
 * [ ] A funcionalidade deve exibir o teclado e permitir edição do email.
 * [ ] A funcionalidade deve atualizar o email na base de dados da aplicação.
 * [ ] A funcionalidade deve exibir um botão para confirmação.
-* [ ] A funcionalidade deve exibir uma mensagem de erro, caso haja alguma discrepância com o padrão esperado.
+* [ ] A funcionalidade deve exibir uma mensagem de erro, caso haja alguma discrepância com o padrão esperado pelo sistema.
 
 ### US13 - Alterar meu gênero no aplicativo
 * [ ] A funcionalidade deve exibir uma campo para alteração de gênero.
