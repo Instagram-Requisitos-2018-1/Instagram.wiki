@@ -25,7 +25,7 @@
 <p align="justify">O presente documento apresenta as análises de protocolo do aplicativo Instagram, de forma a apresentar de maneira detalhada fluxo de uso de uso por meio da utilização de um usuário cadastrado na aplicação.
 
 ## 2. Objetivos
-<p align="justify">
+<p align="justify">O objetivo pretendido com a produção deste artefato é aplicar modelagem de requisitos que sejam capazes de representar características ou comportamentos do software estudado por meio da implementação da análise de protocolo, utilizados para elicitar o fluxo da aplicação.
 
 ## 3. Metodologia
 <p align="justify">
