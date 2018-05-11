@@ -5,6 +5,7 @@ Data|Autor(es)|Descrição|Versão
 31/03/2018|Maria Luiza e Natália|<p align="justify">Criação do FTF baseado no Moscow</p>|0.1
 01/04/2018|Lucas Lermen|<p align="justify">Inserção do FTF na Wiki</p>|0.2
 02/04/2018|Maria Luiza e Natália|<p align="justify">Refatoração do FTF</p>|0.3
+10/05/2018|Maria Luiza|<p align="justify">Tabela de metodologia</p>|0.4
 
 ## Sumário
 
