@@ -29,7 +29,112 @@ Data|Autor(es)|Descrição|Versão
 <p align="justify"><p /> 
 
 ## 3. Metodologia 
-<p align="justify"><p />
+<p align="justify">Inicialmente, utilizamos as funcionalidades do Moscow para a realização do FTF. Como o FTF não permite funcionalidades que dependem de outras, fomos analisando uma a uma para deixar somente as que não possuem dependência. Na tabela abaixo são apresentadas todas as funcionalidades analisadas e a justificativas por estar ou não na tabela.<p />
+
+|Funcionalidades|Estado|Justificativa
+|--|--|--
+|**SOCIAL**|||
+|Seguir usuários|||
+||||
+||||
+||||
+||||
+||||
+||||
+||||
+||||
+||||
+
+ 
+Deixar de seguir usuários 
+Solicitar autorização para seguir (perfil privado)
+Aprovar solicitação de seguir (perfil privado)
+Bloquear usuários
+Convidar para o Instagram
+PERFIS
+Mudar tipo de perfil
+Visualizar perfis de outros usuários
+Exibir número de seguidores/seguindo
+Exibir número de publicações
+Mostrar publicações arquivadas
+Mostrar stories arquivados
+Mostrar publicação colocadas em destaque
+Mostrar publicações que o usuário foi marcado
+Adicionar/Editar autodescrição (Bio)
+Adicionar foto de perfil
+Vincular stories/live
+Visualizar publicações salvas na coleção
+Denunciar perfil
+Ordenar publicações por ordem cronológica
+Sincronizar com contatos e Facebook
+Mostrar sugestões de amigos
+Visualizar seguidores em comum
+Visualizar todos os seguidores
+Visualizar os perfis que o usuário segue
+PUBLICAÇÃO
+Publicar fotos/vídeos
+Escolher (fotos/vídeos)
+Ediar (fotos/vídeos)
+Marcar usuários
+Marcar lugares
+Adicionar hashtags
+Adicionar legenda
+Compartilhar em outras redes sociais
+Direcionar para site (perfil comercial)
+INTERAÇÃO (ações relacionadas às publicações)
+Curtir Publicações
+Compartilhar Publicações
+Comentar Publicações
+Salvar Publicações
+Patrocinar publicações
+Mostrar total de curtidas, visualizações, comentários
+Denunciar publicação
+Copiar link da publicação
+Ativar/Desativar notificação de publicação
+Traduzir publicação
+Arquivar publicação
+Curtir um comentário
+Responder comentário
+
+DIRECT
+Mandar mensagens
+Mandar fotos (câmera/galeria)
+Curtir mensagem
+Ver se a mensagem foi visualizada
+Ver se a pessoa está digitando
+Silenciar notificações
+Visualizar os participantes da conversa
+Criar grupos
+Selecionar usuário para iniciar chat
+Receber mensagem de marcação no stories
+STORIES
+Publicar stories
+Personalizar stories
+Permitir visualização dentro de 24h
+Comentar stories
+Escolher stories favoritos
+Ver pessoas que visualizaram
+Selecinar usuários que podem responder stories
+Ocultar stories para usuários
+LIVE
+Permitir visualização dentro de 24h
+Realizar transmissão ao vivo
+Comentar lives
+Reagir (dar like)
+Notificar seguidores
+Fazer transmissão compartilhada com mais usuários
+Mostrar quem está assistindo a live
+Mostrar total de pessoas que estão assistindo
+EXPLORAR
+Pesquisar usuário
+Pesquisar hashtag
+Pesquisar lugar
+Visualizar publicações sugeridas
+Visualizar stories sugeridos
+ATIVIDADE
+Visualizar atividade dos seguidores
+Visualizar própria atividade
+Receber notificações
 
 ## 4. First Things First
 
