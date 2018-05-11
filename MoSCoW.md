@@ -21,6 +21,19 @@
 5. [Resultados](#5-resultados)  
 6. [Conclusão](#6-conclusão)  
 
+## 1. Introdução
+### 1.1. Propósito
+<p align="justify">
+
+### 1.2. Escopo
+<p align="justify">
+
+## 2. Objetivos
+<p align="justify">
+
+## 3. Metodologia
+<p align="justify">
+
 
 ## 4. MoSCoW
 
@@ -241,3 +254,9 @@
 |9|Adicionar stories por 24h|x|||||
 |10|Fixar stories no perfil||x|||||
 |11|Alterar conta de usuário||x|||||
+
+## 5. Resultados
+<p align="justify">Com a análise feita, foram realizados 5 análises de protocolo, fazendo com que as interações feitas entre o usuário e alguns fluxos de navegação fosse bem compreendidos. Os requisitos encontrados com essa técnica estão elicitados abaixo na tabela.<p />
+
+## 6. Conclusões
+<p align="justify">Ao decorrer da análise de protocolo foi possível elicitar o fluxo de navegação existente para cada um dos cenários explorados.
