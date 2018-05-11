@@ -36,93 +36,93 @@ Data|Autor(es)|Descrição|Versão
 |**SOCIAL**|||
 |Seguir usuários|Permanece||
 |Deixar de seguir usuários|Permanece||
-|Solicitar autorização para seguir (perfil privado)|||
-|Aprovar solicitação de seguir (perfil privado)|||
+|Solicitar autorização para seguir (perfil privado)|Não permanece|Depende de "Seguir usuário"|
+|Aprovar solicitação de seguir (perfil privado)|Não permanece|Depende de "Mudar tipo de perfil"|
 |Bloquear usuários|Permanece||
-|Convidar para o Instagram|||
+|Convidar para o Instagram|Não permanece|Depende de "Associar com outras redes sociais"|
 |**PERFIS**|||
 |Mudar tipo de perfil|Permanece||
 |Visualizar perfis de outros usuários|Permanece||
-|Exibir número de seguidores/seguindo|||
-|Exibir número de publicações|||
-|Mostrar publicações arquivadas|||
-|Mostrar stories arquivados|||
-|Mostrar publicação colocadas em destaque|||
-|Mostrar publicações que o usuário foi marcado|||
+|Exibir número de seguidores/seguindo|Não permanece|Depende de "Seguir usuário"|
+|Exibir número de publicações|Não permanece|Depende de "Postar foto/vídeo"|
+|Mostrar publicações arquivadas|Não permanece|Depende de "Arquivar publicação"|
+|Mostrar stories arquivados|Não permanece|Depende de "Arquivar stories"|
+|Mostrar publicação colocadas em destaque|Não permanece|Depende de "Colocar publicação em destaque"|
+|Mostrar publicações que o usuário foi marcado|Não permanece|Depende de "Marcar usuário"|
 |Adicionar/Editar autodescrição (Bio)|Permanece||
 |Adicionar foto de perfil|Permanece||
-|Vincular stories/live|||
-|Visualizar publicações salvas na coleção|||
+|Vincular stories/live|Não permanece|Depende de "Postar stories"|
+|Visualizar publicações salvas na coleção|Não permanece|Depende de "Salvar publicação"|
 |Denunciar perfil|Permanece||
-|Ordenar publicações por ordem cronológica|||
+|Ordenar publicações por ordem cronológica|Não permanece|Depende de "Postar foto/vídeo"|
 |Sincronizar com contatos e Facebook|Permanece||
-|Mostrar sugestões de amigos|||
-|Visualizar seguidores em comum|||
-|Visualizar todos os seguidores|||
-|Visualizar os perfis que o usuário segue|||
+|Mostrar sugestões de amigos|Não permanece||
+|Visualizar seguidores em comum|Não permanece|Depende de "Vincular com outras redes sociais" e de "Seguir usuários".|
+|Visualizar todos os seguidores|Não permanece|Depende de "Seguir usuário"|
+|Visualizar os perfis que o usuário segue|Não permanece|Depende de "Seguir usuário"|
 |**PUBLICAÇÃO**|||
-|Publicar fotos/vídeos|||
-|Escolher (fotos/vídeos)|||
-|Editar (fotos/vídeos)|||
-|Marcar usuários|||
-|Marcar lugares|||
-|Adicionar hashtags|||
-|Adicionar legenda|||
-|Compartilhar em outras redes sociais|||
-|Direcionar para site (perfil comercial)|||
+|Publicar fotos/vídeos|Permanece||
+|Escolher (fotos/vídeos)|Permanece||
+|Editar (fotos/vídeos)|Permanece||
+|Marcar usuários|Permanece||
+|Marcar lugares|Permanece||
+|Adicionar hashtags|Permanece||
+|Adicionar legenda|Permanece||
+|Compartilhar em outras redes sociais|Não permanece|Depende de "Sincronizar com outras redes sociais"|
+|Direcionar para site (perfil comercial)|Não permanece|Depende de "Sincronizar com o Facebook"|
 |**INTERAÇÃO**|||
-|Curtir Publicações|||
-|Compartilhar Publicações|||
-|Comentar Publicações|||
-|Salvar Publicações|||
-|Patrocinar publicações|||
-|Mostrar total de curtidas, visualizações, comentários|||
-|Denunciar publicação|||
-|Copiar link da publicação|||
-|Ativar/Desativar notificação de publicação|||
-|Traduzir publicação|||
-|Arquivar publicação|||
-|Curtir um comentário|||
-|Responder comentário|||
+|Curtir Publicações|Não permanece|Depende da "Publicação"|
+|Compartilhar Publicações|Não permanece|Depende da "Publicação"|
+|Comentar Publicações|Não permanece|Depende da "Publicação"|
+|Salvar Publicações|Não permanece|Depende da "Publicação"|
+|Patrocinar publicações|Não permanece|Depende da "Publicação"|
+|Mostrar total de curtidas, visualizações, comentários|Não permanece|Depende da "Publicação"|
+|Denunciar publicação|Não permanece|Depende da "Publicação"|
+|Copiar link da publicação|Não permanece|Depende da "Publicação"|
+|Ativar/Desativar notificação de publicação|Não permanece|Depende da "Publicação"|
+|Traduzir publicação|Não permanece|Depende da "Publicação"|
+|Arquivar publicação|Não permanece|Depende da "Publicação"|
+|Curtir um comentário|Não permanece|Depende da "Publicação"|
+|Responder comentário|Não permanece|Depende da "Publicação"|
 |**DIRECT**|||
-|Mandar mensagens|||
-|Mandar fotos (câmera/galeria)|||
-|Curtir mensagem|||
-|Ver se a mensagem foi visualizada|||
-|Ver se a pessoa está digitando|||
-|Silenciar notificações|||
-|Visualizar os participantes da conversa|||
-|Criar grupos|||
-|Selecionar usuário para iniciar chat|||
-|Receber mensagem de marcação no stories|||
+|Mandar mensagens|Permanece||
+|Mandar fotos (câmera/galeria)|Permanece||
+|Curtir mensagem|Não permanece|Depende de "Mandar mensagens"|
+|Ver se a mensagem foi visualizada|Não permanece|Depende de "Mandar mensagens"|
+|Ver se a pessoa está digitando|Não permanece|Depende de "Mandar mensagens"|
+|Silenciar notificações|Permanece||
+|Visualizar os participantes da conversa|Permanece||
+|Criar grupos|Permanece||
+|Selecionar usuário para iniciar chat|Permanece||
+|Receber mensagem de marcação no stories|Não permanece|Depende de "Comentar stories"|
 |**STORIES**|||
-|Publicar stories|||
-|Personalizar stories|||
-|Permitir visualização dentro de 24h|||
-|Comentar stories|||
-|Escolher stories favoritos|||
-|Ver pessoas que visualizaram|||
-|Selecinar usuários que podem responder stories|||
-|Ocultar stories para usuários|||
+|Publicar stories|Permanece||
+|Personalizar stories|Permanece||
+|Permitir visualização dentro de 24h|Permanece||
+|Comentar stories|Não permanece|Depende de "Postar stories"|
+|Escolher stories favoritos|Não permanece|Depende de "Postar stories"|
+|Ver pessoas que visualizaram|Não permanece|Depende de "Postar stories"|
+|Selecinar usuários que podem responder stories|Permanece||
+|Ocultar stories para usuários|Permanece||
 |**LIVE**|||
-|Permitir visualização dentro de 24h|||
-|Realizar transmissão ao vivo|||
-|Comentar lives|||
-|Reagir (dar like)|||
-|Notificar seguidores|||
-|Fazer transmissão compartilhada com mais usuários|||
-|Mostrar quem está assistindo a live|||
-|Mostrar total de pessoas que estão assistindo|||
+|Permitir visualização dentro de 24h|Não permanece|Depende da "Stories"|
+|Realizar transmissão ao vivo|Não permanece|Depende da "Stories"|
+|Comentar lives|Não permanece|Depende da "Stories"|
+|Reagir (dar like)|Não permanece|Depende da "Stories"|
+|Notificar seguidores|Não permanece|Depende da "Stories"|
+|Fazer transmissão compartilhada com mais usuários|Não permanece|Depende da "Stories"|
+|Mostrar quem está assistindo a live|Não permanece|Depende da "Stories"|
+|Mostrar total de pessoas que estão assistindo|Não permanece|Depende da "Stories"|
 |**EXPLORAR**|||
-|Pesquisar usuário|||
-|Pesquisar hashtag|||
-|Pesquisar lugar|||
-|Visualizar publicações sugeridas|||
-|Visualizar stories sugeridos|||
+|Pesquisar usuário|Permanece||
+|Pesquisar hashtag|Não permanece|Depende da "Publicação"|
+|Pesquisar lugar|Permanece||
+|Visualizar publicações sugeridas|Não permanece|Depende da "Publicação"|
+|Visualizar stories sugeridos|Não permanece|Depende da "Stories"|
 |**ATIVIDADE**|||
-|Visualizar atividade dos seguidores|||
-|Visualizar própria atividade|||
-|Receber notificações|||
+|Visualizar atividade dos seguidores|Não permanece|Depende de "Seguir usuário" e "Postar foto/vídeo"|
+|Visualizar própria atividade|Não permanece|Depende de "Seguir usuário" e "Postar foto/vídeo"|
+|Receber notificações|Não permanece|Depende de "Seguir usuário" e "Postar foto/vídeo"|
 
 ## 4. First Things First
 
