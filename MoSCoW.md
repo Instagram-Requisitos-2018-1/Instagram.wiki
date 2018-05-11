@@ -9,7 +9,8 @@
 |01/04/2018|Gabriela Moraes|0.7||
 |01/04/2018|Andrew Lucas|0.8||
 |04/04/2018|Andrew Lucas|1.0||
-|10/05/2018|Kamilla Costa|2.0|Adicionando Moscow : Funcionalidades de 'Editar Perfil' dá página de Perfil do usuário,Funcionalidades de  'Convite' da página 'Opções',Funcionalidades do tópico 'Conta' da página 'Opções'; Funcionalidades do tópico 'Configurações' da página 'Opções'; Funcionalidades do tópico 'Suporte' da página 'Opções'; Funcionalidades do tópico 'Sobre' da página 'Opções',Funcionalidades gerais da página 'Opções'; Funcionalidades da página 'Perfil';|
+|10/05/2018|Kamilla Costa|1.1|Adicionando Moscow : Funcionalidades de 'Editar Perfil' dá página de Perfil do usuário,Funcionalidades de  'Convite' da página 'Opções',Funcionalidades do tópico 'Conta' da página 'Opções'; Funcionalidades do tópico 'Configurações' da página 'Opções'; Funcionalidades do tópico 'Suporte' da página 'Opções'; Funcionalidades do tópico 'Sobre' da página 'Opções',Funcionalidades gerais da página 'Opções'; Funcionalidades da página 'Perfil';|
+|11/05/2018|Kamilla Costa|1.0|Adicionando Introdução, Objetivos, Metodologia,Resultados e Conclusão|
 
 # Sumário
 1. [Introdução](#1-introdução)  
