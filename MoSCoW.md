@@ -256,7 +256,7 @@
 |11|Alterar conta de usuário||x|||||
 
 ## 5. Resultados
-<p align="justify">Com a análise feita, foram realizados 5 análises de protocolo, fazendo com que as interações feitas entre o usuário e alguns fluxos de navegação fosse bem compreendidos. Os requisitos encontrados com essa técnica estão elicitados abaixo na tabela.<p />
+<p align="justify">
 
 ## 6. Conclusões
-<p align="justify">Ao decorrer da análise de protocolo foi possível elicitar o fluxo de navegação existente para cada um dos cenários explorados.
+<p align="justify">
