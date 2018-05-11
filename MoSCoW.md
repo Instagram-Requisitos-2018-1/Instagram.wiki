@@ -24,7 +24,7 @@
 
 ## 1. Introdução
 ### 1.1. Propósito
-<p align="justify">
+<p align="justify">O documento presente tem a finalidade de apresentar e estabelecer uma visão ampla sobre priorização de requisitos 'MoScoW' realizadas sobre aplicativo Instagram.
 
 ### 1.2. Escopo
 <p align="justify">
