@@ -35,26 +35,22 @@ Data|Autor(es)|Descrição|Versão
 |--|--|--
 |**SOCIAL**|||
 |Seguir usuários|||
-||||
-||||
-||||
-||||
+|Deixar de seguir usuários|||
+|Solicitar autorização para seguir (perfil privado)|||
+|Aprovar solicitação de seguir (perfil privado)|||
+|Bloquear usuários|||
+|Convidar para o Instagram|||
+|**PERFIS**|||
+|Mudar tipo de perfil|||
+|Visualizar perfis de outros usuários|||
+|Exibir número de seguidores/seguindo|||
 ||||
 ||||
 ||||
 ||||
 ||||
 
- 
-Deixar de seguir usuários 
-Solicitar autorização para seguir (perfil privado)
-Aprovar solicitação de seguir (perfil privado)
-Bloquear usuários
-Convidar para o Instagram
-PERFIS
-Mudar tipo de perfil
-Visualizar perfis de outros usuários
-Exibir número de seguidores/seguindo
+
 Exibir número de publicações
 Mostrar publicações arquivadas
 Mostrar stories arquivados
