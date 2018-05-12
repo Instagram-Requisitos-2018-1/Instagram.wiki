@@ -18,6 +18,7 @@
 - [:page_facing_up: Especificação Suplementar](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Especifica%C3%A7%C3%A3o-suplementar)
 - [:page_facing_up: Product Backlog](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Product-Backlog)
 - [:page_facing_up: NFR](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/NFR-Framework)
+- [:page_facing_up: iStar](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/iStar)
 #### Módulo 5 - Análise
 
 #### Módulo 6 - Pós-Rastreabilidade
