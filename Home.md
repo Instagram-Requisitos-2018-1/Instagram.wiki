@@ -1,8 +1,8 @@
-# Requisitos de Software 2018/1
-## Grupo 02 - Instagram
+# :heavy_check_mark: Requisitos de Software 2018/1
+## :pencil2:  Grupo 02 - Instagram
 
 ### Equipe
-||Nome|Git|
+||:bust_in_silhouette: Nome |:octocat: Git |
 |---|--|--|
 |![](https://avatars3.githubusercontent.com/u/22451668?s=70&v=4)|Andrew Lucas|[@andrewlucasgs](https://github.com/andrewlucasgs)|
 |![](https://avatars2.githubusercontent.com/u/30664415?s=70&v=4)|Gabriela Chaves|[@gabrielademoraes](https://github.com/gabrielademoraes)|
