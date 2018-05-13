@@ -1,4 +1,4 @@
-# Instagram
+# :iphone: :computer: Instagram
 
 #### Módulo 2 - Pré-Rastreabilidade
 - [:art: RichPicture](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/RichPicture)
