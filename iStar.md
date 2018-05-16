@@ -4,6 +4,7 @@ Data|Autor(es)|Descrição|Versão
 -|-|-|-
 13/05/2018|Kamilla Costa|SR Login|0.1|
 13/05/2018|Kamilla Costa|SD Login|0.2|
+13/05/2018|Maria Luiza|iStar Postagem|0.3|
 
 # Sumário
 1. [Introdução](#1-introdução)  
