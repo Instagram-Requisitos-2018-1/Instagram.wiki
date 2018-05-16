@@ -11,7 +11,8 @@ Data|Autor(es)|Descrição|Versão
 1.2. [Escopo](#12-escopo)  
 2. [Objetivos](#2-objetivos)  
 3. [Metodologia](#3-metodologia)  
-4. [iStar](#4-istar)  
+4. [iStar](#4-istar)<br />  
+4.1. [Postagem](#41-postagem)<br />
 5. [Resultados](#5-resultados)  
 6. [Conclusão](#6-conclusão)  
 
@@ -30,13 +31,7 @@ Data|Autor(es)|Descrição|Versão
 
 
 ## 4. iStar
-#### SR Login
-
-[![](https://uploaddeimagens.com.br/images/001/415/627/original/SR.png?1526243188)](https://uploaddeimagens.com.br/images/001/415/627/original/SR.png?1526243188)
-
-#### SD Login
-
-[![](https://uploaddeimagens.com.br/images/001/415/628/original/SD.png?1526243409)](https://uploaddeimagens.com.br/images/001/415/628/original/SD.png?1526243409)
+### 4.1. [Postagem](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/iStar/iStar_postagem)
 
 ## 5. Resultados
 <p align="justify">
