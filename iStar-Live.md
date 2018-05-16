@@ -1,4 +1,3 @@
-## Live
 
 ## SD Live
 
