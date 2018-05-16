@@ -32,7 +32,7 @@ Data|Autor(es)|Descrição|Versão
 <p align="justify">O objetivo na realização deste modelo é a identificação das dependências existentes entre os diferentes atores que atuam no sistema e também das metas, metas-flexíveis e recursos ligados a cada um desses atores, de forma a evidenciar a sua forma de atuação em cada um dos cenários estudados.</p>
 
 ## 3. Metodologia
-Para fazer os modelos SD e SR aqui presentes, foram utilizados artefatos produzidos anteriormente pela equipe, como [Cenários](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cen%C3%A1rios) e [NFR](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/NFR-Framework). Além disso, utilizamos uma planilha para dividir os cenários que seriam modelados e mapear, inicialmente, as metas, metas-flexíveis, tarefas recursos necessários e dependências entre atores. Com isso, pudemos ter mais clareza na realização dos modelos.
+Para fazer os modelos SD e SR aqui presentes, foram utilizados artefatos produzidos anteriormente pela equipe, como [Cenários](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cen%C3%A1rios) e [NFR](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/NFR-Framework). Além disso, utilizamos uma planilha para dividir os cenários que seriam modelados e mapear, inicialmente, as metas, metas-flexíveis, tarefas recursos necessários e dependências entre atores. Com isso, pudemos ter mais clareza na realização dos modelos. A ferramenta utilizada para a construção dos diagramas foi a [Leaf 2.0](http://www.cs.toronto.edu/~amgrubb/leaf-2.0/Tool.html). 
 
 
 ## 4. iStar
