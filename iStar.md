@@ -6,6 +6,7 @@ Data|Autor(es)|Descrição|Versão
 13/05/2018|Kamilla Costa|SD Login|0.2|
 13/05/2018|Maria Luiza|iStar Postagem|0.3|
 15/05/2018|Natália Rodrigues|iStar Pesquisa|0.4
+15/05/2018|Natália Rodrigues|Adição da Introdução e dos Objetivos|0.5
 
 # Sumário
 1. [Introdução](#1-introdução)  
@@ -19,16 +20,16 @@ Data|Autor(es)|Descrição|Versão
 
 ## 1. Introdução
 ### 1.1. Propósito
-<p align="justify">
+<p align="justify">O presente documento tem a finalidade de apresentar o iStar, framework conceitual orientado às propriedades intencionais de envolvidos, aplicado ao Instagram e aos requisitos ligados a ele.</p>
 
 ### 1.2. Escopo
-<p align="justify">
+<p align="justify">Aqui são indicadas as dependências entre os atores comuns do Instagram, em determinados cenários, asssim como as metas, metas-flexíveis, atividades e recursos de tais atores. Cada cenário modelado possui um *SD* (Strategic Dependency Model) e cada ator, que faz parte do ambiente da aplicação, presente nele possui um *SR* (Strategic Rationale Model).</p>
 
 ## 2. Objetivos
-<p align="justify">
+<p align="justify">O objetivo na realização deste modelo é a identificação das dependências existentes entre os diferentes atores que atuam no sistema e também das metas, metas-flexíveis e recursos ligados a cada um desses atores, de forma a evidenciar a sua forma de atuação em cada um dos cenários estudados.</p>
 
 ## 3. Metodologia
-<p align="justify">
+<p align="justify"></p>
 
 
 ## 4. iStar
@@ -37,7 +38,7 @@ Data|Autor(es)|Descrição|Versão
 * [Pesquisa](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/iStar-Pesquisa)
 
 ## 5. Resultados
-<p align="justify">
+<p align="justify"></p>
 
 ## 6. Conclusões
-<p align="justify">
+<p align="justify"></p>
