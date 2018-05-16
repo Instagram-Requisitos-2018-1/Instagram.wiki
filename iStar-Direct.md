@@ -8,8 +8,8 @@
 
 ## SR Instagram
 
-[![](https://uploaddeimagens.com.br/images/001/419/976/full/InstagramSR.png?1526468622)](https://uploaddeimagens.com.br/images/001/419/976/full/InstagramSR.png?1526468622)
+[![](https://uploaddeimagens.com.br/images/001/419/992/full/instagramSR.png?1526469421)](https://uploaddeimagens.com.br/images/001/419/992/full/instagramSR.png?1526469421)
 
 ## SR Outro Usuário
 
-[![](https://uploaddeimagens.com.br/images/001/419/977/full/OutroUsuarioSR.png?1526468672)](https://uploaddeimagens.com.br/images/001/419/977/full/OutroUsuarioSR.png?1526468672)
+[![](https://uploaddeimagens.com.br/images/001/419/994/full/OutroUsuarioSR.png?1526469486)](https://uploaddeimagens.com.br/images/001/419/994/full/OutroUsuarioSR.png?1526469486)
