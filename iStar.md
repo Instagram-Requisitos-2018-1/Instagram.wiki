@@ -10,6 +10,7 @@ Data|Autor(es)|Descrição|Versão
 15/05/2018|Gabriela Moraes|iStar Direct|0.6
 16/05/2018|Kamilla Costa|iStar Live|0.7
 16/05/2018|Lucas Lermen|iStar Interação|0.8
+16/05/2018|Maria Luiza|Adicionando resultados e conclusão|0.9
 
 # Sumário
 1. [Introdução](#1-introdução)  
