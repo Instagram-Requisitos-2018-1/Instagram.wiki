@@ -7,6 +7,7 @@ Data|Autor(es)|Descrição|Versão
 13/05/2018|Maria Luiza|iStar Postagem|0.3|
 15/05/2018|Natália Rodrigues|iStar Pesquisa|0.4
 15/05/2018|Natália Rodrigues|Adição da Introdução e dos Objetivos|0.5
+15/05/2018|Gabriela Moraes|iStar Direct|0.6
 
 # Sumário
 1. [Introdução](#1-introdução)  
@@ -34,8 +35,10 @@ Data|Autor(es)|Descrição|Versão
 
 ## 4. iStar
 
+* [Direct](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/iStar-Direct)
 * [Postagem](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Postagem)
 * [Pesquisa](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/iStar-Pesquisa)
+
 
 ## 5. Resultados
 <p align="justify"></p>
