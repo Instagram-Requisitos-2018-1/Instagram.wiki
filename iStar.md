@@ -10,7 +10,8 @@ Data|Autor(es)|Descrição|Versão
 15/05/2018|Gabriela Moraes|iStar Direct|0.6
 16/05/2018|Kamilla Costa|iStar Live|0.7
 16/05/2018|Lucas Lermen|iStar Interação|0.8
-16/05/2018|Maria Luiza|Adicionando resultados e conclusão|0.9
+16/05/2018|Natália Rodrigues|Adição da Metodologia|0.9
+16/05/2018|Maria Luiza|Adicionando resultados e conclusão|1.0
 
 # Sumário
 1. [Introdução](#1-introdução)  
@@ -33,7 +34,7 @@ Data|Autor(es)|Descrição|Versão
 <p align="justify">O objetivo na realização deste modelo é a identificação das dependências existentes entre os diferentes atores que atuam no sistema e também das metas, metas-flexíveis e recursos ligados a cada um desses atores, de forma a evidenciar a sua forma de atuação em cada um dos cenários estudados.</p>
 
 ## 3. Metodologia
-Para fazer os modelos SD e SR aqui presentes, foram utilizados artefatos produzidos anteriormente pela equipe, como [Cenários](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cen%C3%A1rios) e [NFR](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/NFR-Framework). Além disso, utilizamos uma planilha para dividir os cenários que seriam modelados e mapear, inicialmente, as metas, metas-flexíveis, tarefas recursos necessários e dependências entre atores. Com isso, pudemos ter mais clareza na realização dos modelos. A ferramenta utilizada para a construção dos diagramas foi a [Leaf 2.0](http://www.cs.toronto.edu/~amgrubb/leaf-2.0/Tool.html). 
+Para fazer os modelos SD e SR aqui presentes, foram utilizados artefatos produzidos anteriormente pela equipe, como [Cenários](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cen%C3%A1rios) e [NFR](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/NFR-Framework). Além disso, utilizamos uma planilha para dividir os cenários que seriam modelados e mapear, inicialmente, as metas, metas-flexíveis, tarefas, recursos necessários e dependências entre atores. Com isso, pudemos ter mais clareza na realização dos modelos. A ferramenta utilizada para a construção dos diagramas foi a [Leaf 2.0](http://www.cs.toronto.edu/~amgrubb/leaf-2.0/Tool.html). 
 
 
 ## 4. iStar
@@ -47,7 +48,7 @@ Para fazer os modelos SD e SR aqui presentes, foram utilizados artefatos produzi
 
 
 ## 5. Resultados
-<p align="justify">Os resultados encontrados com o framework iStar foram 6 iStar, com os seus respectivos *SD* (Strategic Dependency Model) e o *SR* (Strategic Rationale Model), buscando representar as funcionalidades principais do Instagram.</p>
+Os resultados encontrados com o framework iStar foram 6 iStar, com os seus respectivos *SD* (Strategic Dependency Model) e o *SR* (Strategic Rationale Model), buscando representar as funcionalidades principais do Instagram.
 
 ## 6. Conclusões
 <p align="justify">O framework iStar foi de extrema importância para a identificação de metas e tarefas juntos, visto que o NFR não é tão abrangente quanto o iStar.</p>
