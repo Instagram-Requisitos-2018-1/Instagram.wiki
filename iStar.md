@@ -46,7 +46,7 @@ Para fazer os modelos SD e SR aqui presentes, foram utilizados artefatos produzi
 
 
 ## 5. Resultados
-<p align="justify"></p>
+<p align="justify">Os resultados encontrados com o framework iStar foram 6 iStar, com os seus respectivos *SD* (Strategic Dependency Model) e o *SR* (Strategic Rationale Model), buscando representar as funcionalidades principais do Instagram.</p>
 
 ## 6. Conclusões
-<p align="justify"></p>
+<p align="justify">O framework iStar foi de extrema importância para a identificação de metas e tarefas juntos, visto que o NFR não é tão abrangente quanto o iStar.</p>
