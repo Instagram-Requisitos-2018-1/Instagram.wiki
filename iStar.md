@@ -31,7 +31,7 @@ Data|Autor(es)|Descrição|Versão
 
 
 ## 4. iStar
-### 4.1. [Postagem](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/iStar/iStar_postagem)
+### 4.1. [Postagem](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/iStar/Postagem)
 
 ## 5. Resultados
 <p align="justify">
