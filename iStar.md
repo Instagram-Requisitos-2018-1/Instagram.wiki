@@ -42,6 +42,8 @@ Data|Autor(es)|Descrição|Versão
 * [Live](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/iStar-Live)
 * [Postagem](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Postagem)
 * [Pesquisa](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/iStar-Pesquisa)
+* [Stories](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/iStar-Stories)
+
 
 ## 5. Resultados
 <p align="justify"></p>
