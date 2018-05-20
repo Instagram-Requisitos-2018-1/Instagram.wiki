@@ -2,7 +2,7 @@
 ## :pencil2:  Grupo 02 - Instagram
 
 ### Equipe
-||:bust_in_silhouette: Nome |:octocat: Git |
+||:bust_in_silhouette: Nome |:octocat: GitHub |
 |---|--|--|
 |![](https://avatars3.githubusercontent.com/u/22451668?s=70&v=4)|Andrew Lucas|[@andrewlucasgs](https://github.com/andrewlucasgs)|
 |![](https://avatars2.githubusercontent.com/u/30664415?s=70&v=4)|Gabriela Chaves|[@gabrielademoraes](https://github.com/gabrielademoraes)|
