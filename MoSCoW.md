@@ -28,7 +28,7 @@
 <p align="justify">O documento presente tem a finalidade de apresentar e estabelecer uma visão ampla sobre priorização de requisitos por meio da técnica 'MoSCoW' realizada em cima das funcionalidades identificadas no aplicativo Instagram.</p>
 
 ### 1.2. Escopo
-<p align="justify">Aqui será apresentado a análise de priorização feita em cima das funcionalidades identificadas, divididas em módulos, dentro da aplicação do Instagram. As marcações de "must", "should", "could" e "would", indicadas pela técnica de priorização estudada, serão utilizadas para priorizar tais funcionalidades.</p>
+<p align="justify">Será apresentada aqui a análise de priorização feita em cima das funcionalidades identificadas, divididas em módulos, dentro da aplicação do Instagram. As marcações de "must", "should", "could" e "would", indicadas pela técnica de priorização estudada, serão utilizadas para priorizar tais funcionalidades.</p>
 
 ## 2. Objetivos
 <p align="justify">Com a realização da técnica de priorização 'MoSCoW', pretende-se identificar e estabelecer funcionalidades mais necessárias na aplicação do Instagram, aquelas que possuem maior valor do ponto do vista do usuário e também aquelas que são básicas (necessárias antes de mais nada) do ponto de vista dos desenvolvedores e dos donos da aplicação.</p>
