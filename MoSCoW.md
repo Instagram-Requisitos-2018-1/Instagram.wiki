@@ -258,7 +258,7 @@ Para a realização da priorização de funcionalidades utilizando a técnica 'M
 |11|Alterar conta de usuário||x|||
 
 ## 5. Resultados
-<p align="justify">
+<p align="justify"> Ao todo, foram analisadas 146 funcionalidades, divididas em 17 módulos. Cada uma delas foi classificada em "must", "should", "could" ou "would", de acordo com o nível considerado de necessidade e importância delas para o sistema.</p>
 
 ## 6. Conclusões
-<p align="justify">
+<p align="justify">Com a priorização de requisitos feita com a técnica 'MoSCoW', pudemos, além de identificar funcionalidades até então não identificadas, classificar as mesmas de acordo com uma ordem de necessidade que elas apresentam para o sistema. Podemos, assim, definir quais funcionalidades devem ser antepostas nos estudos sobre a aplicação Instagram e direcionar os esforços do grupo para aquelas que foram consideradas com maior importância para o sistema.</p>
