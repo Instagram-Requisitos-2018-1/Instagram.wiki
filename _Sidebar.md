@@ -1,4 +1,6 @@
-# :iphone: :computer: Instagram
+﻿<h1 align="center">Instagram</h1>
+
+![logo](http://uploaddeimagens.com.br/images/001/426/581/original/5f985eba3b772bb48b5e8f38a3ebc377.png?1526775333)
 
 #### Módulo 2 - Pré-Rastreabilidade
 - [:art: RichPicture](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/RichPicture)
