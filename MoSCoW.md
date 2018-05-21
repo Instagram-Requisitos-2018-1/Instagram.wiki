@@ -260,5 +260,123 @@ Para a realização da priorização de funcionalidades utilizando a técnica 'M
 ## 5. Resultados
 <p align="justify"> Ao todo, foram analisadas 146 funcionalidades, divididas em 17 módulos. Cada uma delas foi classificada em "must", "should", "could" ou "would", de acordo com o nível considerado de necessidade e importância delas para o sistema.</p>
 
+Requisitos|Tipo|Moscow
+-|-|-
+Solicitar autorização para seguir usuários (perfil privado)|Funcional|Moscow Social
+Aprovar solicitação de seguir (perfil privado)|Funcional|Moscow Social
+Bloquear usuários|Funcional|Moscow Social
+Convidar amigos de outras redes sociais por meio de link|Funcional|Moscow Social
+Mudar tipo de perfil(comercial/normal)|Funcional|Moscow Perfil
+Visualizar perfis de outros usuários|Funcional|Moscow Perfil
+Exibir número de seguidores/seguindo|Funcional|Moscow Perfil
+Exibir número de publicações|Funcional|Moscow Perfil
+Mostrar publicações arquivadas|Funcional|Moscow Perfil
+Mostrar stories arquivados|Funcional|Moscow Perfil
+Mostrar publicações colocadas em destaque|Funcional|Moscow Perfil
+Mostrar publicações que o usuário foi marcado|Funcional|Moscow Perfil
+Adicionar/Editar autodescrição (Bio)|Funcional|Moscow Perfil
+Sincronizar com contatos e Facebook|Funcional|Moscow Perfil
+Mostrar sugestões de amigos   |Funcional|Moscow Perfil
+Visualizar seguidores em comum|Funcional|Moscow Perfil
+Visualizar perfis dos seguidores|Funcional|Moscow Perfil
+Denunciar perfil|Funcional|Moscow Perfil
+Ordenar publicações por ordem cronológica|Funcional|Moscow Perfil
+Visualizar todos os seguidores|Funcional|Moscow Perfil
+Marcar Usuários|Funcional|Moscow Publicações
+Adicionar Hashtags|Funcional|Moscow Publicações
+Direcionar para site (perfil comercial)|Funcional|Moscow Publicações
+Postar mais de uma foto em uma publicação|Funcional|Moscow Publicações
+Mostrar total de likes, visualizações, comentários|Funcional|Moscow Interação
+Denunciar publicação|Funcional|Moscow Interação
+Copiar link da publicação|Funcional|Moscow Interação
+Ativar/Desativar notificação de publicação|Funcional|Moscow Interação
+Traduzir publicação|Funcional|Moscow Interação
+Arquivar publicação|Funcional|Moscow Interação
+Responder comentário|Funcional|Moscow Interação
+Ver se a mensagem foi visualizada|Funcional|Moscow Direct
+Ver se a pessoa está digitando|Funcional|Moscow Direct
+Silenciar notificações|Funcional|Moscow Direct
+Visualizar os participantes da conversa|Funcional|Moscow Direct
+Reportar  Mensagem|Funcional|Moscow Direct
+Ver sugestões de pessoas para conversar|Funcional|Moscow Direct
+Procurar usuário para enviar mensagem|Funcional|Moscow Direct
+Selecionar usuário para iniciar chat|Funcional|Moscow Direct
+Receber mensagem de marcação nos stories|Funcional|Moscow Direct
+Permitir visualização do stories dentro de 24 horas|Funcional|Moscow Stories
+Comentar stories|Funcional|Moscow Stories
+Escolher stories favoritos|Funcional|Moscow Stories
+Ver pessoas que visualizaram o stories|Funcional|Moscow Stories
+Selecionar usuários que podem responder|Funcional|Moscow Stories
+Ocultar stories para usuários|Funcional|Moscow Stories
+Arquivar stories|Funcional|Moscow Stories
+Colocar stories como destaque|Funcional|Moscow Stories
+Fixar stories no perfil|Funcional|Moscow Stories
+Permitir visualização da live dentro de 24 horas|Funcional|Moscow Live
+Comentar lives|Funcional|Moscow Live
+Reagir lives (dar like)|Funcional|Moscow Live
+Notificar seguidores da live|Funcional|Moscow Live
+|Funcional|Moscow Live
+|Funcional|Moscow Live
+|Funcional|Moscow Live
+|Funcional|Moscow Live
+|Funcional|Moscow Live
+
+
+
+       
+Fazer transmissão compartilhada com mais usuários
+Mostrar quem está assistindo a live
+Mostrar total de pessoas que estão assistindo
+Pesquisar usuário
+Pesquisar hashtag
+Pesquisar lugar
+Visualizar publicações sugeridas
+Visualizar stories sugeridos
+Visualizar atividade dos seguidores
+Visualizar própria atividade
+Receber notificações
+Alterar Foto
+Alterar Nome
+        Adicionar/Alterar Site
+Experimentar Ferramentas de negócio (Perfil Comercial)
+Editar Email
+Editar número de telefone
+Editar Gênero
+Convidar amigos do Facebook
+Convidar amigos de outras redes sociais por meio de link
+Seguir pessoas por meio do Facebook
+Seguir pessoas por meio da agenda de contatos
+Limpar Histórico de pesquisa
+Adicionar conta
+Sair da conta do usuário
+        Sair de todas as contas
+Exibir anúncios
+Opção blogue
+Política de Privacidade
+Termos
+Bibliotecas de código aberto
+Gerenciar Contas Vinculadas
+Gerenciar Contatos
+Alterar idioma
+Receber Notificações push
+Receber Notificação por email e sms
+Gerenciar Uso de dados de celular
+Visualizar Atualização de aplicativos
+Salvar fotos originais
+Salvar fotos publicadas
+Salvar vídeos após publicar
+Mostrar status da atividade
+Visualizar todos os Comentários
+Central de Ajuda
+Relatar um problema
+Modo de Permissão para adicionar fotos ao perfil do usuário que foi marcado
+Modo de Permissão para recebimento de mensagens por Direct
+Modo de Salvar publicações
+Modo de compartilhar stories com seguidores e Facebook
+Alterar Senha
+Autenticação de dois fatores (código para confirmação de login)
+Visualizar publicações que o usuário curtiu
+Visualizar usuários bloqueados
+
 ## 6. Conclusões
 <p align="justify">Com a priorização de requisitos feita com a técnica 'MoSCoW', pudemos, além de identificar funcionalidades até então não identificadas, classificar as mesmas de acordo com uma ordem de necessidade que elas apresentam para o sistema. Podemos, assim, definir quais funcionalidades devem ser antepostas nos estudos sobre a aplicação Instagram e direcionar os esforços do grupo para aquelas que foram consideradas com maior importância para o sistema.</p>
