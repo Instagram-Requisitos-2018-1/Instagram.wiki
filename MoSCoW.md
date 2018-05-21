@@ -12,6 +12,8 @@
 |10/05/2018|Kamilla Costa|Adicionando Moscow : Funcionalidades de 'Editar Perfil' dá página de Perfil do usuário,Funcionalidades de  'Convite' da página 'Opções',Funcionalidades do tópico 'Conta' da página 'Opções'; Funcionalidades do tópico 'Configurações' da página 'Opções'; Funcionalidades do tópico 'Suporte' da página 'Opções'; Funcionalidades do tópico 'Sobre' da página 'Opções',Funcionalidades gerais da página 'Opções'; Funcionalidades da página 'Perfil';|1.1|
 |11/05/2018|Kamilla Costa|Adicionando Propósito|1.2|
 |19/05/2018|Natália Rodrigues|Adicionando tópicos restantes na Introdução e Objetivos, Metodologia, Resultados e Conclusão|1.3|
+|20/05/2018|Maria Luiza|Adicionando tabela de requisitos elicitados em Resultados|1.4|
+
 
 # Sumário
 1. [Introdução](#1-introdução)  
@@ -315,68 +317,59 @@ Permitir visualização da live dentro de 24 horas|Funcional|Moscow Live
 Comentar lives|Funcional|Moscow Live
 Reagir lives (dar like)|Funcional|Moscow Live
 Notificar seguidores da live|Funcional|Moscow Live
-|Funcional|Moscow Live
-|Funcional|Moscow Live
-|Funcional|Moscow Live
-|Funcional|Moscow Live
-|Funcional|Moscow Live
-
-
-
-       
-Fazer transmissão compartilhada com mais usuários
-Mostrar quem está assistindo a live
-Mostrar total de pessoas que estão assistindo
-Pesquisar usuário
-Pesquisar hashtag
-Pesquisar lugar
-Visualizar publicações sugeridas
-Visualizar stories sugeridos
-Visualizar atividade dos seguidores
-Visualizar própria atividade
-Receber notificações
-Alterar Foto
-Alterar Nome
-        Adicionar/Alterar Site
-Experimentar Ferramentas de negócio (Perfil Comercial)
-Editar Email
-Editar número de telefone
-Editar Gênero
-Convidar amigos do Facebook
-Convidar amigos de outras redes sociais por meio de link
-Seguir pessoas por meio do Facebook
-Seguir pessoas por meio da agenda de contatos
-Limpar Histórico de pesquisa
-Adicionar conta
-Sair da conta do usuário
-        Sair de todas as contas
-Exibir anúncios
-Opção blogue
-Política de Privacidade
-Termos
-Bibliotecas de código aberto
-Gerenciar Contas Vinculadas
-Gerenciar Contatos
-Alterar idioma
-Receber Notificações push
-Receber Notificação por email e sms
-Gerenciar Uso de dados de celular
-Visualizar Atualização de aplicativos
-Salvar fotos originais
-Salvar fotos publicadas
-Salvar vídeos após publicar
-Mostrar status da atividade
-Visualizar todos os Comentários
-Central de Ajuda
-Relatar um problema
-Modo de Permissão para adicionar fotos ao perfil do usuário que foi marcado
-Modo de Permissão para recebimento de mensagens por Direct
-Modo de Salvar publicações
-Modo de compartilhar stories com seguidores e Facebook
-Alterar Senha
-Autenticação de dois fatores (código para confirmação de login)
-Visualizar publicações que o usuário curtiu
-Visualizar usuários bloqueados
+Fazer transmissão compartilhada com mais usuários|Funcional|Moscow Live
+Mostrar quem está assistindo a live|Funcional|Moscow Live
+Mostrar total de pessoas que estão assistindo|Funcional|Moscow Live
+Pesquisar usuário|Funcional|Moscow Explorar
+Pesquisar hashtag|Funcional|Moscow Explorar
+Pesquisar lugar|Funcional|Moscow Explorar
+Visualizar publicações sugeridas|Funcional|Moscow Explorar
+Visualizar stories sugeridos|Funcional|Moscow Explorar
+Visualizar atividade dos seguidores|Funcional|Moscow Atividade
+Visualizar própria atividade|Funcional|Moscow Atividade
+Receber notificações|Funcional|Moscow Atividade
+Alterar Foto|Funcional|Moscow Editar Perfil
+Alterar Nome|Funcional|Moscow Editar Perfil
+Adicionar/Alterar Site|Funcional|Moscow Editar Perfil
+Experimentar Ferramentas de negócio (Perfil Comercial)|Funcional|Moscow Editar Perfil
+Editar Email|Funcional|Moscow Editar Perfil
+Editar número de telefone|Funcional|Moscow Editar Perfil
+Editar Gênero|Funcional|Moscow Editar Perfil
+Convidar amigos do Facebook|Funcional|Moscow Convite
+Convidar amigos de outras redes sociais por meio de link|Funcional|Moscow Convite
+Seguir pessoas por meio do Facebook|Funcional|Moscow Convite
+Seguir pessoas por meio da agenda de contatos|Funcional|Moscow Convite
+Limpar Histórico de pesquisa|Funcional|Moscow Opções
+Adicionar conta|Funcional|Moscow Opções
+Sair da conta do usuário|Funcional|Moscow Opções
+Sair de todas as contas|Funcional|Moscow Opções
+Exibir anúncios|Funcional|Moscow Configurações
+Opção blogue|Funcional|Moscow Configurações
+Política de Privacidade|Não Funcional|Moscow Configurações
+Termos|Não Funcional|Moscow Configurações
+Bibliotecas de código aberto|Funcional|Moscow Configurações
+Gerenciar Contas Vinculadas|Funcional|Moscow Configurações
+Gerenciar Contatos|Funcional|Moscow Configurações
+Alterar idioma|Não Funcional|Moscow Configurações
+Receber Notificações push|Funcional|Moscow Configurações
+Receber Notificação por email e sms|Funcional|Moscow Configurações
+Gerenciar Uso de dados de celular|Funcional|Moscow Configurações
+Visualizar Atualização de aplicativos|Funcional|Moscow Configurações
+Salvar fotos originais|Funcional|Moscow Configurações
+Salvar fotos publicadas|Funcional|Moscow Configurações
+Salvar vídeos após publicar|Funcional|Moscow Configurações
+Mostrar status da atividade|Funcional|Moscow Configurações
+Visualizar todos os Comentários|Funcional|Moscow Configurações
+Central de Ajuda|Não Funcional|Moscow Suporte
+Relatar um problema|Funcional|Moscow Suporte
+Modo de Permissão para adicionar fotos ao perfil do usuário que foi marcado|Funcional|Moscow Conta
+Modo de Permissão para recebimento de mensagens por Direct|Funcional|Moscow Conta
+Modo de Salvar publicações|Funcional|Moscow Conta
+Modo de compartilhar stories com seguidores e Facebook|Funcional|Moscow Conta
+Alterar Senha|Funcional|Moscow Conta
+Autenticação de dois fatores (código para confirmação de login)|Funcional|Moscow Conta
+Visualizar publicações que o usuário curtiu|Funcional|Moscow Conta
+Visualizar usuários bloqueados|Funcional|Moscow Conta
 
 ## 6. Conclusões
 <p align="justify">Com a priorização de requisitos feita com a técnica 'MoSCoW', pudemos, além de identificar funcionalidades até então não identificadas, classificar as mesmas de acordo com uma ordem de necessidade que elas apresentam para o sistema. Podemos, assim, definir quais funcionalidades devem ser antepostas nos estudos sobre a aplicação Instagram e direcionar os esforços do grupo para aquelas que foram consideradas com maior importância para o sistema.</p>
