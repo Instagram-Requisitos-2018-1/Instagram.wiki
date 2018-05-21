@@ -7,17 +7,23 @@ Data|Autor(es)|Descrição|Versão
 21/03/2018|Maria Luiza e Andrew|<p align="justify">Todos os diagramas</p>|0.3
 10/05/2018|Kamilla|<p align="justify">Inserção dos argumentos e dos diagramas</p>|0.4
 10/05/2018|Maria Luiza|<p align="justify">Inserção da introdução, objetivos, metodologia e resultados</p>|0.4
+21/05/2018|Natália Rodrigues|Adição das Argumentações de Stories, Perfis Públicos e Privados, Perfis Comerciais, Publicações Salvas e Postagens de Texto|0.5
 
 ## Sumário
 
 1. [Introdução](#1-introdução)  
 2. [Objetivos](#2-objetivos)  
 3. [Metodologia](#3-metodologia)  
-4. [Argumentação](#4-argumentação)<br/>
+4. [Argumentações](#4-argumentações)<br/>
 4.1. [Argumentação Diferencial](#41-argumentação-diferencial)<br />
 4.2. [Argumentação Dinheiro](#42-argumentação-dinheiro)<br />
 4.3. [Argumentação Por quê Web?](#43-argumentação-por-quê-web?)<br />
 4.4. [Argumentação Direct](#44-argumentação-direct)<br />
+4.5. [Argumentação Stories](#45-argumentação-stories)<br />
+4.6. [Argumentação Perfis Públicos e Privados](#46-argumentação-perfis-públicos-e-privados)<br />
+4.7. [Argumentação Perfis Comerciais](#47-argumentação-perfis-comerciais)<br />
+4.8. [Argumentação Publicações Salvas](#48-argumentação-publicações-salvas)<br />
+4.9. [Argumentação Postagens de Texto](#49-argumentação-postagens-de-texto)<br />
 5. [Conclusão](#5-conclusão)
 
 ## 1. Introdução
@@ -29,7 +35,7 @@ Data|Autor(es)|Descrição|Versão
 ## 3. Metodologia 
 <p align="justify">Foram feitos os argumentos por parte de cada membro do grupo para cada tema proposto e com esses argumentos foram feitos os diagramas para cada um deles.<p /> 
 
-## 4. Argumentação
+## 4. Argumentações
 
 ### 4.1. Argumentação Diferencial 
 - i(p1): Postar fotos e vídeos é o diferencial da aplicação.
@@ -63,7 +69,51 @@ Data|Autor(es)|Descrição|Versão
 - i(p3): Além de ter a possibilidade de fazer referências para posts
 - i(p4): Utilizar o direct, exclusivamente, como bate papo não é viável pelo fato de consumir uma maior quantidade de dados móveis
 
-[![](https://uploaddeimagens.com.br/images/001/410/935/original/Argumentacao-direct.png?1525960824)](https://uploaddeimagens.com.br/images/001/410/935/original/Argumentacao-direct.png?1525960824) 
+[![](https://uploaddeimagens.com.br/images/001/410/935/original/Argumentacao-direct.png?1525960824)](https://uploaddeimagens.com.br/images/001/410/935/original/Argumentacao-direct.png?1525960824)
+
+### 4.5. Argumentação Stories
+- i(p1): É um diferencial para a aplicação, as pessoas gostam de inovação.
+- i(p2): Já existem outros aplicativos que oferecem as mesmas funcionalidades.
+- i(p3): Usuários já acostumados com a aplicação podem não gostar das novas funcionalidades.
+- i(p4): Tantas funcionalidades podem confundir os usuários.
+- i(p5): Facilita o compartilhamento da vida cotidiana, por serem postagens de rápida duração.
+- i(p6): Oferece outra forma de utilização da aplicação.
+- i(p7): Integrado ao conjunto de funcionalidades já existentes, a funcionalidade concentraria as atividades dos usuários no aplicativo.
+
+[![Stories](http://uploaddeimagens.com.br/images/001/427/970/original/Stories.jpg?1526904635)](http://uploaddeimagens.com.br/images/001/427/970/original/Stories.jpg?1526904635)
+
+### 4.6. Argumentação Perfis Públicos e Privados
+- i(p1): Não é necessária a diferenciação de perfis, se a pessoa se cadastrou, ela deve ter consciência de que todos os usuários poderão ver suas postagens.
+- i(p2): A diferenciação de perfis garante a segurança dos usuários
+- i(p3): Diminuiria a ocorrência de vários tipos de assédio e outras maneiras de violência que podem acontecer em ambientes virtuais.
+- i(p4): Os usuários gostam de ter controle em quem pode ou não ver suas publicações.
+
+[![Perfis Públicos e Privados](http://uploaddeimagens.com.br/images/001/427/987/original/Perfis_P%C3%BAblicos_e_Privados.jpg?1526905405)](http://uploaddeimagens.com.br/images/001/427/987/original/Perfis_P%C3%BAblicos_e_Privados.jpg?1526905405)
+
+### 4.7. Argumentação Perfis Comerciais
+- i(p1): Possibilitaria que lojas divulgassem seus produtos no instagram, atraindo, assim, mais usuários para a aplicação.
+- i(p2): Usuários não gostam de propagandas no seu feed.
+- i(p3): Diminuiria a segurança dos usuários, por conta de eventuais fraudes que podem ocorrer no mercado on-line.
+- i(p4): Meio de movimentação do mercado on-line.
+- i(p5): Facilitaria a busca e compra de produtos, para usuários comuns.
+
+[![Perfis Comerciais](http://uploaddeimagens.com.br/images/001/427/991/original/Perfis_Comerciais.jpg?1526905580)](http://uploaddeimagens.com.br/images/001/427/991/original/Perfis_Comerciais.jpg?1526905580)
+
+### 4.8. Argumentação Publicações Salvas
+- i(p1): Facilitaria a visualização das publicações preferidas dos usuários.
+- i(p2): A opção de ver publicações curtidas já existe, salvar as publicações que os usuários gostaram para que eles possam vê-las depois ficaria redundante para o sistema.
+- i(p3): Publicações não se “perderiam”, para usuários que querem vê-las novamente depois.
+- i(p4): Publicações de vídeos podem ser salvas, para que os usuários tenham a opção de assistir mais tarde.
+
+[![Publicações Salvas](http://uploaddeimagens.com.br/images/001/427/995/original/Publica%C3%A7%C3%B5es_Salvas.jpg?1526905686)](http://uploaddeimagens.com.br/images/001/427/995/original/Publica%C3%A7%C3%B5es_Salvas.jpg?1526905686)
+
+### 4.9. Argumentação Postagens de Texto
+- i(p1): Usuários poderiam compartilhar seus pensamentos e/ou sentimentos.
+- i(p2): O foco da aplicação é em postagens de fotos e vídeos (um dos diferenciais do instagram), postagens de texto desviaria esse foco.
+- i(p3): Outras redes sociais já possibilitam a publicação de textos.
+- i(p4): As opções de legenda e comentários é capaz de suprir a necessidade de compartilhar pensamentos e sentimentos.
+
+[![Postagens de Texto](http://uploaddeimagens.com.br/images/001/427/998/original/Postagens_de_Texto.jpg?1526905801)](http://uploaddeimagens.com.br/images/001/427/998/original/Postagens_de_Texto.jpg?1526905801)
 
 ## 5. Conclusão
 <p align="justify">Foi importante para a solução de conflitos sobre temas relevantes do domínio em questão. A argumentação se mostrou uma arma poderosa para conflitos de argumentos de um determinado tema.<p />
