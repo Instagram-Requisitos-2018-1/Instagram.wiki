@@ -6,6 +6,7 @@ Data|Autor(es)|Descrição|Versão
 20/03/2018|Maria Luiza, Andrew, Gabriela, Natália, Gabriela, Kamilla|<p align="justify">Versões 2.0 dos RichPictures</p>|0.2
 10/05/2018|Kamilla Costa|<p align="justify">Versões 3.0 dos RichPictures</p>|0.3
 10/05/2018|Maria Luiza|<p align="justify">Escrita da introdução, metodologia, resultados e conclusão</p>|0.4
+21/05/2018|Natália Rodrigues|Adição dos RichPictures de Monetização e Postagem v3.0|0.5
 
 ## Sumário
 
@@ -13,12 +14,14 @@ Data|Autor(es)|Descrição|Versão
 2. [Objetivos](#2-objetivos)  
 3. [Metodologia](#3-metodologia)  
 4. [RichPicture](#4-richpicture)<br/>
-4.1. [App v1.0](#41-app-v1.0)<br/> 
-4.2. [App v2.0](#42-app-v2.0)<br />
-4.3. [Postagem v1.0](#43-postagem-v1.0)<br />
-4.4. [Postagem v2.0](#44-postagem-v2.0)<br />
-4.5. [Usuário v1.0](#45-usuário-v2.0)<br />
-4.6. [Usuário Comerciante v1.0](#46-usuárioComerciante-v1.0)
+4.1. [App v1.0](#41-app-v10)<br/> 
+4.2. [App v2.0](#42-app-v20)<br />
+4.3. [Postagem v1.0](#43-postagem-v10)<br />
+4.4. [Postagem v2.0](#44-postagem-v20)<br />
+4.5. [Postagem v3.0](#45-postagem-v30)<br />
+4.6. [Usuário v1.0](#46-usuário-v20)<br />
+4.7. [Usuário Comerciante v10](#47-usuárioComerciante-v1.0)<br />
+4.8. [Monetização v1.0](#48-monetização-v10)<br />
 5. [Resultados](#5-resultados)
 6. [Conclusão](#6-conclusão)
 
@@ -49,13 +52,21 @@ Autore(s): Maria Luiza, Gabriela Chaves e Andrew Lucas
 Autore(s): Maria Luiza, Andrew, Natália, Gabriela e Kamilla
 [![](https://uploaddeimagens.com.br/images/001/411/034/original/Rich_Picture_-_Postagem_%28v2%29.jpg?1525963850)](https://uploaddeimagens.com.br/images/001/411/034/original/Rich_Picture_-_Postagem_%28v2%29.jpg?1525963850)
 
-### 4.5. Usuário v1.0
+
+### 4.5. Postagem v3.0
+Autora: Natália Rodrigues
+[![](http://uploaddeimagens.com.br/images/001/427/947/original/Rich_Picture_-_Postagem_%28Individual%29.jpg?1526903796)](http://uploaddeimagens.com.br/images/001/427/947/original/Rich_Picture_-_Postagem_%28Individual%29.jpg?1526903796)
+
+### 4.6. Usuário v1.0
 Autore(s): Maria Luiza, Gabriela e Andrew
 [![](https://uploaddeimagens.com.br/images/001/411/033/original/Rich_Picture_-_Usu%C3%A1rio_%28v1%29.jpg?1525963835)](https://uploaddeimagens.com.br/images/001/411/033/original/Rich_Picture_-_Usu%C3%A1rio_%28v1%29.jpg?1525963835)
 
-### 4.6. Usuário Comerciante v1.0
+### 4.7. Usuário Comerciante v1.0
 Autor: Kamilla Costa
 
+### 4.8. Monetização v1.0
+Autora: Natália Rodrigues
+[![](http://uploaddeimagens.com.br/images/001/427/925/original/Rich_Picture_-_Monetiza%C3%A7%C3%A3o_%28Individual%29.jpg?1526902951)](http://uploaddeimagens.com.br/images/001/427/925/original/Rich_Picture_-_Monetiza%C3%A7%C3%A3o_%28Individual%29.jpg?1526902951)
 
 ## 5. Resultados
 Requisitos levantados na Pré-Rastreabilidade com RichPicture são mostrados na tabela abaixo.
