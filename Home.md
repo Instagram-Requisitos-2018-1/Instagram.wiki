@@ -12,6 +12,7 @@
 |10/05/2018|Kamilla Costa|Adicionando Moscow : Funcionalidades de 'Editar Perfil' dá página de Perfil do usuário,Funcionalidades de  'Convite' da página 'Opções',Funcionalidades do tópico 'Conta' da página 'Opções'; Funcionalidades do tópico 'Configurações' da página 'Opções'; Funcionalidades do tópico 'Suporte' da página 'Opções'; Funcionalidades do tópico 'Sobre' da página 'Opções',Funcionalidades gerais da página 'Opções'; Funcionalidades da página 'Perfil';|1.1|
 |11/05/2018|Kamilla Costa|Adicionando Propósito|1.2|
 |19/05/2018|Natália Rodrigues|Adicionando tópicos restantes na Introdução e Objetivos, Metodologia, Resultados e Conclusão|1.3|
+|20/05/2018|Maria Luiza|Adicionando tabela em resultados com os requisitos levantados|1.4|
 
 # Sumário
 1. [Introdução](#1-introdução)  
@@ -258,7 +259,7 @@ Para a realização da priorização de funcionalidades utilizando a técnica 'M
 |11|Alterar conta de usuário||x|||
 
 ## 5. Resultados
-<p align="justify"> Ao todo, foram analisadas 146 funcionalidades, divididas em 17 módulos. Cada uma delas foi classificada em "must", "should", "could" ou "would", de acordo com o nível considerado de necessidade e importância delas para o sistema.</p>
+<p align="justify"> Ao todo, foram analisadas 146 funcionalidades, divididas em 17 módulos. Cada uma delas foi classificada em "must", "should", "could" ou "would", de acordo com o nível considerado de necessidade e importância delas para o sistema.  Os requisitos encontrados com o Moscow estão elicitados abaixo na tabela, apesar de ser uma técnica de priorização, o grupo achou muitos requisitos novos que não tinham sido elicitados antes.</p>
 
 Requisitos|Tipo|Moscow
 -|-|-
@@ -345,7 +346,7 @@ Exibir anúncios|Funcional|Moscow Configurações
 Opção blogue|Funcional|Moscow Configurações
 Política de Privacidade|Não Funcional|Moscow Configurações
 Termos|Não Funcional|Moscow Configurações
-Bibliotecas de código aberto|Funcional|Moscow Configurações
+Bibliotecas de código aberto|Não Funcional|Moscow Configurações
 Gerenciar Contas Vinculadas|Funcional|Moscow Configurações
 Gerenciar Contatos|Funcional|Moscow Configurações
 Alterar idioma|Não Funcional|Moscow Configurações
