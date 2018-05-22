@@ -6,21 +6,21 @@
 
 ## Especificação de casos de uso
 #### Sumário
-- [UC01 - Realizar cadastro](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral/#uc01---realizar-cadastro)
-- [UC02 - Realizar login](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral/#uc02---realizar-login)
-- [UC03 - Editar perfil](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral/#uc03---editar-perfil)
-- [UC04 - Seguir usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral#uc04---seguir-usuário)
-- [UC05 - Deixar de seguir usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral#uc05---deixar-de-seguir-usuário)
-- [UC06 - Postar fotos ou vídeos](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral#uc06---postar-fotos-ou-vídeos)
-- [UC07 - Salvar publicação](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral#uc07---salvar-publicação)
-- [UC08 - Compartilhar publicação](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral#uc08---compartilhar-publicação)
-- [UC09 - Comentar publicação](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral#uc09---comentar-publicação)
-- [UC10 - Curtir publicação](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral#uc10---curtir-publicação)
-- [UC11 - Mandar Direct](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral#uc11---mandar-direct)
-- [UC12 - Postar stories](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral#uc12---postar-stories)
-- [UC13 - Realizar transmissão ao vivo](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral#uc13---realizar-transmissao-ao-vivo)
-- [UC14 - Pesquisar usuário/hashtag/lugar](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral#uc14---pesquisar-usuario/hashtag/lugar)
-- [UC15 - Visualizar atividades](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral#uc15---visualizar-atividades)
+- [UC01 - Realizar cadastro](#uc01---realizar-cadastro)
+- [UC02 - Realizar login](#uc02---realizar-login)
+- [UC03 - Editar perfil](#uc03---editar-perfil)
+- [UC04 - Seguir usuário](#uc04---seguir-usuário)
+- [UC05 - Deixar de seguir usuário](#uc05---deixar-de-seguir-usuário)
+- [UC06 - Postar fotos ou vídeos](#uc06---postar-fotos-ou-vídeos)
+- [UC07 - Salvar publicação](#uc07---salvar-publicação)
+- [UC08 - Compartilhar publicação](#uc08---compartilhar-publicação)
+- [UC09 - Comentar publicação](#uc09---comentar-publicação)
+- [UC10 - Curtir publicação](#uc10---curtir-publicação)
+- [UC11 - Mandar Direct](#uc11---mandar-direct)
+- [UC12 - Postar stories](#uc12---postar-stories)
+- [UC13 - Realizar transmissão ao vivo](#uc13---realizar-transmissao-ao-vivo)
+- [UC14 - Pesquisar usuário/hashtag/lugar](#uc14---pesquisar-usuario/hashtag/lugar)
+- [UC15 - Visualizar atividades](#uc15---visualizar-atividades)
 
 ---
 
