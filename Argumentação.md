@@ -8,6 +8,7 @@ Data|Autor(es)|Descrição|Versão
 10/05/2018|Kamilla|<p align="justify">Inserção dos argumentos e dos diagramas</p>|0.4
 10/05/2018|Maria Luiza|<p align="justify">Inserção da introdução, objetivos, metodologia e resultados</p>|0.4
 21/05/2018|Natália Rodrigues|Adição das Argumentações de Stories, Perfis Públicos e Privados, Perfis Comerciais, Publicações Salvas e Postagens de Texto|0.5
+21/05/2018|Maria Luiza|Adição das Argumentações de Estatísticas de perfis do Instagram e Argumentação  Funcionalidade Shopping|0.6
 
 ## Sumário
 
