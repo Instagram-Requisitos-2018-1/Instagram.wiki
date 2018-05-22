@@ -24,6 +24,8 @@ Data|Autor(es)|Descrição|Versão
 4.7. [Argumentação Perfis Comerciais](#47-argumentação-perfis-comerciais)<br />
 4.8. [Argumentação Publicações Salvas](#48-argumentação-publicações-salvas)<br />
 4.9. [Argumentação Postagens de Texto](#49-argumentação-postagens-de-texto)<br />
+4.10. [Argumentação Estatísticas de perfis do Instagram](#410-argumentação-estatísticas-de-perfil-do-instagram)
+4.11. [Argumentação  Funcionalidade Shopping](#411-argumentação-funcionalidade-shopping)
 5. [Conclusão](#5-conclusão)
 
 ## 1. Introdução
@@ -114,6 +116,23 @@ Data|Autor(es)|Descrição|Versão
 - i(p4): As opções de legenda e comentários é capaz de suprir a necessidade de compartilhar pensamentos e sentimentos.
 
 [![Postagens de Texto](http://uploaddeimagens.com.br/images/001/427/998/original/Postagens_de_Texto.jpg?1526905801)](http://uploaddeimagens.com.br/images/001/427/998/original/Postagens_de_Texto.jpg?1526905801)
+
+### 4.10. Argumentação Estatísticas de perfis do Instagram
+- i(p1): Os usuários podem visualizar as estatísticas de seus seguidores
+- i(p2): Isso permite um melhor gerenciamento dos seus seguidores
+- i(p3): Somente pessoas com muitos seguidores e com muita visibilidade têm acesso às estatísticas
+- i(p4): Qualquer pessoa que desejar visualizar as estatísticas do seu perfil devem ter esse acesso
+- i(p5): Pessoas que não têm muita popularidade, podem se sentir injustiçadas por não conseguirem ter essa funcionalidade em seus perfis
+
+[![](https://uploaddeimagens.com.br/images/001/429/429/original/Untitled_Diagram.jpg?1526950253)](https://uploaddeimagens.com.br/images/001/429/429/original/Untitled_Diagram.jpg?1526950253)
+
+### 4.11. Argumentação Funcionalidade Shopping
+- i(p1): Permitir o comércio vinculado à compras e vendas deve fazer parte da aplicação  
+- i(p2): Esse recurso agrega valor na divulgação de produtos
+- i(p3): Outras aplicações são especializadas em compras e vendas de produtos
+- i(p4):Essa funcionalidade facilita a compra de produtos, pois o usuário consegue visualizar e ser redirecionado para a compra direto pelo Instagram 
+
+[![](https://uploaddeimagens.com.br/images/001/429/432/original/Argumentacao3.jpg?1526950354)](https://uploaddeimagens.com.br/images/001/429/432/original/Argumentacao3.jpg?1526950354)
 
 ## 5. Conclusão
 <p align="justify">Foi importante para a solução de conflitos sobre temas relevantes do domínio em questão. A argumentação se mostrou uma arma poderosa para conflitos de argumentos de um determinado tema.<p />
