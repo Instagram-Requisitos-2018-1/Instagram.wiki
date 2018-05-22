@@ -29,7 +29,7 @@
 |--|--|
 |**Descrição**|Esta funcionalidade é responsável por realizar cadastro na aplicação.|
 |**Atores**|Usuário|
-|**Pré-condições**|Usuário deve estar logado na aplicação <br> Usuário deve estar conectado à internet|
+|**Pré-condições**|Usuário deve estar conectado à internet|
 |**Pós-condições**| Usuário estará cadastrado na aplicação<br>Usuário terá acesso às funcionalidades da aplicação|
 |**Fluxo principal**| **[FP01]** Este fluxo se inicia quando o usuário deseja realizar cadastro na aplicação:<br>Usuário deve inserir o seu e-mail ou telefone<br> Usuário deve inserir seu nome completo<br>Usuário deve inserir seu nome de usuário (username)<br>Usuário deve inserir sua senha<br>Usuário deve clicar “Cadastre-se”"**[FE01]**|
 |**Fluxo Alternativo**|**[FA01] Usuário pode associar com sua conta do Facebook[FE01]**<br>No passo 1 do fluxo principal o usuário tem a opção de associar sua conta com a conta do seu Facebook e retorna ao fluxo principal no passo 3.|
@@ -40,7 +40,7 @@
 |--|--|
 |**Descrição**|Esta funcionalidade é responsável por realizar login na aplicação.|
 |**Atores**|Usuário|
-|**Pré-condições**|Usuário deve estar logado na aplicação <br> Usuário deve estar conectado à internet|
+|**Pré-condições**|Usuário deve estar conectado à internet|
 |**Pós-condições**|Usuário estará logado na aplicação<br>Usuário terá acesso às funcionalidades da aplicação|
 |**Fluxo principal**| **[FP01]** Este fluxo se inicia quando o usuário deseja realizar login na aplicação:<br>1. Usuário deve inserir o seu e-mail<br>2. Usuário deve inserir sua senha<br>3. Usuário deve clicar “Entrar” **[FE01]**|
 |**Fluxo Alternativo**|**[FA01] Usuário pode entrar com sua conta do Facebook [FE01]**<br>No passo 1 do fluxo principal o usuário tem a opção de entrar com a conta do seu Facebook.|
