@@ -2,7 +2,7 @@
 
 Data|Autor(es)|Descrição|Versão
 -|-|-|-
-22/05/2018|Maria Luiza|<p align="justify">Criando estrutura do documento e questões|0.1
+22/05/2018|Maria Luiza|<p align="justify">Criando estrutura do documento, questões e escrita da introdução|0.1
 
 
 ## Sumário
