@@ -12,6 +12,7 @@ Data|Autor(es)|Descrição|Versão
 16/05/2018|Lucas Lermen|iStar Interação|0.8
 16/05/2018|Natália Rodrigues|Adição da Metodologia|0.9
 16/05/2018|Maria Luiza|Adicionando resultados e conclusão|1.0
+22/05/2018|Lucas Lermen|Editando SR de Instagram do iStar de interação|1.1
 
 # Sumário
 1. [Introdução](#1-introdução)  
