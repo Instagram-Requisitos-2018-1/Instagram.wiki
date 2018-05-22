@@ -23,6 +23,7 @@
 - [:cloud: NFR](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/NFR-Framework)
 - [:star2: iStar](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/iStar)
 #### Módulo 5 - Análise
+- [:pencil: Inspeção](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Inspeção)
 
 #### Módulo 6 - Pós-Rastreabilidade
 
