@@ -98,4 +98,31 @@
 |**Atores**|Usuário|
 |**Pré-condições**|O usuário deve estar logado na aplicação e deve estar conectado à internet.|
 |**Pós-condições**|A publicação fica salva no perfil do usuário.|
-|**Fluxo principal**|[FP01] Este fluxo se inicia quando o usuário deseja salvar uma publicação:<br>1. O usuário clica no ícone de bandeira situado no lado direito da postagem. O caso de uso UC08 - Slavar publicação é acionado.<br>2. A publicação é salva na aba “Salvo” no perfil do usuário.<br>|
+|**Fluxo principal**|[FP01] Este fluxo se inicia quando o usuário deseja salvar uma publicação:<br>1. O usuário clica no ícone de bandeira situado no lado direito da postagem. O caso de uso UC08 - Salvar publicação é acionado.<br>2. A publicação é salva na aba “Salvo” no perfil do usuário.<br>|
+
+
+## UC10 - Curtir Publicação
+|||
+|--|--|
+|**Descrição**|Este caso de uso permite ao usuário curtir uma publicação.|
+|**Atores**|Usuário|
+|**Pré-condições**|O usuário deve estar logado na aplicação e deve estar conectado à internet.|
+|**Pós-condições**|A curtida é contabilizada na postagem e o usuário aparece na lista de pessoas que curtiram a postagem.|
+|**Fluxo principal**|[FP01] Este fluxo se inicia quando o usuário deseja curtir uma publicação:<br>1. O usuário clica no ícone de coração no canto esquerdo inferior à imagem. O caso de uso UC10 - Curtir Publicação é acionado.<br>2. O sistema verifica e contabiliza a curtida.<br>|
+
+## UC11 - Comentar Publicação
+|||
+|--|--|
+|**Descrição**|Este caso de uso permite ao usuário comentar uma publicação.|
+|**Atores**|Usuário|
+|**Pré-condições**|O usuário deve estar logado na aplicação e deve estar conectado à internet.|
+|**Pós-condições**|Um comentário é adicionado à publicação.|
+|**Fluxo principal**|[FP01] Este fluxo se inicia quando o usuário deseja comentar uma publicação:<br>1. O usuário clica no ícone do balão de fala no canto esquerdo inferior à imagem. O caso de uso UC10 - Comentar Publicação é acionado.<br>2. O sistema abre a página de comentários da publicação com o campo de texto selecionado.<br>3. O usuário escreve um texto.<br>4. O usuário clica no botão de postar.<br>|
+
+## UC12 - Visualizar Comentário
+|||
+|--|--|
+|**Descrição**|Este caso de uso permite ao usuário visualizar um comentário.|
+|**Atores**|Usuário|
+|**Pré-condições**|O usuário deve estar logado na aplicação, deve estar conectado à internet e um comentário deve existir em alguma publicação.|
+|**Fluxo principal**|[FP01] Este fluxo se inicia quando o usuário deseja ver um comentário:<br>1. O usuário clica no botão de ver mais comentários. O caso de uso UC10 - Visualizar Comentário é acionado.<br>2. O sistema mostra todos os comentários relacionados àquela postagem.<br>|
