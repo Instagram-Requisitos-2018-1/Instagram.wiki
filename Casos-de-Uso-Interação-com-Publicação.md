@@ -6,16 +6,18 @@
 
 ## Especificação de casos de uso
 #### Sumário
-- [UC01 - Ativar/Desativar notificação de publicação](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Interação-com-Publicação#uc01---ativardesativar-notifica%C3%A7%C3%A3o-de-publica%C3%A7%C3%A3o)
-- [UC02 - Visualizar Postagem](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Interação-com-Publicação#uc02---visualizar-postagem)
-- [UC03 - Copiar link da publicação](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Interação-com-Publicação#uc03---copiar-link-da-publica%C3%A7%C3%A3o)
-- [UC04 - Curtir um comentário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Interação-com-Publicação#uc04---curtir-um-coment%C3%A1rio)
-- [UC05 - Denunciar publicação](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Interação-com-Publicação#uc05---denunciar-publica%C3%A7%C3%A3o)
-- [UC06 - Arquivar publicação](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Interação-com-Publicação#uc06---arquivar-publica%C3%A7%C3%A3o)
-- [UC07 - Compartilhar Publicação](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Interação-com-Publicação#uc07---compartilhar-publica%C3%A7%C3%A3o)
-- [UC08 - Traduzir legenda da publicação](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Interação-com-Publicação#uc08---traduzir-legenda-da-publica%C3%A7%C3%A3o)
-- [UC09 - Salvar publicação](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Interação-com-Publicação#uc09---salvar-publica%C3%A7%C3%A3o)
-
+- [UC01 - Ativar/Desativar notificação de publicação](#uc01---ativardesativar-notifica%C3%A7%C3%A3o-de-publica%C3%A7%C3%A3o)
+- [UC02 - Visualizar Postagem](#uc02---visualizar-postagem)
+- [UC03 - Copiar link da publicação](#uc03---copiar-link-da-publica%C3%A7%C3%A3o)
+- [UC04 - Curtir um comentário](#uc04---curtir-um-coment%C3%A1rio)
+- [UC05 - Denunciar publicação](#uc05---denunciar-publica%C3%A7%C3%A3o)
+- [UC06 - Arquivar publicação](#uc06---arquivar-publica%C3%A7%C3%A3o)
+- [UC07 - Compartilhar Publicação](#uc07---compartilhar-publica%C3%A7%C3%A3o)
+- [UC08 - Traduzir legenda da publicação](#uc08---traduzir-legenda-da-publica%C3%A7%C3%A3o)
+- [UC09 - Salvar publicação](#uc09---salvar-publica%C3%A7%C3%A3o)
+- [UC10 - Curtir Publicação](#uc10---curtir-publica%C3%A7%C3%A3o)
+- [UC11 - Comentar Publicação](#uc11---comentar-publica%C3%A7%C3%A3o)
+- [UC12 - Visualizar Comentário](#uc12---visualizar-comentário)
 ---
 
 ## UC01 - Ativar/Desativar notificação de publicação
