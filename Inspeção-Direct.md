@@ -17,4 +17,4 @@
 [![](https://uploaddeimagens.com.br/images/001/431/589/original/uc06RegistroDirect.png?1527084051)](https://uploaddeimagens.com.br/images/001/431/589/original/uc06RegistroDirect.png?1527084051)
 
 ### Medição da Inspeção
-[![](http://uploaddeimagens.com.br/images/001/431/397/original/3_med_direct.jpg?1527077997)](http://uploaddeimagens.com.br/images/001/431/397/original/3_med_direct.jpg?1527077997)
+[![](https://uploaddeimagens.com.br/images/001/431/592/original/uc06MedicaoDirect.png?1527084098)](https://uploaddeimagens.com.br/images/001/431/592/original/uc06MedicaoDirect.png?1527084098)
