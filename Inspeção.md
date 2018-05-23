@@ -50,7 +50,7 @@ O objetivo pretendido com a produção deste artefato é realizar a análise da 
 
 <p style="text-align: justify;">
 
-Foi utilizado como base para a construção da análise e inspeção dos Casos de Uso o artigo [Inspeção de Qualidade em Descrições de Casos de Uso](http://www.lbd.dcc.ufmg.br/colecoes/sbqs/2008/011.pdf). Com base no modelo de qualidade para descrição de caso de uso descrita pelo autor do artigo, separamos questões relevantes para a análise da qualidade do artefato [Casos de Uso](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso) feita pelo grupo e encontrar defeitos para melhorá-los. Além disso, cada integrante ficou responsável por um dos casos de uso produzidos pelo grupo e, pelo menos, duas pessoas fizeram a análise, para obter pontos de vista diferentes, com focos diferentes.<br>
+Foi utilizado como base para a construção da análise e inspeção dos Casos de Uso o artigo [Inspeção de Qualidade em Descrições de Casos de Uso](http://www.lbd.dcc.ufmg.br/colecoes/sbqs/2008/011.pdf). Com base no modelo de qualidade para descrição de caso de uso descrita pelo autor do artigo, separamos questões relevantes para a análise da qualidade do artefato [Casos de Uso](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso) feita pelo grupo e encontrar defeitos para melhorá-los. Além disso, cada integrante ficou responsável por um dos casos de uso produzidos pelo grupo e, pelo menos, duas pessoas fizeram a análise, para obter pontos de vista diferentes, com focos diferentes. Para realizar essa inspeção foi utilizada uma amostragem de 22,5% dos casos de uso, totalizando 18 casos de uso inspecionados<br>
 Após a inspeção, foi realizada a medição da inspeção, também com base no artigo [Inspeção de Qualidade em Descrições de Casos de Uso](http://www.lbd.dcc.ufmg.br/colecoes/sbqs/2008/011.pdf), onde é apresentado uma técnica para realizar a medição da inspeção. Onde são definidos pesos para cada nível de impacto, e assim é calculado a proporção de questões aplicadas na inspeção e a quantidade de questões em que o caso de uso não estava na conformidade. Depois, essa proporção é comparada com a porcentagem de tolerância definida no planejamento da medição. Caso a porcentagem de critérios que não estejam em conformidade, for menor ou igual ao critério de aceite, o caso de uso é aprovado, caso contrário, reprovado.
 A lista de perguntas utilizadas para fazer o registro de inspeção e seus respectivos impactos podem ser vistos na figura a seguir:
 
@@ -66,8 +66,7 @@ A lista de perguntas utilizadas para fazer o registro de inspeção e seus respe
 - [Transmissão ao vivo](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Inspeção-Live)  
 
 ## 5. Resultados
-
-<p align="justify">
+Após a inspeção e a medição da inspeção, conseguimos medir a qualidade do nossos casos de uso. Dentro da amostragem selecionada, percebemos um maior percentual de não conformidades no casos de uso Geral, com 
 
 ## 6. Conclusões
 
