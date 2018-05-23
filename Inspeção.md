@@ -60,9 +60,9 @@ A lista de perguntas utilizadas para fazer o registro de inspeção e seus respe
 
 ## 4. Inspeção de Casos de Uso
 - [Geral](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Inspeção-Geral)  
-- [Stories](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Inspeção-Stories)  
+- [Stories](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Inspeção-Stories)    
+- [Direct](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Inspeção-Direct)
 - [Publicações](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Inspeção-Publicação)  
-- [Direct](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Inspeção-Direct)  
 - [Interações com Publicações](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Inspeção-Interações)  
 - [Transmissão ao vivo](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Inspeção-Live)  
 
