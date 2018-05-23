@@ -10,7 +10,7 @@
 [![](https://uploaddeimagens.com.br/images/001/431/583/original/uc05RegistroDirect.png?1527083937)](https://uploaddeimagens.com.br/images/001/431/583/original/uc05RegistroDirect.png?1527083937)
 
 ### Medição da Inspeção
-[![](http://uploaddeimagens.com.br/images/001/431/393/original/2_med_direct.jpg?1527077715)](http://uploaddeimagens.com.br/images/001/431/393/original/2_med_direct.jpg?1527077715)
+[![](https://uploaddeimagens.com.br/images/001/431/585/original/uc05MedicaoDirect.png?1527083988)](https://uploaddeimagens.com.br/images/001/431/585/original/uc05MedicaoDirect.png?1527083988)
 
 ## UC06 - Enviar Foto/Vídeo
 ### Registro da Inspeção
