@@ -15,6 +15,7 @@ Data|Autor(es)|Descrição|Versão
 22/05/2018|Maria Luiza|<p style="text-align: justify;">Adicionando inspeção dos casos de uso do diagrama Interação com Publicações</p>|1.2
 22/05/2018|Lucas Lermen|<p style="text-align: justify;">Adicionando inspeção dos casos de uso do diagrama Transmissão Ao Vivo</p>|1.3
 22/05/2018|Lucas Penido|<p style="text-align: justify;">Adicionando inspeção dos casos de uso do diagrama Transmissão Ao Vivo</p>|1.4
+23/05/2018|Andrew Lucas|<p style="text-align: justify;">Escrevendo resultados</p>|0.6
 
 
 ## Sumário
