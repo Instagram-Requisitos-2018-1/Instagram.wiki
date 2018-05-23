@@ -1,5 +1,4 @@
 ## Histórico de Versões
-
 Data|Autor(es)|Descrição|Versão
 -|-|-|-
 22/05/2018|Maria Luiza|<p style="text-align: justify;">Criando estrutura do documento, questões e escrita da introdução</p>|0.1
