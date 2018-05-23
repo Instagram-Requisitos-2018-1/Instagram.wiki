@@ -4,7 +4,7 @@
 [![](https://uploaddeimagens.com.br/images/001/431/555/original/uc01registroPostagem.png?1527083282)](https://uploaddeimagens.com.br/images/001/431/555/original/uc01registroPostagem.png?1527083282)
 
 ### Medição da Inspeção
-[![](http://uploaddeimagens.com.br/images/001/431/200/original/1_medicao.jpg?1527047030)](http://uploaddeimagens.com.br/images/001/431/200/original/1_medicao.jpg?1527047030)
+[![](https://uploaddeimagens.com.br/images/001/431/560/original/uc01Medicao.png?1527083349)](https://uploaddeimagens.com.br/images/001/431/560/original/uc01Medicao.png?1527083349)
 
 ## UC05 - Editar Foto/Vídeo
 
