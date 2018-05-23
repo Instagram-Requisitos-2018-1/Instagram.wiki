@@ -12,7 +12,7 @@
 [![](https://uploaddeimagens.com.br/images/001/431/563/original/uc05registroPostagem.png?1527083388)](https://uploaddeimagens.com.br/images/001/431/563/original/uc05registroPostagem.png?1527083388)
 
 ### Medição da Inspeção
-[![](http://uploaddeimagens.com.br/images/001/431/206/original/2_medicao.jpg?1527047398)](http://uploaddeimagens.com.br/images/001/431/206/original/2_medicao.jpg?1527047398)
+[![](https://uploaddeimagens.com.br/images/001/431/564/original/uc05Medi%C3%A7aoPostagem.png?1527083434)](https://uploaddeimagens.com.br/images/001/431/564/original/uc05Medi%C3%A7aoPostagem.png?1527083434)
 
 ## UC07 - Marcar Usuários/Lugares
 
