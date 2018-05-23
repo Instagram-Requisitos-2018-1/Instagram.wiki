@@ -17,7 +17,7 @@
 ## UC07 - Marcar Usuários/Lugares
 
 ### Registro da Inspeção
-[![](http://uploaddeimagens.com.br/images/001/431/208/original/3_publicacao.jpg?1527047574)](http://uploaddeimagens.com.br/images/001/431/208/original/3_publicacao.jpg?1527047574)
+[![](https://uploaddeimagens.com.br/images/001/431/566/original/uc07RegistroPostagem.png?1527083478)](https://uploaddeimagens.com.br/images/001/431/566/original/uc07RegistroPostagem.png?1527083478)
 
 ### Medição da Inspeção
 [![](http://uploaddeimagens.com.br/images/001/431/213/original/3_medicao.jpg?1527047855)](http://uploaddeimagens.com.br/images/001/431/213/original/3_medicao.jpg?1527047855)
