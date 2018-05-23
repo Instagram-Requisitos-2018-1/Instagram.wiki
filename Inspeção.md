@@ -16,6 +16,7 @@ Data|Autor(es)|Descrição|Versão
 22/05/2018|Lucas Lermen|<p style="text-align: justify;">Adicionando inspeção dos casos de uso do diagrama Transmissão Ao Vivo</p>|1.3
 22/05/2018|Lucas Penido|<p style="text-align: justify;">Adicionando inspeção dos casos de uso do diagrama Transmissão Ao Vivo</p>|1.4
 23/05/2018|Andrew Lucas|<p style="text-align: justify;">Escrevendo resultados</p>|1.5
+23/05/2018|Natália Rodrigues|<p style="text-align: justify;">Adicionando Conclusão</p>|1.6
 
 
 ## Sumário
