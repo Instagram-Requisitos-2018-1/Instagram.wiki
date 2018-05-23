@@ -9,7 +9,7 @@
 ## UC05 - Editar Foto/Vídeo
 
 ### Registro da Inspeção
-[![](http://uploaddeimagens.com.br/images/001/431/203/original/2_publicacao.jpg?1527047239)](http://uploaddeimagens.com.br/images/001/431/203/original/2_publicacao.jpg?1527047239)
+[![](https://uploaddeimagens.com.br/images/001/431/563/original/uc05registroPostagem.png?1527083388)](https://uploaddeimagens.com.br/images/001/431/563/original/uc05registroPostagem.png?1527083388)
 
 ### Medição da Inspeção
 [![](http://uploaddeimagens.com.br/images/001/431/206/original/2_medicao.jpg?1527047398)](http://uploaddeimagens.com.br/images/001/431/206/original/2_medicao.jpg?1527047398)
