@@ -20,4 +20,4 @@
 [![](https://uploaddeimagens.com.br/images/001/431/566/original/uc07RegistroPostagem.png?1527083478)](https://uploaddeimagens.com.br/images/001/431/566/original/uc07RegistroPostagem.png?1527083478)
 
 ### Medição da Inspeção
-[![](http://uploaddeimagens.com.br/images/001/431/213/original/3_medicao.jpg?1527047855)](http://uploaddeimagens.com.br/images/001/431/213/original/3_medicao.jpg?1527047855)
+[![](https://uploaddeimagens.com.br/images/001/431/569/original/uc07Medi%C3%A7%C3%A3oPostagem.png?1527083521)](https://uploaddeimagens.com.br/images/001/431/569/original/uc07Medi%C3%A7%C3%A3oPostagem.png?1527083521)
