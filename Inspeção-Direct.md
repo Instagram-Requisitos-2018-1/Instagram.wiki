@@ -3,7 +3,7 @@
 [![](https://uploaddeimagens.com.br/images/001/431/580/original/uc01RegistroDirect.png?1527083822)](https://uploaddeimagens.com.br/images/001/431/580/original/uc01RegistroDirect.png?1527083822)
 
 ### Medição da Inspeção
-[![](http://uploaddeimagens.com.br/images/001/431/388/original/1_med_direct.jpg?1527077360)](http://uploaddeimagens.com.br/images/001/431/388/original/1_med_direct.jpg?1527077360)
+[![](https://uploaddeimagens.com.br/images/001/431/581/original/uc01MedicaoDirect.png?1527083892)](https://uploaddeimagens.com.br/images/001/431/581/original/uc01MedicaoDirect.png?1527083892)
 
 ## UC05 - Mandar Direct
 ### Registro da Inspeção
