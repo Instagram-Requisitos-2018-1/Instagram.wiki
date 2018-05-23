@@ -4,6 +4,18 @@ Data|Autor(es)|Descrição|Versão
 -|-|-|-
 22/05/2018|Maria Luiza|<p style="text-align: justify;">Criando estrutura do documento, questões e escrita da introdução</p>|0.1
 22/05/2018|Andrew Lucas|<p style="text-align: justify;">Criando páginas para documentar as inspeções</p>|0.2
+22/05/2018|Natália Rodrigues|<p style="text-align: justify;">Adicionando inspeção dos casos de uso do diagrama Geral</p>|0.3
+22/05/2018|Andrew Lucas|<p style="text-align: justify;">Adicionando inspeção dos casos de uso do diagrama Geral</p>|0.4
+22/05/2018|Maria Luiza|<p style="text-align: justify;">Adicionando inspeção dos casos de uso do diagrama Stories</p>|0.5
+22/05/2018|Andrew Lucas|<p style="text-align: justify;">Adicionando inspeção dos casos de uso do diagrama Stories</p>|0.6
+22/05/2018|Kamilla Costa|<p style="text-align: justify;">Adicionando inspeção dos casos de uso do diagrama Publicação</p>|0.7
+22/05/2018|Natália Rodrigues|<p style="text-align: justify;">Adicionando inspeção dos casos de uso do diagrama Publicação</p>|0.8
+22/05/2018|Gabriela Moraes|<p style="text-align: justify;">Adicionando inspeção dos casos de uso do diagrama Direct</p>|0.9
+22/05/2018|Kamilla Costa|<p style="text-align: justify;">Adicionando inspeção dos casos de uso do diagrama Direct</p>|1.0
+22/05/2018|Gabriela Moraes|<p style="text-align: justify;">Adicionando inspeção dos casos de uso do diagrama Interação com Publicações</p>|1.2
+22/05/2018|Maria Luiza|<p style="text-align: justify;">Adicionando inspeção dos casos de uso do diagrama Interação com Publicações</p>|1.3
+22/05/2018|Lucas Lermen|<p style="text-align: justify;">Adicionando inspeção dos casos de uso do diagrama Transmissão Ao Vivo</p>|1.4
+22/05/2018|Lucas Penido|<p style="text-align: justify;">Adicionando inspeção dos casos de uso do diagrama Transmissão Ao Vivo</p>|1.5
 
 
 ## Sumário
