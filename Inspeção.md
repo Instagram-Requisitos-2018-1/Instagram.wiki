@@ -70,3 +70,4 @@ A lista de perguntas utilizadas para fazer o registro de inspeção e seus respe
 Após a inspeção e a medição da inspeção, conseguimos medir a qualidade do nossos casos de uso. Dentro da amostragem selecionada, percebemos um maior percentual de não conformidades no casos de uso Geral, com 32,71% de não conformidades, e já começamos a refatoração do documento.
 
 ## 6. Conclusões
+<p align="justify">A realização da inspeção de casos de uso possibilitou a análise das especificações de uma amostra aleatória dos casos de uso especificados pela equipe, o que trouxe uma abordagem sistematizada para a verificação dos mesmos e contribuiu para a identificação de erros. A partir disso, a correção dos pontos indicados ficará mais fácil, assim como a verificação e correção das demais especificações elaboradas.</p>
