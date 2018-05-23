@@ -6,12 +6,15 @@
 
 ## Especificação de casos de uso
 #### Sumário
-- [UC01 - Ativar/Desativar notificação de publicação](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Publica%C3%A7%C3%A3o#uc01---ativardesativar-notifica%C3%A7%C3%A3o-de-publica%C3%A7%C3%A3o)
-- [UC02 - Copiar link da publicação](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Publica%C3%A7%C3%A3o#uc02---copiar-link-da-publica%C3%A7%C3%A3o)
-- [UC03 - Curtir um comentário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Publica%C3%A7%C3%A3o#uc03---curtir-um-coment%C3%A1rio)
-- [UC04 - Denunciar publicação](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Publica%C3%A7%C3%A3o#uc04---denunciar-publica%C3%A7%C3%A3o)
-- [UC05 - Arquivar publicação](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Publica%C3%A7%C3%A3o#uc05---arquivar-publica%C3%A7%C3%A3o)
-- [UC06 - Compartilhar Publicação](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Publica%C3%A7%C3%A3o#uc06---compartilhar-publica%C3%A7%C3%A3o)
+- [UC01 - Ativar/Desativar notificação de publicação](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Interação-com-Publicação#uc01---ativardesativar-notifica%C3%A7%C3%A3o-de-publica%C3%A7%C3%A3o)
+- [UC02 - Visualizar Postagem](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Interação-com-Publicação#uc02---visualizar-postagem)
+- [UC03 - Copiar link da publicação](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Interação-com-Publicação#uc03---copiar-link-da-publica%C3%A7%C3%A3o)
+- [UC04 - Curtir um comentário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Interação-com-Publicação#uc04---curtir-um-coment%C3%A1rio)
+- [UC05 - Denunciar publicação](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Interação-com-Publicação#uc05---denunciar-publica%C3%A7%C3%A3o)
+- [UC06 - Arquivar publicação](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Interação-com-Publicação#uc06---arquivar-publica%C3%A7%C3%A3o)
+- [UC07 - Compartilhar Publicação](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Interação-com-Publicação#uc07---compartilhar-publica%C3%A7%C3%A3o)
+- [UC08 - Traduzir legenda da publicação](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Interação-com-Publicação#uc08---traduzir-legenda-da-publica%C3%A7%C3%A3o)
+- [UC09 - Salvar publicação](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Interação-com-Publicação#uc09---salvar-publica%C3%A7%C3%A3o)
 
 ---
 
