@@ -2,7 +2,7 @@
 
 ## Diagrama
 
-![imagem](https://uploaddeimagens.com.br/images/001/378/649/original/Casos_de_uso_-_Publica%C3%A7%C3%A3o.png?1524031957)
+![imagem](https://uploaddeimagens.com.br/images/001/431/086/original/Casos_de_uso_-_Publica%C3%A7%C3%A3o.png?1527041266)
 
 ## Especificação de casos de uso
 #### Sumário
