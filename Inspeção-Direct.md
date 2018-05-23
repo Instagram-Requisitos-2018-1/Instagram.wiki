@@ -1,10 +1,10 @@
-# Inspeção Publicação
+# Inspeção Direct
 ## Registro da Inspeção
-#### UC01 - Publicar Foto/Vídeo
+#### UC01 - Criar Grupo no Direct
 [![]()]()
 
-#### UC05 - Editar Foto/Vídeo
+#### UC05 - Mandar Direct
 [![]()]()
 
-#### UC07 - Marcar Usuários/Lugares
+#### UC06 - Enviar Foto/Vídeo
 [![]()]()
