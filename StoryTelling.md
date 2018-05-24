@@ -3,5 +3,5 @@
 
 ## StoryTelling - Postagem-Stories
 [![1](https://uploaddeimagens.com.br/images/001/433/499/original/1.png?1527169330)](https://uploaddeimagens.com.br/images/001/433/499/original/1.png?1527169330)
-
+[![2](https://uploaddeimagens.com.br/images/001/433/504/original/2.png?1527169531)](https://uploaddeimagens.com.br/images/001/433/504/original/2.png?1527169531)
 
