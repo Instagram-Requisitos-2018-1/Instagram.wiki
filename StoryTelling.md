@@ -5,7 +5,7 @@ Data|Autor(es)|Descrição|Versão
 20/05/2018|Natália Rodrigues|Adicionando StoryTelling Divulgação|0.1
 24/05/2018|Kamilla Costa|Adicionando StoryTelling Stories|0.2
 26/05/2018|Maria Luiza|Adicionando StoryTelling Interação|0.3
-29/05/2018|Natália Rodrigues|Adicionando Introdução|0.4
+29/05/2018|Natália Rodrigues|Adicionando Introdução, Objetivos, Metodologia e Conclusão|0.4
 
 ## Sumário
 
@@ -27,10 +27,10 @@ Data|Autor(es)|Descrição|Versão
 <p align="justify">Serão exibidos aqui StoryTellings dos cenários de divulgação (ou monetização), de stories e de interação. Todos eles foram baseados na experiência dos autores com a aplicação e buscam retratar características comuns dos usuários da aplicação em determinadas situações.<p/>
 
 ## 2. Objetivos
-<p align="justify"><p /> 
+<p align="justify">A realização desta técnica de elicitação tem como objetivo a identificação de requisitos do aplicativo Instagram, sejam eles funcionais ou não funcionais. Com a produção dos artefatos, pretende-se tornar claras as intenções de alguns tipos de usuários com a utilização da aplicação e, assim, detectar funcionalidades e critérios de qualidade relevantes para o sistema.<p /> 
 
 ## 3. Metodologia 
-<p align="justify"><p /> 
+<p align="justify">Para a elaboração dos StoryTellings exibidos a seguir, foram utilizados artefatos produzidos anteriormente, como o RichPicture, assim como técnicas de observação e introspecção. A experiência dos autores com a aplicação contou muito, assim como a utilização constante do sistema, o que ajudou a identificar e ilustrar com maior clareza alguns dos cenários que geralmente ocorrem com os usuários e interessados no Instagram.<p /> 
 
 ## 4.StoryTellings
 
@@ -50,5 +50,5 @@ Data|Autor(es)|Descrição|Versão
 [![1](https://uploaddeimagens.com.br/images/001/437/890/original/StoryTelling.jpg?1527383249)](https://uploaddeimagens.com.br/images/001/437/890/original/StoryTelling.jpg?1527383249)
 
 ## 5. Conclusão
-<p align="justify">
+<p align="justify">Com os cenários aqui ilustrados, pudemos elicitar requisitos e obter um entendimento maior acerca da aplicação, o que nos fornece uma maior habilidade na análise do sistema como um todo.<p />
 
