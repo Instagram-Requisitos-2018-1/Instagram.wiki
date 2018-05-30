@@ -1,0 +1,132 @@
+## Histórico de Versões
+
+Data|Autor(es)|Descrição|Versão
+-|-|-|-
+20/05/2018|Natália Rodrigues|Adicionando Entrevista Sobre Comércio e Monetização|0.1
+
+## Sumário
+
+1. [Introdução](#1-introdução)  
+2. [Objetivos](#2-objetivos)  
+3. [Metodologia](#3-metodologia)  
+4. [Entrevistas](#4-entrevistas)<br/>
+4.1. [Comércio e Monetização](#41-comércio-e-monetização)
+5. [Conclusão](#5-conclusão)
+
+## 1. Introdução
+
+### 1.1 Propósito
+<p align="justify"><p />
+
+### 1.2. Escopo
+<p align="justify"><p/>
+
+## 2. Objetivos
+<p align="justify"><p /> 
+
+## 3. Metodologia 
+<p align="justify"><p /> 
+
+## 4. Entrevistas
+
+### 4.1. Comércio e Monetização
+#### Perguntas
+|||
+|-|-|
+|1|Você segue algum “influenciador digital”?|
+|2|Se sim, você segue muitos ou poucos? O que eles geralmente postam?|
+|3|Você segue algum perfil comercial?|
+|4|Se sim, você segue muitos ou poucos? Qual o tipo de segmento mais comum entre os perfis comerciais que você segue?|
+|5|Você já comprou algo porque viu alguém usando no Instagram? O quê?|
+|6|Você já comprou algo de alguma loja que divulga seus produtos no Instagram por meio de “influenciadores digitais”?|
+|7|E por meio de perfil comercial próprio da loja?|
+|8|Se sim, você comprou por que viu no Instagram ou por outro motivo?|
+|9|Se comprou porque viu no Instagram, o que você achou do produto? Era de boa qualidade? Valeu o dinheiro gasto?|
+|10|Você já utilizou algum serviço específico divulgado pelo Instagram? Qual?|
+|11|Se sim, o que você achou do serviço? Ele tinha qualidade?|
+|12|O que você acha da divulgação de produtos e serviços pelo Instagram?|
+|13|Você gostaria que houvessem menos anúncios no Instagram? Por quê?|
+
+#### Respostas
+___
+**Entrevistada:** Gessika Cristina Cavalcante Frota<br>
+**Idade:** 26 anos
+
+|||
+|-|-|
+|1| ​Sim!|
+|2|Sigo poucos. A maioria das postagens são sobre moda e vida fitness.|
+|3|Sim!|
+|4|Sigo poucos. O segmento mais comum é moda. Especialmente, roupas no varejo.|
+|5|Sim. Roupas.|
+|6|Sim.|
+|7|Sim!|
+|8|Porque vi no Instagram.|
+|9|Achei excelente. Uso bastante e valeu o dinheiro gasto.|
+|10|Não!|
+|11|-|
+|12|Acho ótimo. É uma excelente forma de ajudar pessoas que não tem tempo de sair para comprar devido ao cotidiano puxado. É um facilitador.|
+|13|Não. Eu gosto dos anúncios. São inspiradores e práticos.|
+___
+
+**Entrevistada:** Víviann Rodrigues Santos da Silva<br>
+**Idade:** 18 anos
+
+[Áudio](https://drive.google.com/open?id=1uFLzvWZsN4paqAbVe6TKJl8_3vorUVOw)
+___
+
+**Entrevistado:** Antônio Marcos dos Santos Frota Souza<br>
+**Idade**: 19 anos
+
+|||
+|-|-|
+|1|Sim.|
+|2|Poucos, postam mais conteúdos voltados para a publicidade.|
+|3|Não.|
+|4|-|
+|5|Sim, produtos alimentícios.|
+|6|Não.|
+|7|Não.|
+|8|-|
+|9|Sim, valeu.|
+|10|Não.|
+|11|-|
+|12|Uma forma de divulgar o produto de determinada marca para um grande público.|
+|13|Sim, pois é chato.|
+___
+
+**Entrevistado:** Victor Emanuel Terêncio de Oliveira Souza<br>
+**Idade:** 20 anos
+
+|||
+|-|-|
+|1|Sim.|
+|2|Sigo poucos, geralmente postam fotos de festas e fazem "propaganda" de ig's.|
+|3|Sim.|
+|4|​Poucos, geralmente lojas de equipamentos tecnológicos.|
+|5|Sim, um _smartwatch_.|
+|6|Não.|
+|7|Sim.|
+|8|Comprei porque gostei da utilidade.|
+|9|Não valeu a pena, era ruim... Dinheiro jogado fora.|
+|10|Nunca utilizei.|
+|11|-|
+|12|Grande parte das pessoas são influenciadas, portanto, acho uma boa iniciativa, porque também, atinge um grande público.|
+|13|Não... Às vezes são úteis, não queria que não tivesse.|
+___
+
+**Entrevistado:** Hallyson Ângelo Cordeiro Júnior<br>
+**Idade:** 20 anos
+
+[Áudio 1](https://drive.google.com/open?id=1W0oZytlWI8JCVn1nyaTPB3tNqDDSxvSW)<br>
+[Áudio 2](https://drive.google.com/open?id=12tGSQtodYaGzPuegWSZ_Ubt9bSzBldxl)<br>
+[Áudio 3](https://drive.google.com/open?id=1M-WGDF86hg5LpOD4j5d1NPrNN0AJpqOd)<br>
+[Áudio 4](https://drive.google.com/open?id=1nIc3ME7YLB_-z5DZVShw9zhpUYn3bqIr)<br>
+[Áudio 5](https://drive.google.com/open?id=1zG_Zc-2DNgxrXMAx1Xzaj0DpSuQlOX3T)<br>
+[Áudio 6](https://drive.google.com/open?id=1i3gnM9ewNl5UhIEf0tAaE08veY4VfIwA)<br>
+
+___
+
+## 5. Conclusão
+<p align="justify"><p />
+
