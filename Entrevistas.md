@@ -2,7 +2,7 @@
 
 Data|Autor(es)|Descrição|Versão
 -|-|-|-
-20/05/2018|Natália Rodrigues|Adicionando Entrevista Sobre Comércio e Monetização|0.1
+30/05/2018|Natália Rodrigues|Adicionando Entrevista Sobre Comércio e Monetização|0.1
 
 ## Sumário
 
