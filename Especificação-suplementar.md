@@ -50,8 +50,6 @@ O documento está organizado da seguinte maneira:
 - Suportabilidade
 - Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line
 - Interface
-- Requisitos de Licenciamento
-- Observações Legais, de Direitos Autorais
 
 ## 2. Funcionalidades
 <p align="justify">Os requisitos funcionais são capturados através dos casos de uso definidos.
