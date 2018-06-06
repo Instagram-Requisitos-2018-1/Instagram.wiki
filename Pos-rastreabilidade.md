@@ -35,6 +35,24 @@ Para construir as planilhas apresentadas, foram identificados os requisitos leva
 
 ## 4. _Baseline_ de Requisitos
 
+|ID|Requisito|Tipo|
+|-|-|-|
+|R1|||
+|R1|||
+|R1|||
+|R1|||
+|R1|||
+|R1|||
+|R1|||
+|R1|||
+|R1|||
+|R1|||
+|R1|||
+|R1|||
+|R1|||
+|R1|||
+|R1|||
+
 ## 5. _Backward-From_
 
 ## 6. _Forward-To_
