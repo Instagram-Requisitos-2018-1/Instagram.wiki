@@ -292,256 +292,256 @@ Para construir as planilhas apresentadas, foram identificados os requisitos leva
 
 |Requisito|Fonte|Referência|
 |-|-|-|
-|R001|RichPicture|Funcional|
-|R002|RichPicture|Funcional|
-|R003|RichPicture|Funcional|
-|R004|RichPicture|Funcional|
-|R005|RichPicture|Funcional|
-|R006|RichPicture|Funcional|
-|R007|RichPicture|Funcional|
-|R008|RichPicture|Funcional|
-|R009|RichPicture|Funcional|
-|R010|RichPicture|Não Funcional|
-|R011|RichPicture|Não Funcional|
-|R012|RichPicture|Funcional|
-|R013|RichPicture|Funcional|
-|R014|RichPicture|Funcional|
-|R015|RichPicture|Funcional|
-|R016|RichPicture|Funcional|
-|R017|RichPicture|Funcional|
-|R018|RichPicture|Funcional|
-|R019|RichPicture|Funcional|
-|R020|RichPicture|Funcional|
-|R021|RichPicture|Funcional|
-|R022|RichPicture|Funcional|
-|R023|RichPicture|Funcional|
-|R024|RichPicture|Funcional|
-|R025|RichPicture|Funcional|
-|R026|RichPicture|Funcional|
-|R027|RichPicture|Funcional|
-|R028|Questionário|Funcional|
-|R029|Questionário|Funcional|
-|R030|Questionário|Não Funcional|
-|R031|Análise de Protocolo|Funcional|
-|R032|Análise de Protocolo|Funcional|
-|R033|Análise de Protocolo|Funcional|
-|R034|Análise de Protocolo|Funcional|
-|R035|Análise de Protocolo|Funcional|
-|R036|Análise de Protocolo|Funcional|
-|R037|Análise de Protocolo|Funcional|
-|R038|Análise de Protocolo|Funcional|
-|R039|Análise de Protocolo|Funcional|
-|R040|Análise de Protocolo|Funcional|
-|R041|Análise de Protocolo|Funcional|
-|R042|Análise de Protocolo|Funcional|
-|R043|Análise de Protocolo|Funcional|
-|R044|Análise de Protocolo|Funcional|
-|R045|Análise de Protocolo|Funcional|
-|R046|MoSCoW|Funcional|
-|R047|MoSCoW|Funcional|
-|R048|MoSCoW|Funcional|
-|R049|MoSCoW|Funcional|
-|R050|MoSCoW|Funcional|
-|R051|MoSCoW|Funcional|
-|R052|MoSCoW|Funcional|
-|R053|MoSCoW|Funcional|
-|R054|MoSCoW|Funcional|
-|R055|MoSCoW|Funcional|
-|R056|MoSCoW|Funcional|
-|R057|MoSCoW|Funcional|
-|R058|MoSCoW|Funcional|
-|R059|MoSCoW|Funcional|
-|R060|MoSCoW|Funcional|
-|R061|MoSCoW|Funcional|
-|R062|MoSCoW|Funcional|
-|R063|MoSCoW|Funcional|
-|R064|MoSCoW|Funcional|
-|R065|MoSCoW|Funcional|
-|R066|MoSCoW|Funcional|
-|R067|MoSCoW|Funcional|
-|R068|MoSCoW|Funcional|
-|R069|MoSCoW|Funcional|
-|R070|MoSCoW|Funcional|
-|R071|MoSCoW|Funcional|
-|R072|MoSCoW|Funcional|
-|R073|MoSCoW|Funcional|
-|R074|MoSCoW|Funcional|
-|R075|MoSCoW|Funcional|
-|R076|MoSCoW|Funcional|
-|R077|MoSCoW|Funcional|
-|R078|MoSCoW|Funcional|
-|R079|MoSCoW|Funcional|
-|R080|MoSCoW|Funcional|
-|R081|MoSCoW|Funcional|
-|R082|MoSCoW|Funcional|
-|R083|MoSCoW|Funcional|
-|R084|MoSCoW|Funcional|
-|R085|MoSCoW|Funcional|
-|R086|MoSCoW|Funcional|
-|R087|MoSCoW|Funcional|
-|R088|MoSCoW|Funcional|
-|R089|MoSCoW|Funcional|
-|R090|MoSCoW|Funcional|
-|R091|MoSCoW|Funcional|
-|R092|MoSCoW|Funcional|
-|R093|MoSCoW|Funcional|
-|R094|MoSCoW|Funcional|
-|R095|MoSCoW|Funcional|
-|R096|MoSCoW|Funcional|
-|R097|MoSCoW|Funcional|
-|R098|MoSCoW|Funcional|
-|R099|MoSCoW|Funcional|
-|R100|MoSCoW|Funcional|
-|R101|MoSCoW|Funcional|
-|R102|MoSCoW|Funcional|
-|R103|MoSCoW|Funcional|
-|R104|MoSCoW|Funcional|
-|R105|MoSCoW|Funcional|
-|R106|MoSCoW|Funcional|
-|R107|MoSCoW|Funcional|
-|R108|MoSCoW|Funcional|
-|R109|MoSCoW|Funcional|
-|R110|MoSCoW|Funcional|
-|R111|MoSCoW|Funcional|
-|R112|MoSCoW|Funcional|
-|R113|MoSCoW|Funcional|
-|R114|MoSCoW|Funcional|
-|R115|MoSCoW|Funcional|
-|R116|MoSCoW|Funcional|
-|R117|MoSCoW|Funcional|
-|R118|MoSCoW|Funcional|
-|R119|MoSCoW|Funcional|
-|R120|MoSCoW|Funcional|
-|R121|MoSCoW|Funcional|
-|R122|MoSCoW|Funcional|
-|R123|MoSCoW|Funcional|
-|R124|MoSCoW|Funcional|
-|R125|MoSCoW|Funcional|
-|R126|MoSCoW|Funcional|
-|R127|MoSCoW|Não Funcional|
-|R128|MoSCoW|Não Funcional|
-|R129|MoSCoW|Não Funcional|
-|R130|MoSCoW|Funcional|
-|R131|MoSCoW|Funcional|
-|R132|MoSCoW|Não Funcional|
-|R133|MoSCoW|Funcional|
-|R134|MoSCoW|Funcional|
-|R135|MoSCoW|Funcional|
-|R136|MoSCoW|Funcional|
-|R137|MoSCoW|Funcional|
-|R138|MoSCoW|Funcional|
-|R139|MoSCoW|Funcional|
-|R140|MoSCoW|Funcional|
-|R141|MoSCoW|Funcional|
-|R142|MoSCoW|Não Funcional|
-|R143|MoSCoW|Funcional|
-|R144|MoSCoW|Funcional|
-|R145|MoSCoW|Funcional|
-|R146|MoSCoW|Funcional|
-|R147|MoSCoW|Funcional|
-|R148|MoSCoW|Funcional|
-|R149|MoSCoW|Funcional|
-|R150|MoSCoW|Funcional|
-|R151|MoSCoW|Funcional|
-|R152|Cenários|Funcional|
-|R153|Cenários|Funcional|
-|R154|Cenários|Funcional|
-|R155|Cenários|Funcional|
-|R156|Cenários|Funcional|
-|R157|Cenários|Funcional|
-|R158|Cenários|Funcional|
-|R159|Cenários|Funcional|
-|R160|Cenários|Funciona|
-|R161|Cenários|Funcional|
-|R162|Cenários|Funcional|
-|R163|Cenários|Funcional|
-|R164|Cenários|Funcional|
-|R165|Cenários|Funcional|
-|R166|Cenários|Funcional|
-|R167|Cenários|Funcional|
-|R168|Cenários|Funcional|
-|R169|Cenários|Funcional|
-|R170|Cenários|Funcional|
-|R171|Cenários|Funcional|
-|R172|Cenários|Funcional|
-|R173|Cenários|Funcional|
-|R174|Cenários|Funcional|
-|R175|Cenários|Funcional|
-|R176|Cenários|Funcional|
-|R177|Cenários|Funcional|
-|R178|Cenários|Funcional|
-|R179|Cenários|Funcional|
-|R180|Cenários|Funcional|
-|R181|Cenários|Funcional|
-|R182|Cenários|Funcional|
-|R183|Casos de Uso|Funcional|
-|R184|Casos de Uso|Funcional|
-|R185|Casos de Uso|Funcional|
-|R186|Casos de Uso|Funcional|
-|R187|Casos de Uso|Funcional|
-|R188|Casos de Uso|Funcional|
-|R189|Casos de Uso|Funcional|
-|R190|Casos de Uso|Funcional|
-|R191|Casos de Uso|Funcional|
-|R192|Casos de Uso|Funcional|
-|R193|Especificação Suplementar|Não Funcional|
-|R194|Especificação Suplementar|Não Funcional|
-|R195|Especificação Suplementar|Funcional|
-|R196|Especificação Suplementar|Não Funcional|
-|R197|Especificação Suplementar|Não Funcional|
-|R198|Product Backlog|Funcional|
-|R199|Product Backlog|Funcional|
-|R200|Product Backlog|Funcional|
-|R201|Product Backlog|Funcional|
-|R202|Product Backlog|Funcional|
-|R203|Product Backlog|Funcional|
-|R204|Product Backlog|Funcional|
-|R205|Product Backlog|Funcional|
-|R206|Product Backlog|Funcional|
-|R207|Product Backlog|Funcional|
-|R208|NFR|Não Funcional|
-|R209|NFR|Não Funcional|
-|R210|NFR|Não Funcional|
-|R211|NFR|Não Funcional|
-|R212|NFR|Não Funcional|
-|R213|NFR|Não Funcional|
-|R214|NFR|Não Funcional|
-|R215|NFR|Não Funcional|
-|R216|NFR|Não Funcional|
-|R217|NFR|Não Funcional|
-|R218|NFR|Não Funcional|
-|R219|NFR|Funcional|
-|R220|NFR|Não Funcional|
-|R221|NFR|Não Funcional|
-|R222|NFR|Não Funcional|
-|R223|NFR|Não Funcional|
-|R224|NFR|Não Funcional|
-|R225|NFR|Não Funcional|
-|R226|NFR|Não Funcional|
-|R227|NFR|Não Funcional|
-|R228|NFR|Não Funcional|
-|R229|NFR|Não Funcional|
-|R230|NFR|Não Funcional|
-|R231|NFR|Não Funcional|
-|R232|NFR|Não Funcional|
-|R233|NFR|Funcional|
-|R234|NFR|Funcional|
-|R235|NFR|Funcional|
-|R236|NFR|Funcional|
-|R237|NFR|Não Funcional|
-|R238|NFR|Não Funcional|
-|R239|NFR|Não Funcional|
-|R240|NFR|Não Funcional|
-|R241|NFR|Não Funcional|
-|R242|NFR|Não Funcional|
-|R243|NFR|Não Funcional|
-|R244|NFR|Não Funcional|
-|R245|NFR|Não Funcional|
-|R246|NFR|Não Funcional|
-|R247|NFR|Não Funcional|
-|R248|NFR|Não Funcional|
-|R249|NFR|Não Funcional|
-|R250|NFR|Não Funcional|
+|R001|RichPicture|Versão 1.0|
+|R002|RichPicture|Versão 1.0|
+|R003|RichPicture|Versão 1.0|
+|R004|RichPicture|Versão 1.0|
+|R005|RichPicture|Versão 1.0|
+|R006|RichPicture|Versão 1.0|
+|R007|RichPicture|Versão 1.0|
+|R008|RichPicture|Versão 1.0|
+|R009|RichPicture|Versão 1.0|
+|R010|RichPicture|Versão 1.0|
+|R011|RichPicture|Versão 1.0|
+|R012|RichPicture|Versão 1.0|
+|R013|RichPicture|Versão 1.0|
+|R014|RichPicture|Versão 1.0|
+|R015|RichPicture|Versão 1.0|
+|R016|RichPicture|Versão 1.0|
+|R017|RichPicture|Versão 1.0|
+|R018|RichPicture|Versão 1.0|
+|R019|RichPicture|Versão 1.0|
+|R020|RichPicture|Versão 1.0|
+|R021|RichPicture|Versão 1.0|
+|R022|RichPicture|Versão 1.0|
+|R023|RichPicture|Versão 1.0|
+|R024|RichPicture|Versão 2.0|
+|R025|RichPicture|Versão 2.0|
+|R026|RichPicture|Versão 2.0|
+|R027|RichPicture|Versão 2.0|
+|R028|Questionário|Pergunta: "Consegue encontrar amigos facilmente?"|
+|R029|Questionário|Pergunta: "O que acha da funcionalidade Shopping?"|
+|R030|Questionário|Perguntas sobre as opiniões dos usuários a partir de sua experiência|
+|R031|Análise de Protocolo|Cenário Concorrência de Stories|
+|R032|Análise de Protocolo|Cenário Concorrência de Stories|
+|R033|Análise de Protocolo|Cenário Concorrência de Stories|
+|R034|Análise de Protocolo|Cenário de Postar foto/vídeo|
+|R035|Análise de Protocolo|Cenário de Postar foto/vídeo|
+|R036|Análise de Protocolo|Cenário de Postar foto/vídeo|
+|R037|Análise de Protocolo|Cenário de Postar foto/vídeo|
+|R038|Análise de Protocolo|Cenário de Interação com usuários|
+|R039|Análise de Protocolo|Cenário de Direct|
+|R040|Análise de Protocolo|Cenário de Direct|
+|R041|Análise de Protocolo|Cenário de Direct|
+|R042|Análise de Protocolo|Cenário de Direct|
+|R043|Análise de Protocolo|Cenário de Direct|
+|R044|Análise de Protocolo|Cenário de Direct|
+|R045|Análise de Protocolo|Cenário de Direct|
+|R046|MoSCoW|Moscow Social|
+|R047|MoSCoW|Moscow Social|
+|R048|MoSCoW|Moscow Social|
+|R049|MoSCoW|Moscow Social|
+|R050|MoSCoW|Moscow Perfil|
+|R051|MoSCoW|Moscow Perfil|
+|R052|MoSCoW|Moscow Perfil|
+|R053|MoSCoW|Moscow Perfil|
+|R054|MoSCoW|Moscow Perfil|
+|R055|MoSCoW|Moscow Perfil|
+|R056|MoSCoW|Moscow Perfil|
+|R057|MoSCoW|Moscow Perfil|
+|R058|MoSCoW|Moscow Perfil|
+|R059|MoSCoW|Moscow Perfil|
+|R060|MoSCoW|Moscow Perfil|
+|R061|MoSCoW|Moscow Perfil|
+|R062|MoSCoW|Moscow Perfil|
+|R063|MoSCoW|Moscow Perfil|
+|R064|MoSCoW|Moscow Perfil|
+|R065|MoSCoW|Moscow Perfil|
+|R066|MoSCoW|Moscow Publicações|
+|R067|MoSCoW|Moscow Publicações|
+|R068|MoSCoW|Moscow Publicações|
+|R069|MoSCoW|Moscow Publicações|
+|R070|MoSCoW|Moscow Interação|
+|R071|MoSCoW|Moscow Interação|
+|R072|MoSCoW|Moscow Interação|
+|R073|MoSCoW|Moscow Interação|
+|R074|MoSCoW|Moscow Interação|
+|R075|MoSCoW|Moscow Interação|
+|R076|MoSCoW|Moscow Interação|
+|R077|MoSCoW|Moscow Direct|
+|R078|MoSCoW|Moscow Direct|
+|R079|MoSCoW|Moscow Direct|
+|R080|MoSCoW|Moscow Direct|
+|R081|MoSCoW|Moscow Direct|
+|R082|MoSCoW|Moscow Direct|
+|R083|MoSCoW|Moscow Direct|
+|R084|MoSCoW|Moscow Direct|
+|R085|MoSCoW|Moscow Direct|
+|R086|MoSCoW|Moscow Stories|
+|R087|MoSCoW|Moscow Stories|
+|R088|MoSCoW|Moscow Stories|
+|R089|MoSCoW|Moscow Stories|
+|R090|MoSCoW|Moscow Stories|
+|R091|MoSCoW|Moscow Stories|
+|R092|MoSCoW|Moscow Stories|
+|R093|MoSCoW|Moscow Stories|
+|R094|MoSCoW|Moscow Stories|
+|R095|MoSCoW|Moscow Live|
+|R096|MoSCoW|Moscow Live|
+|R097|MoSCoW|Moscow Live|
+|R098|MoSCoW|Moscow Live|
+|R099|MoSCoW|Moscow Live|
+|R100|MoSCoW|Moscow Live|
+|R101|MoSCoW|Moscow Live|
+|R102|MoSCoW|Moscow Explorar|
+|R103|MoSCoW|Moscow Explorar|
+|R104|MoSCoW|Moscow Explorar|
+|R105|MoSCoW|Moscow Explorar|
+|R106|MoSCoW|Moscow Explorar|
+|R107|MoSCoW|Moscow Atividade|
+|R108|MoSCoW|Moscow Atividade|
+|R109|MoSCoW|Moscow Atividade|
+|R110|MoSCoW|Moscow Editar Perfil|
+|R111|MoSCoW|Moscow Editar Perfil|
+|R112|MoSCoW|Moscow Editar Perfil|
+|R113|MoSCoW|Moscow Editar Perfil|
+|R114|MoSCoW|Moscow Editar Perfil|
+|R115|MoSCoW|Moscow Editar Perfil|
+|R116|MoSCoW|Moscow Editar Perfil|
+|R117|MoSCoW|Moscow Convite|
+|R118|MoSCoW|Moscow Convite|
+|R119|MoSCoW|Moscow Convite|
+|R120|MoSCoW|Moscow Convite|
+|R121|MoSCoW|Moscow Opções|
+|R122|MoSCoW|Moscow Opções|
+|R123|MoSCoW|Moscow Opções|
+|R124|MoSCoW|Moscow Opções|
+|R125|MoSCoW|Moscow Configurações|
+|R126|MoSCoW|Moscow Configurações|
+|R127|MoSCoW|Moscow Configurações|
+|R128|MoSCoW|Moscow Configurações|
+|R129|MoSCoW|Moscow Configurações|
+|R130|MoSCoW|Moscow Configurações|
+|R131|MoSCoW|Moscow Configurações|
+|R132|MoSCoW|Moscow Configurações|
+|R133|MoSCoW|Moscow Configurações|
+|R134|MoSCoW|Moscow Configurações|
+|R135|MoSCoW|Moscow Configurações|
+|R136|MoSCoW|Moscow Configurações|
+|R137|MoSCoW|Moscow Configurações|
+|R138|MoSCoW|Moscow Configurações|
+|R139|MoSCoW|Moscow Configurações|
+|R140|MoSCoW|Moscow Configurações|
+|R141|MoSCoW|Moscow Configurações|
+|R142|MoSCoW|Moscow Suporte|
+|R143|MoSCoW|Moscow Suporte|
+|R144|MoSCoW|Moscow Conta|
+|R145|MoSCoW|Moscow Conta|
+|R146|MoSCoW|Moscow Conta|
+|R147|MoSCoW|Moscow Conta|
+|R148|MoSCoW|Moscow Conta|
+|R149|MoSCoW|Moscow Conta|
+|R150|MoSCoW|Moscow Conta|
+|R151|MoSCoW|Moscow Conta|
+|R152|Cenários|Cenário Encontrar Pessoas|
+|R153|Cenários|Cenário Encontrar Pessoas|
+|R154|Cenários|Cenário postar Foto ou Vídeo|
+|R155|Cenários|Cenário postar Foto ou Vídeo|
+|R156|Cenários|Cenário postar Stories|
+|R157|Cenários|Cenário postar Stories|
+|R158|Cenários|Cenário mandar direct|
+|R159|Cenários|Cenário mandar direct|
+|R160|Cenários|Cenário verificar quem visualizou o story|
+|R161|Cenários|Cenário Deletar Stories|
+|R162|Cenários|Cenário compartilhar story como postagem|
+|R163|Cenários|Cenário salvar story no dispositivo antes de postar|
+|R164|Cenários|Cenário salvar story postado no dispositivo|
+|R165|Cenários|Cenário compartilhar Story no Facebook|
+|R166|Cenários|Cenário reportar Stories|
+|R167|Cenários|Cenário enviar foto ou vídeo que desaparece após ser visualizado|
+|R168|Cenários|Cenário sair do Instagram(logout)|
+|R169|Cenários|Cenário apagar histórico de busca|
+|R170|Cenários|Cenário excluir comentário|
+|R171|Cenários|Cenário deixar de seguir um usuário|
+|R172|Cenários|Cenário seguir Hashtag|
+|R173|Cenários|Cenário deixar de seguir Hashtag|
+|R174|Cenários|Cenário  enviar comentário ao Instagram|
+|R175|Cenários|Cenário remover marcação|
+|R176|Cenários|Cenário ver local original das fotos ou vídeos arquivados|
+|R177|Cenários|Cenário salvar Live na galeria|
+|R178|Cenários|Cenário compartilhar Live nos stories|
+|R179|Cenários|Cenário descartar Live|
+|R180|Cenários|Cenário remover amigo da Live em conjunto|
+|R181|Cenários|Cenário solicitar participação na Live de um amigo|
+|R182|Cenários|Cenário desativar notificação de início de uma Live|
+|R183|Casos de Uso|Caso de Uso Geral|
+|R184|Casos de Uso|Caso de Uso Stories|
+|R185|Casos de Uso|Caso de Uso Stories|
+|R186|Casos de Uso|Caso de Uso Stories|
+|R187|Casos de Uso|Caso de Uso Direct|
+|R188|Casos de Uso|Caso de Uso Direct|
+|R189|Casos de Uso|Caso de Uso Direct|
+|R190|Casos de Uso|Caso de Uso Direct|
+|R191|Casos de Uso|Caso de Uso Direct|
+|R192|Casos de Uso|Caso de Uso Publicação|
+|R193|Especificação Suplementar|Tópico de confiabilidade|
+|R194|Especificação Suplementar|Tópico de desempenho|
+|R195|Especificação Suplementar|Tópico de suportabilidade|
+|R196|Especificação Suplementar|Tópico de requisitos de Sistema de Ajuda e de Documentação de Usuário On-line|
+|R197|Especificação Suplementar|Tópico de interface|
+|R198|Product Backlog|US02|
+|R199|Product Backlog|US04|
+|R200|Product Backlog|US09|
+|R201|Product Backlog|US18|
+|R202|Product Backlog|US19|
+|R203|Product Backlog|US23|
+|R204|Product Backlog|US27|
+|R205|Product Backlog|US28|
+|R206|Product Backlog|US68|
+|R207|Product Backlog|US69|
+|R208|NFR|NFR Usabilidade|
+|R209|NFR|NFR Usabilidade|
+|R210|NFR|NFR Usabilidade|
+|R211|NFR|NFR Usabilidade|
+|R212|NFR|NFR Usabilidade|
+|R213|NFR|NFR Usabilidade|
+|R214|NFR|NFR Usabilidade|
+|R215|NFR|NFR Usabilidade|
+|R216|NFR|NFR Usabilidade|
+|R217|NFR|NFR Controle de Conteúdo|
+|R218|NFR|NFR Controle de Conteúdo|
+|R219|NFR|NFR Controle de Conteúdo|
+|R220|NFR|NFR Controle de Conteúdo|
+|R221|NFR|NFR Controle de Conteúdo|
+|R222|NFR|NFR Controle de Conteúdo|
+|R223|NFR|NFR Segurança|
+|R224|NFR|NFR Segurança|
+|R225|NFR|NFR Segurança|
+|R226|NFR|NFR Segurança|
+|R227|NFR|NFR Segurança|
+|R228|NFR|NFR Segurança|
+|R229|NFR|NFR Segurança|
+|R230|NFR|NFR Segurança|
+|R231|NFR|NFR Segurança|
+|R232|NFR|NFR Segurança|
+|R233|NFR|NFR Segurança|
+|R234|NFR|NFR Segurança|
+|R235|NFR|NFR Segurança|
+|R236|NFR|NFR Segurança|
+|R237|NFR|NFR Segurança|
+|R238|NFR|NFR Segurança|
+|R239|NFR|NFR Segurança|
+|R240|NFR|NFR Segurança|
+|R241|NFR|NFR Segurança|
+|R242|NFR|NFR Performance|
+|R243|NFR|NFR Performance|
+|R244|NFR|NFR Performance|
+|R245|NFR|NFR Performance|
+|R246|NFR|NFR Performance|
+|R247|NFR|NFR Performance|
+|R248|NFR|NFR Performance|
+|R249|NFR|NFR Performance|
+|R250|NFR|NFR Performance|
 
 ## 6. _Forward-To_
 
