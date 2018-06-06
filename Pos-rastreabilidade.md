@@ -15,7 +15,7 @@ Data|Autor(es)|Descrição|Versão
 3. [Metodologia](#3-metodologia)
 4. [_Baseline_ de Requisitos](#4-baseline-de-requisitos)
 5. [_Bacward-From_](#5-backward-from)
-6. [_Forward-To_](#6-forward-to)  
+6. [_Forward-From_](#6-forward-from)  
 7. [Resultados](#7-resultados)  
 8. [Conclusão](#8-conclusão)  
 
@@ -543,30 +543,30 @@ Para construir as planilhas apresentadas, foram identificados os requisitos leva
 |R249|NFR|NFR Performance|
 |R250|NFR|NFR Performance|
 
-## 6. _Forward-To_
+## 6. _Forward-From_
 
 |Requisito|RichPicture|Questionário|Análise de Protocolo|StoryTelling|MoSCoW|Cenários|Léxicos|Casos de Uso|Especificação Suplementar|Product Backlog|NFR|i*|
 |-|-|-|-|-|-|-|-|-|-|-|-|-|
 |R001|Versão 1.0|Pergunta: "Qual tipo de postagem você mais usa" e perguntas sobre a experiência do usuário|Cenário: Postar Foto e Vídeo|-|"Publicações<br>id: 1"|C012|"Postar, Postagem"|Geral UC06|-|US16|-|[I* POSTAGEM] HardGoal - Postagem seja Realizada|
 |R002|Versão 1.0|Pergunta: "Como você classifica a interação (curtir, comentar, compartilhar) do Instagram"|"Cenário: Interação com os usuários"|StoryTelling - Interação|"Perfis id: 5,6,7,8 / Explorar id: 4,5 / Funcionalidades da página 'Perfil' id: 3,4,5,6,7"|C018|Postagem|Geral UC02|-|US33, US46|-|-|
 |R003|Versão 1.0|-|-|-|-|-|Postagem|-|-|-|-|-|
-|R004|||||||||||||
-|R005|||||||||||||
-|R006|||||||||||||
-|R007|||||||||||||
-|R008|||||||||||||
-|R009|||||||||||||
-|R010|||||||||||||
-|R011|||||||||||||
-|R012|||||||||||||
-|R013|||||||||||||
-|R014|||||||||||||
-|R015|||||||||||||
-|R016|||||||||||||
-|R017|||||||||||||
-|R018|||||||||||||
-|R019|||||||||||||
-|R020|||||||||||||
+|R004|Versão 1.0|Pergunta: "Consegue editar (aplicar efeitos, filtros, etc) fotos/videos de maneira facil?"|-|-|"Publicações<br>id: 3"|C014|-|Publicação UC05|-|-|-|-|
+|R005|Versão 1.0|-|-|-|"Interação<br>id: 4"|C022|"Salvar, Postagem"|"Geral UC07<br>Publicação UC07<br>Interação UC09"|-|-|-|-|
+|R006|Versão 1.0|-|-|-|"Interação<br>id: 2"|C021|"Compartilhar, Postagem"|Geral UC08|-|-|-|-|
+|R007|Versão 1.0|Pergunta: "Consegue editar (aplicar efeitos, filtros, etc) fotos/videos de maneira facil?"|-|-|"Publicações<br>id: 2,3,4,5,6,7,10"|C014|"Editar, Postagem"|Publicação UC05|-|-|-|-|
+|R008|Versão 1.0|Pergunta: "Consegue encontrar amigos facilmente?"|-|-|"Funcionalidades de 'Convite' da página 'Opções': -id: 3,4<br>Social - id: 1,2,3,4"|C035|"Seguir, Usuário"|Geral UC 04|-|-|-|-|
+|R009|Versão 1.0|Pergunta: "Consegue encontrar amigos facilmente?"|-|-|Explorar - id: 1,2,3|C016|Pesquisar|Geral UC14|-|-|-|-|
+|R010|Versão 1.0|Pergunta: "Você conhece a versão web da aplicação?"|-|-|Funcionalidades do tópico 'Configurações' da página 'Opções' - id: 6|-|-|-|5. Suportabilidade, 7. Interfaces|-|NFR Usabilidade|-|
+|R011|Versão 1.0|Pergunta: "Você conhece a versão web da aplicação?"|-|-|-|-|-|-|5. Suportabilidade, 7. Interfaces|-|NFR Usabilidade|-|
+|R012|Versão 1.0|Pergunta: "Como você classifica a interação (curtir, comentar, compartilhar) do Instagram"|-|-|-|C020|"Comentar, Comentário, Postagem"|Interação UC11|-|-|-|-|
+|R013|Versão 1.0|Pergunta: "Como você classifica a interação (curtir, comentar, compartilhar) do Instagram"|Cenário: Interação com usuários|StoryTelling - Interação|"Interação<br>id: 1"|C019|"Curtir, Curtidas"|Geral UC10|-|-|-|[I* INTERAÇÃO] Softgoal - Curtir postagem|
+|R014|Versão 1.0|-|-|-|"Direct<br>id: 1,2,3,4,5"|C023|"Mensagem, Direct"|Geral UC11|-|-|-|-|
+|R015|Versão 1.0|-|-|-|"Perfis<br>id: 8<br>Publicações<br>id: 4<br>Direct<br>id: 14"|C012|"Marcar, Usuário"|Publicação UC07|-|-|-|-|
+|R016|Versão 1.0|-|-|-|"Publicações<br>id: 5"|C012|"Marcar, Localização"|Publicação UC07|-|-|-|-|
+|R017|Versão 1.0|Pergunta: "Consegue editar (aplicar efeitos, filtros, etc) fotos/videos de maneira facil?"|-|-|-|C012|Filtro|Publicação UC05|-|-|-|-|
+|R018|Versão 1.0|-|-|-|"Atividade<br>id: 2"|-|Atividades|Geral UC15|-|-|-|-|
+|R019|Versão 1.0|-|-|-|"Atividade<br>id: 3<br>Funcionalidades do tópico 'Configurações' da página<br>'Opções'<br>id: 4,5<br>Interação<br>id: 9<br>Direct<br>id: 6<br>Live<br>id: 5"|-|Notificações|Interação UC01|-|-|-|-|
+|R020|Versão 1.0|Pergunta: "Consegue configurar seu perfil com facilidade?"|-|-|"Funcionalidades de 'Editar Perfil' dá página de Perfil do usuário<br>id: 1,2,3,4,5,6,7,8<br>Funcionalidades do tópico 'Conta' da página 'Opções'<br>id: 7"|C008|Perfil|Geral UC03|-|-|-|-|
 |R021|||||||||||||
 |R022|||||||||||||
 |R023|||||||||||||
