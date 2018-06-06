@@ -187,159 +187,107 @@ Para construir as planilhas apresentadas, foram identificados os requisitos leva
 |R149|Autenticação de dois fatores (código para confirmação de login)|Funcional|
 |R150|Visualizar publicações que o usuário curtiu|Funcional|
 |R151|Visualizar usuários bloqueados|Funcional|
-|R152|||
-|R153|||
-|R154|||
-|R155|||
-|R156|||
-|R157|||
-|R158|||
-|R159|||
-|R160|||
-|R161|||
-|R162|||
-|R163|||
-|R164|||
-|R165|||
-|R166|||
-|R167|||
-|R168|||
-|R169|||
-|R170|||
-|R171|||
-|R172|||
-|R173|||
-|R174|||
-|R175|||
-|R176|||
-|R177|||
-|R178|||
-|R179|||
-|R180|||
-|R181|||
-|R182|||
-|R183|||
-|R184|||
-|R185|||
-|R186|||
-|R187|||
-|R188|||
-|R189|||
-|R190|||
-|R191|||
-|R192|||
-|R193|||
-|R194|||
-|R195|||
-|R196|||
-|R197|||
-|R198|||
-|R199|||
-|R200|||
-|R201|||
-|R202|||
-|R203|||
-|R204|||
-|R205|||
-|R206|||
-|R207|||
-|R208|||
-|R209|||
-|R210|||
-|R211|||
-|R212|||
-|R213|||
-|R214|||
-|R215|||
-|R216|||
-|R217|||
-|R218|||
-|R219|||
-|R220|||
-|R221|||
-|R222|||
-|R223|||
-|R224|||
-|R225|||
-|R226|||
-|R227|||
-|R228|||
-|R229|||
-|R230|||
-|R231|||
-|R232|||
-|R233|||
-|R234|||
-|R235|||
-|R236|||
-|R237|||
-|R238|||
-|R239|||
-|R240|||
-|R241|||
-|R242|||
-|R243|||
-|R244|||
-|R245|||
-|R246|||
-|R247|||
-|R248|||
-|R249|||
-|R250|||
-|R251|||
+|R152|Encontrar pessoas com o Facebook|Funcional|
+|R153|Encontrar pessoas com os contatos|Funcional|
+|R154|Tirar uma foto ou vídeo|Funcional|
+|R155|Escolher uma foto ou vídeo da galeria|Funcional|
+|R156| Escolher da galeria a mídia (foto/vídeo) para postar no stories|Funcional|
+|R157|Personalizar stories|Funcional|
+|R158|Pesquisar usuários para enviar uma mensagem|Funcional|
+|R159|Enviar notificação de mensagem|Funcional|
+|R160|Ver tanto a quantidade quanto quem visualizou os stories|Funciona|
+|R161|Deletar stories|Funcional|
+|R162|Compartilhar story como postagem|Funcional|
+|R163|Salvar story no dispositivo antes de postar|Funcional|
+|R164|Salvar story postado no dispositivo|Funcional|
+|R165|Compartilhar Story no Facebook|Funcional|
+|R166|Reportar Stories|Funcional|
+|R167|Enviar foto ou vídeo que desaparece após ser visualizado|Funcional|
+|R168| Sair do Instagram(logout)|Funcional|
+|R169|Apagar histórico de busca|Funcional|
+|R170|Excluir comentário|Funcional|
+|R171|Deixar de seguir um usuário|Funcional|
+|R172|Seguir Hashtag|Funcional|
+|R173|Deixar de seguir Hashtag|Funcional|
+|R174|Enviar comentário ao Instagram|Funcional|
+|R175|Remover marcação|Funcional|
+|R176|Ver local original das fotos ou vídeos arquivados|Funcional|
+|R177|Salvar Live na galeria|Funcional|
+|R178|Compartilhar Live nos stories|Funcional|
+|R179|Descartar Live|Funcional|
+|R180|Remover amigo da Live em conjunto|Funcional|
+|R181|Solicitar participação na Live|Funcional|
+|R182|Desativar notificação de início de uma Live|Funcional|
+|R183|Realizar cadastro|Funcional|
+|R184|Visualizar Stories Publicado|Funcional|
+|R185|Denunciar Stories|Funcional|
+|R186|Permitir Respostas aos Stories|Funcional|
+|R187|Adicionar pessoas ao grupo|Funcional|
+|R188|Alterar nome do grupo|Funcional|
+|R189|Sair do grupo|Funcional|
+|R190|Enviar mensagem pela foto|Funcional|
+|R191|Curtir mensagem no direct|Funcional|
+|R192|Visualizar Comentário|Funcional|
+|R193|Confiabilidade|Não Funcional|
+|R194|Desempenho|Não Funcional|
+|R195|Suportabilidade|Funcional|
+|R196|Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line|Não Funcional|
+|R197|Interface|Não Funcional|
+|R198|Cadastrar utilizando os dados da minha conta Facebook|Funcional|
+|R199|Realizar login utilizando o Facebook|Funcional|
+|R200|Visualizar perfil|Funcional|
+|R201|Cortar meus vídeos|Funcional|
+|R202|Escolher uma capa para o vídeo|Funcional|
+|R203|Desativar os comentários em minhas postagens|Funcional|
+|R204|Adicionar adesivos ao stories|Funcional|
+|R205|Adicionar textos ao stories|Funcional|
+|R206|Receber mensagem de marcação nos stories|Funcional|
+|R207|Associar a pesquisa do aplicativo para iniciar uma conversa|Funcional|
+|R208|Projetar ícones minimalistas|Não Funcional|
+|R209|Usar ícones intuitivos|Não Funcional|
+|R210|Simplificar a linguagem|Não Funcional|
+|R211|Navegar de forma simples|Não Funcional|
+|R212|Elaborar documento de usuário|Não Funcional|
+|R213|Ter funcionalidades específicas dependendo do país|Não Funcional|
+|R214|Disponibilizar em vários idiomas|Não Funcional|
+|R215|Portabilidade|Não Funcional|
+|R216|Ter compatibilidade de browser|Não Funcional|
+|R217|Analisar denúncias|Não Funcional|
+|R218|Regras de conteúdos permitidas bem definidas|Não Funcional|
+|R219|Permitir denúncias de spam|Funcional|
+|R220|Tirar publicação do ar|Não Funcional|
+|R221|Mostrar conteúdo relevante no feed baseado em quem o usuário mais interage|Não Funcional|
+|R222|Recomendar postagens baseados nas curtidas do usuário|Não Funcional|
+|R223|Usar pin|Não Funcional|
+|R224|Usar e-mail e senha|Não Funcional|
+|R225|Usar telefone e senha|Não Funcional|
+|R226|Usar nome de usuário e senha|Não Funcional|
+|R227|Autenticação de contas|Não Funcional|
+|R228|Armazenamento seguro de informações|Não Funcional|
+|R229|Restrição de acesso à informação|Não Funcional|
+|R230|Processamento de informação|Não Funcional|
+|R231|Privacidade|Não Funcional|
+|R232|Elaborar política de privaciade|Não Funcional|
+|R233|Permitir configuração de privacidade ao usuário|Funcional|
+|R234|Permitir controle de visibilidade do perfil|Funcional|
+|R235|Permitir bloqueio dos usuários|Funcional|
+|R236|Permitir controle de visibilidade de publicações|Funcional|
+|R237|Proteção ao aplicativo|Não Funcional|
+|R238|Controle da disponibilidade do aplicativo|Não Funcional|
+|R239|Bloquear aplicações externas|Não Funcional|
+|R240|Sustentar plataformas|Não Funcional|
+|R241|Elaborar termos de uso|Não Funcional|
+|R242|Balanceamento de carga|Não Funcional|
+|R243|Utilizar 3 centrais de dados|Não Funcional|
+|R244|Utilizar vários servidores|Não Funcional|
+|R245|Redução de uso de dados|Não Funcional|
+|R246|Criar modo offline|Não Funcional|
+|R247|Utilizar cache do dispositivo|Não Funcional|
+|R248|Carregamento mais rápido|Não Funcional|
+|R249|Redução de uso da memória|Não Funcional|
+|R250|Reduzir número de comentários exibidos em cada publicação no feed|Não Funcional|
 
 ## 5. _Forward-To_
-
-|ID|Requisito|Tipo|RichPicture|Questionário|Análise de Protocolo|StoryTelling|MoSCoW|Cenários|Léxicos|Casos de Uso|Especificação Suplementar|Product Backlog|NFR|i*|
-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|
-|R001|||||||||||||||
-|R002|||||||||||||||
-|R003|||||||||||||||
-|R004|||||||||||||||
-|R005|||||||||||||||
-|R006|||||||||||||||
-|R007|||||||||||||||
-|R008|||||||||||||||
-|R009|||||||||||||||
-|R010|||||||||||||||
-|R011|||||||||||||||
-|R012|||||||||||||||
-|R013|||||||||||||||
-|R014|||||||||||||||
-|R015|||||||||||||||
-|R016|||||||||||||||
-|R017|||||||||||||||
-|R018|||||||||||||||
-|R019|||||||||||||||
-|R020|||||||||||||||
-|R021|||||||||||||||
-|R022|||||||||||||||
-|R023|||||||||||||||
-|R024|||||||||||||||
-|R025|||||||||||||||
-|R026|||||||||||||||
-|R027|||||||||||||||
-|R029|||||||||||||||
-|R030|||||||||||||||
-|R031|||||||||||||||
-|R032|||||||||||||||
-|R033|||||||||||||||
-|R034|||||||||||||||
-|R035|||||||||||||||
-|R036|||||||||||||||
-|R037|||||||||||||||
-|R038|||||||||||||||
-|R039|||||||||||||||
-|R040|||||||||||||||
-|R041|||||||||||||||
-|R042|||||||||||||||
-|R043|||||||||||||||
-|R044|||||||||||||||
-|R045|||||||||||||||
-|R046|||||||||||||||
-|R047|||||||||||||||
-|R048|||||||||||||||
-|R049|||||||||||||||
 
 ### 5.1. RichPicture
 ### 5.2. Questionário
