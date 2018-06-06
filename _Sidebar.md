@@ -13,6 +13,7 @@
 - [:heavy_check_mark: Análise de Protocolo](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Análise-de-Protocolo)
 - [:milky_way: StoryTelling](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/StoryTelling)
 - [:microphone: Entrevistas](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Entrevistas)
+- [:speech_balloon: Brainstorming / :eyes: Observação / :thought_balloon: Introspecção](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Brainstorming-Observação-Introspecção)
 - [:pushpin: MoSCoW](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/MoSCoW)
 - [:clipboard: First Things First](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/First-Things-First)
 - [:books: ROI](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/ROI)
