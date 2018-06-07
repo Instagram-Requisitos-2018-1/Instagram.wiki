@@ -205,7 +205,7 @@
 |**Fluxo Alternativo**|**[FA01] Usuário associa-se com sua conta do Facebook por meio do botão 'Conectar-se com o Facebook'[FE01]**|**<br>No passo 1 do fluxo principal o usuário tem a opção de associar sua conta com a conta do seu Facebook e retorna ao fluxo principal no passo 3.|
 |**Fluxo de exceção**|**[FE01] Verificação de conexão à internet**<br>No passo 5 do fluxo principal e no 1 do fluxo alternativo, a aplicação verifica se o usuário está conectado a internet, se não, o sistema não permiti o cadastro na aplicação|
 
-## UC02 - Realizar login
+## UC02 - Realizar login - Atualização
 |||
 |--|--|
 |**Descrição**|Esta funcionalidade é responsável por permitir que o usuário possa fazer login à aplicação|
