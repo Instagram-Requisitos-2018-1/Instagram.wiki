@@ -31,7 +31,7 @@ Data|Autor(es)|Descrição|Versão
 ## 1. Introdução
 
 ### 1.1. Propósito
-O documento presente tem a finalidade de apresentar o _product backlog_, as histórias de usuário e seus critérios de aceitação e o _sprint backlog_ da Sprint 01 que são as principais formas de modelar requisitos na metodologia Ágil.
+<p align="justify">O documento presente tem a finalidade de apresentar o <i>product backlog</i>, as histórias de usuário e seus critérios de aceitação e o <i>sprint backlog</i> da Sprint 01 que são as principais formas de modelar requisitos na metodologia Ágil.
  
 ### 1.2. Escopo
 <p align="justify">O presente documento indica as histórias de usuário separadas em épicos existentes no Instagram, de forma a apresentar de maneira detalhada seus critérios de aceitação e as histórias que seriam densenvolvidas na primeira sprint. 
@@ -40,7 +40,7 @@ O documento presente tem a finalidade de apresentar o _product backlog_, as hist
 <p align="justify">O objetivo pretendido com a produção deste artefato é aplicar modelagem de requisitos, identificando histórias de usuário que sejam capazes de representar características ou comportamentos do software estudado. 
 
 ## 3. Metodologia
-Inicialmente, dividimos as funcionalidades do [Moscow](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/MoSCoW) e [First Things First](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/First-Things-First) em uma planilha e foi acrescida com algumas funcionalidades encontradas nos [Casos de Uso](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso). Utilizamos os artefatos de priorização citados ([Moscow](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/MoSCoW) e [First Things First](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/First-Things-First)) como base para definir a pioridade das histórias de forma simplificada e intuitiva. Dividimos de modo que cada integrante do grupo ficasse com uma quantidade de Critérios de Aceitação para fazer. Para realizar o planejamento da Sprint 1, de forma unânime foram escolhidas funcionalidades mais básicas relacionadas ao Cadastro, Perfil e Login do usuário.  
+<p align="justify">Inicialmente, dividimos as funcionalidades do <a href="https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/MoSCoW">Moscow</a> e <a href= "https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/First-Things-First">First Things First</a> em uma planilha e foi acrescida com algumas funcionalidades encontradas nos <a href = "https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso">Casos de Uso</a>. Utilizamos os artefatos de priorização citados (<a href="https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/MoSCoW">Moscow</a> e <a href="https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/First-Things-First">First Things First</a>) como base para definir a pioridade das histórias de forma simplificada e intuitiva. Dividimos de modo que cada integrante do grupo ficasse com uma quantidade de Critérios de Aceitação para fazer. Para realizar o planejamento da Sprint 1, de forma unânime foram escolhidas funcionalidades mais básicas relacionadas ao Cadastro, Perfil e Login do usuário.  
 
 ## [4. Product Backlog](https://docs.google.com/spreadsheets/d/1f31qNJPuNeQ1N1osiXiRfn-WglLpvDIg_PWIHk4Kfqo/edit?usp=sharing)
 ### [4.1. Cadastro](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Product-Backlog-Cadastro)  
