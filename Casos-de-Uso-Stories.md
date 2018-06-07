@@ -228,3 +228,16 @@
 |**Pós-condições**|O usuário deverá ter ocultado seus stories para outro(s) usuário(s), selecionado(s) por ele|
 |**Fluxo principal**|1. O usuário entra nas configurações de stories<br>2. O usuário clica em “Ocultar história de” [FE01]<br>3. O usuário seleciona para quem ele quer ocultar seus stories|
 |**Fluxo de exceção**|**FE01 - Conexão com a Internet**<br>Se não houver conexão com a internet, o sistema deverá mostrar uma mensagem de erro|
+
+----------------------------------------------------------------------------------------------------------------
+
+## Evolução baseado no Registro de Inspeção
+## UC01 - Publicar Stories
+|||
+|--|--|
+|**Descrição**|	Este caso de uso permite ao usuário publicar um stories.|
+|**Atores**|Usuário|
+|**Pré-condições**|O usuário estar logado na aplicação e ter conexão com a internet|
+|**Pós-condições**|O usuário recebe como resposta da aplicação a postagem do storie realizado|
+|**Fluxo principal**|1. O usuário captura uma foto/vídeo [UC03]<br>2. O usuário clica em “Sua história”  no canto inferior esquerdo da página<br>3. Usuário tem a possibilidade de editar a foto/vídeo<br>4. Stories é publicado pelo usuário[FE01]|
+|**Fluxo de exceção**|**FE01 - Conexão com a Internet**<br>Caso o usuário não possua conexão com a internet, o sistema deverá mostrar uma mensagem de erro|
