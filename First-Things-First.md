@@ -32,7 +32,7 @@ Data|Autor(es)|Descrição|Versão
 <p align="justify">A realização da priorização de requisitos com a técnica do FTF aplicada sobre as funcionalidades do Instagram tem como objetivo o estabelecimento de uma ordem de prioridade em relação à implementação de tais funcionalidades, levando em consideração alguns fatores que impactam na disponibilização delas aos usuários da aplicação.<p/> 
 
 ## 3. Metodologia 
-Inicialmente, utilizamos as funcionalidades do [Moscow](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/MoSCoW) para a realização do FTF. Como o FTF não permite funcionalidades que dependem de outras, fomos analisando uma a uma para deixar somente as que não possuem dependência. Com o objetivo de simplificar a análise, consideramos que o cadastro de usuário (CRUD) já estaria pronto. Na tabela abaixo são apresentadas todas as funcionalidades analisadas e a justificativas por estar ou não na tabela.
+<p align="justify">Inicialmente, utilizamos as funcionalidades do <a href="https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/MoSCoW">Moscow</a> para a realização do FTF. Como o FTF não permite funcionalidades que dependem de outras, fomos analisando uma a uma para deixar somente as que não possuem dependência. Com o objetivo de simplificar a análise, consideramos que o cadastro de usuário (CRUD) já estaria pronto. Na tabela abaixo são apresentadas todas as funcionalidades analisadas e a justificativas por estar ou não na tabela.
 
 |Funcionalidades|Estado|Justificativa
 |--|--|--
