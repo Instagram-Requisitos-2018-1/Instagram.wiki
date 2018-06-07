@@ -32,7 +32,7 @@ Data|Autor(es)|Descrição|Versão
 <p align="justify">O objetivo da utilização do RicPicture é trazer uma visão mais informal e de alto nível do domínio que será analisado para o levantamento de requisitos.<p /> 
 
 ## 3. Metodologia 
-Inicialmente, alguns membros do grupo se reuniram para a discussão de como seria o RichPicture, acabamos optando pela alternativa de fazer um mapa mental, o que não era o foco e a forma mais correta de utilização dessa técnica. Posteriormente, foi através de reuniões e brainstorming que o grupo conseguiu uma versão melhor do RichPiture. 
+<p align="justify">Inicialmente, alguns membros do grupo se reuniram para a discussão de como seria o RichPicture, acabamos optando pela alternativa de fazer um mapa mental, o que não era o foco e a forma mais correta de utilização dessa técnica. Posteriormente, foi através de reuniões e brainstorming que o grupo conseguiu uma versão melhor do RichPiture. </p>
 
 ## 4. RichPicture
 
@@ -102,4 +102,4 @@ Ter estatísticas em perfil comercial|Funcional|Versão 2.0
 Patrocinar postagem|Funcional|Versão 2.0
 
 ## 6. Conclusão
-<p align="justify">Através do RichPicture conseguimos compreender melhor o domínio em que serão levantados os requisitos e  várias funcionalidades foram destacadas desde a Pré Rastreabilidade. Isso mostrou que apesar do RichPicture não ser uma técnica complexa, ela é poderosa para entender o contexto de um determinado domínio de forma fácil e rápida.<p />
+<p align="justify">Através do RichPicture conseguimos compreender melhor o domínio em que serão levantados os requisitos e  várias funcionalidades foram destacadas desde a Pré Rastreabilidade. Isso mostrou que apesar do RichPicture não ser uma técnica complexa, ela é poderosa para entender o contexto de um determinado domínio de forma fácil e rápida.</p>
