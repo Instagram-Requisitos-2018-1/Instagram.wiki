@@ -25,8 +25,8 @@ Data|Autor(es)|Descrição|Versão
 4.7. [Argumentação Perfis Comerciais](#47-argumentação-perfis-comerciais)<br />
 4.8. [Argumentação Publicações Salvas](#48-argumentação-publicações-salvas)<br />
 4.9. [Argumentação Postagens de Texto](#49-argumentação-postagens-de-texto)<br />
-4.10. [Argumentação Estatísticas de perfis do Instagram](#410-argumentação-estatísticas-de-perfil-do-instagram)
-4.11. [Argumentação  Funcionalidade Shopping](#411-argumentação-funcionalidade-shopping)
+4.10. [Argumentação Estatísticas de perfis do Instagram](#410-argumentação-estatísticas-de-perfil-do-instagram)<br />
+4.11. [Argumentação  Funcionalidade Shopping](#411-argumentação-funcionalidade-shopping)<br />
 5. [Conclusão](#5-conclusão)
 
 ## 1. Introdução
