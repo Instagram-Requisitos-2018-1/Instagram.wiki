@@ -204,3 +204,15 @@
 |**Fluxo principal**| **[FP01]** Este fluxo se inicia quando o usuário deseja realizar cadastro na aplicação:<br>1-Usuário insere seu e-mail ou telefone<br>2-Usuário recebe mensagem "e-mail já cadastrado" caso o e-mail já tenha sido cadastrado na aplicação<br>3-Usuário insere seu nome completo<br>4-Usuário insere seu nome de usuário (username)<br>5-Usuário recebe mensagem "Nome já existente" caso nome de usuário já exista na aplicação<br>6-Usuário insere sua senha<br>7-Usuário clica “Cadastre-se”"**[FE01]**<br>8-Usuário é cadastrado na aplicação.|
 |**Fluxo Alternativo**|**[FA01] Usuário associa-se com sua conta do Facebook por meio do botão 'Conectar-se com o Facebook'[FE01]**|**<br>No passo 1 do fluxo principal o usuário tem a opção de associar sua conta com a conta do seu Facebook e retorna ao fluxo principal no passo 3.|
 |**Fluxo de exceção**|**[FE01] Verificação de conexão à internet**<br>No passo 5 do fluxo principal e no 1 do fluxo alternativo, a aplicação verifica se o usuário está conectado a internet, se não, o sistema não permiti o cadastro na aplicação|
+
+## UC02 - Realizar login
+|||
+|--|--|
+|**Descrição**|Esta funcionalidade é responsável por permitir que o usuário possa fazer login à aplicação|
+|Tipo de Requisito|Não Funcional|
+|**Atores**|Usuário|
+|**Pré-condições**|Usuário está conectado à internet|
+|**Pós-condições**|Usuário está logado na aplicação<br>Usuário tem acesso às funcionalidades da aplicação|
+|**Fluxo principal**| **[FP01]** Este fluxo se inicia quando o usuário deseja realizar login na aplicação:<br>1. Usuário insere o seu e-mail<br>2. Usuário insere sua senha<br>3. Usuário clica “Entrar” **[FE01]**<br>Usuário é direcionado para o feed inicial do aplicação.|
+|**Fluxo Alternativo**|**[FA01] Usuário entra com sua conta do Facebook [FE01]**<br>No passo 1 do fluxo principal o usuário tem a opção de entrar com a conta do seu Facebook.<br>Usuário clica no botão "Conectar-se pelo Facebook".|
+|**Fluxo de exceção**|**[FE01] Verificação de conexão à internet**<br>No passo 5 do fluxo principal e no 1 do fluxo alternativo, a aplicação verificará se o usuário está conectado a internet, se não, o sistema não permitirá o login|
