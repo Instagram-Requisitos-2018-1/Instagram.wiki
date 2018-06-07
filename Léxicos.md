@@ -30,16 +30,16 @@
 
 ## 1. Introdução
 ### 1.1 Propósito
-O propósito pretendido com a produção deste artefato é aplicar modelagem de requisitos. Um modelo facilita a simplificação de sistemas mais complexos e nos auxiliam a enxergar de forma abrangente as visões abstratas do [RichPicture](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/RichPicture) ou, até mesmo, de técnicas mais complexas como os [Modelos de Argumentação](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Argumentação) e as técnicas de Elicitação de Requisitos.
+<p align="justify">O propósito pretendido com a produção deste artefato é aplicar modelagem de requisitos. Um modelo facilita a simplificação de sistemas mais complexos e nos auxiliam a enxergar de forma abrangente as visões abstratas do <a href="https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/RichPicture">RichPicture</a> ou, até mesmo, de técnicas mais complexas como os <a href="https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Argumentação">Modelos de Argumentação</a> e as técnicas de Elicitação de Requisitos.
 
 ### 1.2 Escopo
-O presente documento indica os léxicos existentes no Instagram, de forma a apresentar sinônimos, noções e impactos sobre aplicação. 
+<p align="justify">O presente documento indica os léxicos existentes no Instagram, de forma a apresentar sinônimos, noções e impactos sobre aplicação. 
 
 ## 2. Objetivos
-Léxicos são palavras ou frases de termos inseridos em um determinado domínio, o Instagram, divididos em 3 tipos: verbo, objeto e estado. Tem o objetivo de expressar a linguagem do domínio levando em consideração o seu contexto.   
+<p align="justify">Léxicos são palavras ou frases de termos inseridos em um determinado domínio, o Instagram, divididos em 3 tipos: verbo, objeto e estado. Tem o objetivo de expressar a linguagem do domínio levando em consideração o seu contexto.   
 
 ## 3. Metodologia
-Inicialmente, para elaboração deste documento foram discutidos todos os possíveis léxicos dispostos na aplicação que poderíamos estudar e modelar, em seguida nos dividimos para a realização dos mesmos de modo que todos fossem apresentados da forma mais clara possível.
+<p align="justify">Inicialmente, para elaboração deste documento foram discutidos todos os possíveis léxicos dispostos na aplicação que poderíamos estudar e modelar, em seguida nos dividimos para a realização dos mesmos de modo que todos fossem apresentados da forma mais clara possível.
 
 ## 4. Léxicos
 
@@ -369,4 +369,4 @@ Inicialmente, para elaboração deste documento foram discutidos todos os possí
 |||
 
 ## 5. Resultados
-Com o estudo realizado, foram identificados 38 símbolos, e a partir disso conseguimos detalhar seus significados e seus usos dentro da aplicação, tornando mais concreto e claro aquilo que pode ser um termo muito técnico ou até desconhecido.
+<p align="justify">Com o estudo realizado, foram identificados 38 símbolos, e a partir disso conseguimos detalhar seus significados e seus usos dentro da aplicação, tornando mais concreto e claro aquilo que pode ser um termo muito técnico ou até desconhecido.
