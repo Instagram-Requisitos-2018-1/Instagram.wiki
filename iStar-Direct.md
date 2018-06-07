@@ -7,7 +7,7 @@
 [![](https://uploaddeimagens.com.br/images/001/419/973/original/UsuarioSR.png?1526468490)](https://uploaddeimagens.com.br/images/001/419/973/original/UsuarioSR.png?1526468490) 
 
 ## Versão 2.0
-[![](https://uploaddeimagens.com.br/images/001/455/024/full/DirectUsuarioSR.png?1528387278)](https://uploaddeimagens.com.br/images/001/455/024/full/DirectUsuarioSR.png?1528387278) 
+[![](https://uploaddeimagens.com.br/images/001/455/051/original/DirectUsuarioSR.png?1528388313)](https://uploaddeimagens.com.br/images/001/455/051/original/DirectUsuarioSR.png?1528388313) 
 
 ## SR Instagram
 
@@ -15,7 +15,7 @@
 [![](https://uploaddeimagens.com.br/images/001/419/992/full/instagramSR.png?1526469421)](https://uploaddeimagens.com.br/images/001/419/992/full/instagramSR.png?1526469421)
 
 ## Versão 2.0
-[![](https://uploaddeimagens.com.br/images/001/455/025/full/InstagramSR.png?1528387322)](https://uploaddeimagens.com.br/images/001/455/025/full/InstagramSR.png?1528387322) 
+[![](https://uploaddeimagens.com.br/images/001/455/048/original/InstagramSR.png?1528388260)](https://uploaddeimagens.com.br/images/001/455/048/original/InstagramSR.png?1528388260) 
 
 ## SR Outro Usuário
 
@@ -23,4 +23,4 @@
 [![](https://uploaddeimagens.com.br/images/001/419/994/full/OutroUsuarioSR.png?1526469486)](https://uploaddeimagens.com.br/images/001/419/994/full/OutroUsuarioSR.png?1526469486)
 
 ## Versão 2.0
-[![](https://uploaddeimagens.com.br/images/001/455/027/full/outroUsuarioSR.png?1528387366)](https://uploaddeimagens.com.br/images/001/455/027/full/outroUsuarioSR.png?1528387366) 
+[![](https://uploaddeimagens.com.br/images/001/455/027/original/outroUsuarioSR.png?1528387366)](https://uploaddeimagens.com.br/images/001/455/027/original/outroUsuarioSR.png?1528387366) 
