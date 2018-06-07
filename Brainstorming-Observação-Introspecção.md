@@ -5,9 +5,9 @@ Data|Autor(es)|Descrição|Versão
 06/06/2018|Andrew Lucas|<p align="justify">Criando documento”|--
 
 # Sumário
-1. [Introdução](#1-introdução)
-1.1. [Propósito](#11-propósito)
-1.2. [Escopo](#12-escopo)
+1. [Introdução](#1-introdução)<br />
+1.1. [Propósito](#11-propósito)<br />
+1.2. [Escopo](#12-escopo)<br />
 2. [Objetivos](#2-objetivos)
 3. [Metodologia](#3-metodologia)
 4. [Requisitos](#4-Requisitos)
