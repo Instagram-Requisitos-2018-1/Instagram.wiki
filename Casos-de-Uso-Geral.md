@@ -31,9 +31,9 @@
 |**Atores**|Usuário|
 |**Pré-condições**|Usuário deve estar conectado à internet|
 |**Pós-condições**| Aplicação permitirá que o usuário possua um cadastro na aplicação<br>A aplicação dará como resposta de sucesso no cadastro ao usuário o acesso às funcionalidades|
-|**Fluxo principal**| **[FP01]** Este fluxo se inicia quando o usuário deseja realizar cadastro na aplicação:<br>Usuário deve inserir o seu e-mail ou telefone<br> Usuário deve inserir seu nome completo<br>Usuário deve inserir seu nome de usuário (username)<br>Usuário deve inserir sua senha<br>Usuário deve clicar “Cadastre-se”"**[FE01]**|
-|**Fluxo Alternativo**|**[FA01] Usuário pode associar com sua conta do Facebook[FE01]**<br>No passo 1 do fluxo principal o usuário tem a opção de associar sua conta com a conta do seu Facebook e retorna ao fluxo principal no passo 3.|
-|**Fluxo de exceção**|**[FE01] Verificação de conexão à internet**<br>No passo 5 do fluxo principal e no 1 do fluxo alternativo, a aplicação verificará se o usuário está conectado a internet, se não, o sistema não permitirá o cadastro na aplicação|
+|**Fluxo principal**| **[FP01]** Este fluxo se inicia quando o usuário deseja realizar cadastro na aplicação:<br>Usuário insere seu e-mail ou telefone<br> Usuário insere seu nome completo<br>Usuário insere seu nome de usuário (username)<br>Usuário insere sua senha<br>Usuário clica “Cadastre-se”"**[FE01]**|
+|**Fluxo Alternativo**|**[FA01] Usuário associa-se com sua conta do Facebook[FE01]**<br>No passo 1 do fluxo principal o usuário tem a opção de associar sua conta com a conta do seu Facebook e retorna ao fluxo principal no passo 3.|
+|**Fluxo de exceção**|**[FE01] Verificação de conexão à internet**<br>No passo 5 do fluxo principal e no 1 do fluxo alternativo, a aplicação verifica se o usuário está conectado a internet, se não, o sistema não permitirá o cadastro na aplicação|
 
 ## UC02 - Realizar login
 |||
