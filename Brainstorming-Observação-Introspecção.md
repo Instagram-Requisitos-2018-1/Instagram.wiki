@@ -3,6 +3,10 @@
 Data|Autor(es)|Descrição|Versão
 -|-|-|-
 06/06/2018|Andrew Lucas|<p align="justify">Criando documento”|--
+|29/03/2018|Andrew Lucas|Adicionando primeiras funcionalidades|0.1|
+|31/03/2018|Gabriela Moraes|Adicionando funcionalidades|0.2|
+|31/03/2018|Maria Luiza e Natalia|Adicionando funcionalidades|0.3|
+|11/05/2018|Kamilla Costa|Adicionando funcionalidades|0.4|
 
 # Sumário
 1. [Introdução](#1-introdução)<br />
