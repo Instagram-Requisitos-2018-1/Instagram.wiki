@@ -232,10 +232,11 @@
 ----------------------------------------------------------------------------------------------------------------
 
 ## Evolução baseado no Registro de Inspeção
-## UC01 - Publicar Stories
+## UC01 - Publicar Stories - Atualização
 |||
 |--|--|
 |**Descrição**|	Este caso de uso permite ao usuário publicar um stories.|
+|**Tipo de Requisito**|Não Funcional|
 |**Atores**|Usuário|
 |**Pré-condições**|O usuário estar logado na aplicação e ter conexão com a internet|
 |**Pós-condições**|O usuário recebe como resposta da aplicação a postagem do storie realizado|
