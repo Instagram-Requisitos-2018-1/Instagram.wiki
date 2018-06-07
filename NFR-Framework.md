@@ -60,6 +60,10 @@ Inicialmente, foi feita uma análise da documentação de [Central de Ajuda](htt
 [![](http://uploaddeimagens.com.br/images/001/406/353/original/Usabilidade.jpg?1525709003)](http://uploaddeimagens.com.br/images/001/406/353/original/Usabilidade.jpg?1525709003)
 
 ### 4.5. Desempenho
+## Versão 1.0
+[![](https://uploaddeimagens.com.br/images/001/406/032/original/performance.png?1525696534)](https://uploaddeimagens.com.br/images/001/406/032/original/performance.png?1525696534)
+
+## Versão 2.0
 [![](https://uploaddeimagens.com.br/images/001/454/672/original/Desempenho.png?1528371481)](https://uploaddeimagens.com.br/images/001/454/672/original/Desempenho.png?1528371481)
 
 ## 5. Resultados
