@@ -7,6 +7,7 @@ Data|Autor(es)|Descrição|Versão
 10/05/2018|Kamilla Costa|<p align="justify">Versões 3.0 dos RichPictures</p>|0.3
 10/05/2018|Maria Luiza|<p align="justify">Escrita da introdução, metodologia, resultados e conclusão</p>|0.4
 21/05/2018|Natália Rodrigues|Adição dos RichPictures de Monetização e Postagem v3.0|0.5
+07/06/2018|Gabriela Moraes|Adição dos RichPictures de Conta Oficial e Shopping v1.0|0.6
 
 ## Sumário
 
