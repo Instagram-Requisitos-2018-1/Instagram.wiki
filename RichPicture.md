@@ -23,6 +23,8 @@ Data|Autor(es)|Descrição|Versão
 4.6. [Usuário v1.0](#46-usuário-v20)<br />
 4.7. [Usuário Comerciante v10](#47-usuárioComerciante-v1.0)<br />
 4.8. [Monetização v1.0](#48-monetização-v10)<br />
+4.9.1 [Conta Oficial v1.0](#491-contaOficial-v10)<br />
+4.9.2 [Shopping v1.0](#492-shopping-v10)<br />
 5. [Resultados](#5-resultados)
 6. [Conclusão](#6-conclusão)
 
