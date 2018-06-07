@@ -19,7 +19,12 @@ Data|Autor(es)|Descrição|Versão
 <p align="justify"><p /> 
 
 ## 3. Metodologia 
-<p align="justify"><p /> 
+<p align="justify"> Foi utilizado como épicos e temas as funcionalidades do Moscow do grupo, acrescida da nova funcionalidade de Photoshop sugerida, a fim de entender melhor as priorizações.
+
+Os valores considerados para a análise foram: aumento da satisfação do cliente, aumento das vendas e aumento de visitantes. Atribuí valores de 0 a 10 na matriz que relaciona os épicos com os valores e as colunas seguintes se referem aos somatórios e o percentual. 
+
+Na coluna de estimativa atribuída foi valores de 1-100 considerando o custo de complexidade de implementação, a interface de usuário necessária e a capacidade da equipe de implementação, baseado na minha experiência e no questionário feito pelo grupo, visando as funcionalidades mais utilizadas pelos usuários e a aceitação deles.  
+<p /> 
 
 ## 4. ROI
 [![](https://uploaddeimagens.com.br/images/001/437/945/original/roi.jpg?1527385775)](https://uploaddeimagens.com.br/images/001/437/945/original/roi.jpg?1527385775)
