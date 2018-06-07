@@ -10,7 +10,7 @@
 |11/05/2018|Kamilla Costa|Adicionando Propósito|0.7|
 |19/05/2018|Natália Rodrigues|Adicionando tópicos restantes na Introdução e Objetivos, Metodologia, Resultados e Conclusão|0.8|
 |20/05/2018|Maria Luiza|Adicionando tabela de requisitos elicitados em Resultados|0.9|
-
+|07/06/2018|Gabriela Moraes|Adicionando Moscow de Shopping|1.0|
 
 # Sumário
 1. [Introdução](#1-introdução)  
@@ -33,7 +33,8 @@
 <p align="justify">Com a realização da técnica de priorização 'MoSCoW', pretende-se identificar e estabelecer funcionalidades mais necessárias na aplicação do Instagram, aquelas que possuem maior valor do ponto do vista do usuário e também aquelas que são básicas (necessárias antes de mais nada) do ponto de vista dos desenvolvedores e dos donos da aplicação.</p>
 
 ## 3. Metodologia
-Para a realização da priorização de funcionalidades utilizando a técnica 'MoSCoW', utilizamos as funcionalidades elicitadas anteriormente pela equipe na realização de artefatos como o [Questionário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Question%C3%A1rio) e a [Análise de Protocolo](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/An%C3%A1lise-de-Protocolo). Dividimos tais funcionalidades em módulos (partes da aplicação) e isso nos permitiu a identificação de outras funcionalidades, a análise de priorização de todas elas está apresentada a seguir.
+<p align="justify">Para a realização da priorização de funcionalidades utilizando a técnica 'MoSCoW', utilizamos as funcionalidades elicitadas anteriormente pela equipe na realização de artefatos como o 
+<a href="https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Question%C3%A1rio">Questionário</a> e a <a href="https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/An%C3%A1lise-de-Protocolo">Análise de Protocolo</a>. Dividimos tais funcionalidades em módulos (partes da aplicação) e isso nos permitiu a identificação de outras funcionalidades, a análise de priorização de todas elas está apresentada a seguir.
 
 
 ## 4. MoSCoW
@@ -255,6 +256,17 @@ Para a realização da priorização de funcionalidades utilizando a técnica 'M
 |9|Adicionar stories por 24h|x||||
 |10|Fixar stories no perfil||x||||
 |11|Alterar conta de usuário||x|||
+
+#### Shopping
+|ID|Descrição|Comentários|Must|Should|Could|Would|Justificativa|
+|--|--|--|--|--|--|--|--|
+|1|Marcar produtos na publicação|-|x||||Marcar o produto é algo crítico para a funcionalidade|
+|2|Exibir caixa de texto com nome e preço dos produtos na publicação|-|x||||A proposta do Shopping é: funcionar como um catálogo, fazendo dessa funcionalidade crítica.|
+|3|Exibir detalhes do produto|Exibir por meio de fotos e por meio de texto, mais detalhes sobre o produto||x|||É importante para a funcionalidade, mas a prioridade é menor.|
+|4|Exibir outros produtos marcados na publicação por meio da seção “Mais desta publicação”|Na página de detalhes do produto é exibida uma seção com os outros da publicação, caso haja mais de um.|||x||É uma funcionalidade que seria interessante, mas não é de fato crítica.|
+|5|Exibir outras publicações com produtos marcados deste perfil|-|||x||É uma funcionalidade que seria interessante, mas não é de fato crítica.|
+|6|Direcionar para o site pelo botão “Comprar agora”|-|x||||Como o propósito da função é auxiliar nas vendas, torna-se extremamente necessário direcionar o usuário para o site da loja.|
+|7|Mostrar no perfil uma seção com todos os posts que tem produtos marcados|-||||x|Ajuda a organizar os posts, mas não é algo essencial.|
 
 ## 5. Resultados
 <p align="justify"> Ao todo, foram analisadas 146 funcionalidades, divididas em 17 módulos. Cada uma delas foi classificada em "must", "should", "could" ou "would", de acordo com o nível considerado de necessidade e importância delas para o sistema.</p>
