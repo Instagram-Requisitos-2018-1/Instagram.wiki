@@ -13,6 +13,7 @@ Data|Autor(es)|Descrição|Versão
 16/05/2018|Natália Rodrigues|Adição da Metodologia|0.9
 16/05/2018|Maria Luiza|Adicionando resultados e conclusão|1.0
 22/05/2018|Lucas Lermen|Editando SR de Instagram do iStar de interação|1.1
+07/06/2018|Gabriela Moraes|Refatorando iStar Direct|1.2
 
 # Sumário
 1. [Introdução](#1-introdução)  
