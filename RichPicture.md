@@ -68,6 +68,14 @@ Autor: Kamilla Costa
 Autora: Natália Rodrigues
 [![](http://uploaddeimagens.com.br/images/001/427/925/original/Rich_Picture_-_Monetiza%C3%A7%C3%A3o_%28Individual%29.jpg?1526902951)](http://uploaddeimagens.com.br/images/001/427/925/original/Rich_Picture_-_Monetiza%C3%A7%C3%A3o_%28Individual%29.jpg?1526902951)
 
+### 4.9.1 Conta Oficial v1.0
+Autora: Gabriela Moraes
+[![](https://uploaddeimagens.com.br/images/001/455/061/original/RichPicture_Conta_Oficial.jpg?1528388870)](https://uploaddeimagens.com.br/images/001/455/061/original/RichPicture_Conta_Oficial.jpg?1528388870)
+
+### 4.9.2 Shopping v1.0
+Autora: Gabriela Moraes
+[![](https://uploaddeimagens.com.br/images/001/455/069/original/RichPicture_shopping.JPG?1528389151)](https://uploaddeimagens.com.br/images/001/455/069/original/RichPicture_shopping.JPG?1528389151)
+
 ## 5. Resultados
 Requisitos levantados na Pré-Rastreabilidade com RichPicture são mostrados na tabela abaixo.
 
