@@ -8,6 +8,7 @@
 |01/04/2018|Lucas Penido|Cenário: Direct (mensagens)|0.5|
 |10/05/2018|Kamilla Costa|Adicionando estrutura de documento e linkando páginas de análises|0.6|
 |10/05/2018|Maria Luiza|Adicionando resultados|0.7|
+|07/06/2018|Gabriela Moraes|Cenário: Shopping|0.8|
 
 # Sumário
 1. [Introdução](#1-introdução)  
