@@ -222,6 +222,7 @@
 |||
 |--|--|
 |**Descrição**|Esta funcionalidade é responsável por permitir que o usuário possa editar seu perfil na aplicação.|
+|Tipo de Requisito|Não Funcional|
 |**Atores**|Usuário|
 |**Pré-condições**|Usuário está logado na aplicação <br> Usuário deve está conectado à internet<br>Usuário está em seu perfil|
 |**Pós-condições**|Usuário tem seus dados de perfil atualizados na aplicação.|
