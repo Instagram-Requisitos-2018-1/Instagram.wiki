@@ -3,6 +3,7 @@
 Data|Autor(es)|Descrição|Versão
 -|-|-|-
 26/05/2018|Maria Luiza|Adicionando planilha ROI|0.1
+07/06/2018|Maria Luiza|Adicionando metodologia|0.2
 
 ## Sumário
 
