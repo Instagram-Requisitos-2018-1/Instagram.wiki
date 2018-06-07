@@ -25,10 +25,10 @@ Data|Autor(es)|Descrição|Versão
 <p align="justify">Este documento tem como finalidade a apresentação dos requisitos levantados, assim como o registro da origem dos mesmos e ligação de artefatos que possibilitaram a sua identificação.
 
 ### 1.2. Escopo
-<p align="justify">Serão apresentadas aqui uma planilha _Foward-To_, que liga os artefatos produzidos durante as fases de elicitação e modelagem aos requisitos levantados, e uma planilha _Backward-From_, que liga os requisitos às suas fontes.
+<p align="justify">Serão apresentadas aqui uma planilha <i>Foward-To</i>, que liga os artefatos produzidos durante as fases de elicitação e modelagem aos requisitos levantados, e uma planilha <i>Backward-From</i>, que liga os requisitos às suas fontes.
 
 ## 2. Objetivos
-<p align="justify">O principal objetivo da realização da pós rastreabilidade de requisitos por meio das planilhas apresentadas são a manutenção de um registro da ligação entre artefatos produzidos e requisitos levantados, assim como a definição de uma _baseline_ de requisitos estruturada, que ajuda na preservação dos dados levantados.
+<p align="justify">O principal objetivo da realização da pós rastreabilidade de requisitos por meio das planilhas apresentadas são a manutenção de um registro da ligação entre artefatos produzidos e requisitos levantados, assim como a definição de uma <i>baseline</i> de requisitos estruturada, que ajuda na preservação dos dados levantados.
 
 ## 3. Metodologia
 <p align="justify">Para construir as planilhas apresentadas, foram identificados os requisitos levantados em cada um dos artefatos produzidos nas fases de elicitação e modelagem. Assim, o rastreamento de tudo o que foi levantado durante o estudo do sistema tornou-se possível.
@@ -800,5 +800,6 @@ Data|Autor(es)|Descrição|Versão
 
 ## 7. Resultados
 <p align="justify">
+
 ## 8. Conclusão
 <p align="justify">
