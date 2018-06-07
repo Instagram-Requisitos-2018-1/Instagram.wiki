@@ -27,7 +27,7 @@
 ## UC01 - Realizar cadastro
 |||
 |--|--|
-|**Descrição**|Esta funcionalidade é responsável por permitir que o usuário realize cadastro na aplicação.|
+|**Descrição**|Esta funcionalidade é responsável por realizar cadastro.|
 |**Atores**|Usuário|
 |**Pré-condições**|Usuário deve estar conectado à internet|
 |**Pós-condições**| Aplicação permitirá que o usuário possua um cadastro na aplicação<br>A aplicação dará como resposta de sucesso no cadastro ao usuário o acesso às funcionalidades|
