@@ -24,7 +24,7 @@
 -----------------------------------------------------------------------------------------
 #### Sumário - Atualização de acordo com Registro de inspeção
 - [UC01 - Realizar cadastro - Atualização](#uc01---realizar-cadastro---atualização)
-
+- [UC02 - Realizar login - Atualização](#uc02---realizar-login---atualização)
 
 ## UC01 - Realizar cadastro
 |||
