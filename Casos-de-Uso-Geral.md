@@ -21,8 +21,10 @@
 - [UC13 - Realizar transmissão ao vivo](#uc13---realizar-transmissao-ao-vivo)
 - [UC14 - Pesquisar usuário/hashtag/lugar](#uc14---pesquisar-usuario/hashtag/lugar)
 - [UC15 - Visualizar atividades](#uc15---visualizar-atividades)
+-----------------------------------------------------------------------------------------
+#### Sumário - Atualização de acordo com Registro de inspeção
+- [UC01 - Realizar cadastro - Atualização](#uc01---realizar-cadastro---atualização)
 
----
 
 ## UC01 - Realizar cadastro
 |||
@@ -191,7 +193,7 @@
 
 ## Evolução baseado no Registro de Inspeção
 
-## UC01 - Realizar cadastro
+## UC01 - Realizar cadastro - Atualização
 |||
 |--|--|
 |**Descrição**|Esta funcionalidade é responsável por permitir que o usuário realize cadastro na aplicação.|
