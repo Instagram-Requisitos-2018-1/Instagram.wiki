@@ -26,7 +26,11 @@
 - [UC18 - Visualizar Arquivo de Stories](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Stories#uc18---visualizar-arquivo-de-stories)
 - [UC19 - Permitir Respostas aos Stories](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Stories#uc19---permitir-respostas-aos-stories)
 - [UC20 - Ocultar Stories Para Usuários](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Stories#uc20---ocultar-stories-para-usu%C3%A1rios)
----
+----------------------------------------------------------------------------------------------------------------
+#### Sumário - Atualização de acordo com Registro de inspeção
+- [UC01 - Publicar Stories - Atualização](#uc01---publicar-stories---atualização)
+- [UC06 - Personalizar Foto/Vídeo - Atualização](#uc06---personalizar-foto/video-login---atualização)
+- [UC08 -  Visualizar Stories Publicado - Atualização](#uc08---visualizar-stories---atualização)
 
 ## UC01 - Publicar Stories
 |||
