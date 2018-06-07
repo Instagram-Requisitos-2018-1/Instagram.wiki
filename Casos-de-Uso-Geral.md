@@ -25,6 +25,7 @@
 #### Sumário - Atualização de acordo com Registro de inspeção
 - [UC01 - Realizar cadastro - Atualização](#uc01---realizar-cadastro---atualização)
 - [UC02 - Realizar login - Atualização](#uc02---realizar-login---atualização)
+- [UC03 - Editar perfil - Atualização](#uc03---editar-perfil---atualização)
 
 ## UC01 - Realizar cadastro
 |||
@@ -216,3 +217,13 @@
 |**Fluxo principal**| **[FP01]** Este fluxo se inicia quando o usuário deseja realizar login na aplicação:<br>1. Usuário insere o seu e-mail<br>2. Usuário insere sua senha<br>3. Usuário clica “Entrar” **[FE01]**<br>Usuário é direcionado para o feed inicial do aplicação.|
 |**Fluxo Alternativo**|**[FA01] Usuário entra com sua conta do Facebook [FE01]**<br>No passo 1 do fluxo principal o usuário tem a opção de entrar com a conta do seu Facebook.<br>Usuário clica no botão "Conectar-se pelo Facebook".|
 |**Fluxo de exceção**|**[FE01] Verificação de conexão à internet**<br>No passo 5 do fluxo principal e no 1 do fluxo alternativo, a aplicação verificará se o usuário está conectado a internet, se não, o sistema não permitirá o login|
+
+## UC03 - Editar perfil - Atualização
+|||
+|--|--|
+|**Descrição**|Esta funcionalidade é responsável por permitir que o usuário possa editar seu perfil na aplicação.|
+|**Atores**|Usuário|
+|**Pré-condições**|Usuário está logado na aplicação <br> Usuário deve está conectado à internet<br>Usuário está em seu perfil|
+|**Pós-condições**|Usuário tem seus dados de perfil atualizados na aplicação.|
+|**Fluxo principal**| **[FP01]Este fluxo se inicia quando o usuário deseja editar seu perfil:**<br>1. Usuário clica em “Editar Perfil”<br>2. Usuário é redirecionado para página de informações do seu perfil<br>3. Usuário pode alterar foto do seu perfil<br>4. Usuário pode alterar seu nome<br>5. Usuário pode alterar nome de usuário<br>6. Usuário pode adicionar/alterar site e biografia<br>7. Usuário pode alterar endereço de e-mail<br>8. Usuário pode adicionar/alterar número de telefone<br>9. Usuário pode alterar gênero e escolher entre “Feminino”, “Masculino” e “Não especificado”<br>10. Usuário deve clicar “Enviar”**[FE01]**<br>Usuário consegue editar seus dados de perfil.|
+|**Fluxo de exceção**|**[FE01] Verificação de conexão à internet**<br>No passo 10 do fluxo principal, a aplicação verifica se o usuário está conectado a internet, se não, o sistema não permiti a edição do perfil do usuário|
