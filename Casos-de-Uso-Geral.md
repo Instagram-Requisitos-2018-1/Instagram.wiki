@@ -186,3 +186,18 @@
 |**Pós-condições**|O usuário irá visualizar as atividades|
 |**Fluxo principal**|**[FP01]Este fluxo se inicia quando o usuário deseja visualizar suas atividades ou a dos usuários que ele segue:**<br>1. Usuário deve clicar no ícone de coração na barra inferior do aplicativo.<br>2. Usuário pode navegar entre a suas atividades recentes, e a dos usuários que ele segue **[FE01]**|
 |**Fluxo de exceção**|**[FE01] Verificação de conexão à internet**<br>No passo 2 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se não, o sistema não carregará as atividades|
+
+----------------------------------------------------------------------------------------------------------------
+
+## Evolução baseado no Registro de Inspeção
+
+## UC01 - Realizar cadastro
+|||
+|--|--|
+|**Descrição**|Esta funcionalidade é responsável por permitir que o usuário realize cadastro na aplicação.|
+|**Atores**|Usuário|
+|**Pré-condições**|Usuário conecta-se à internet|
+|**Pós-condições**| Aplicação permiti que o usuário possua um cadastro na aplicação<br>A aplicação apresenta como resposta de sucesso no cadastro ao usuário o acesso às funcionalidades|
+|**Fluxo principal**| **[FP01]** Este fluxo se inicia quando o usuário deseja realizar cadastro na aplicação:<br>Usuário insere seu e-mail ou telefone<br> Usuário insere seu nome completo<br>Usuário insere seu nome de usuário (username)<br>Usuário insere sua senha<br>Usuário clica “Cadastre-se”"**[FE01]**|
+|**Fluxo Alternativo**|**[FA01] Usuário associa-se com sua conta do Facebook[FE01]**<br>No passo 1 do fluxo principal o usuário tem a opção de associar sua conta com a conta do seu Facebook e retorna ao fluxo principal no passo 3.|
+|**Fluxo de exceção**|**[FE01] Verificação de conexão à internet**<br>No passo 5 do fluxo principal e no 1 do fluxo alternativo, a aplicação verifica se o usuário está conectado a internet, se não, o sistema não permiti o cadastro na aplicação|
