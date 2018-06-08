@@ -57,7 +57,7 @@
 
 ### Registro da Inspeção Atualizado
 [![](https://uploaddeimagens.com.br/images/001/456/779/original/medicaoRealizarLogin.png?1528476487)](https://uploaddeimagens.com.br/images/001/456/779/original/medicaoRealizarLogin.png?1528476487)
-## UC02 - Realizar login - Atualização
+## UC02 - Realizar login - Atualizado
 |||
 |--|--|
 |**Descrição**|Esta funcionalidade é responsável por permitir que o usuário possa fazer login à aplicação|
@@ -93,7 +93,7 @@
 ### Medição da Inspeção Atualizado
 [![](https://uploaddeimagens.com.br/images/001/456/825/original/Captura_de_tela_de_2018-06-08_14-12-10.png?1528477941)](https://uploaddeimagens.com.br/images/001/456/825/original/Captura_de_tela_de_2018-06-08_14-12-10.png?1528477941)
 
-## UC03 - Editar perfil - Atualização
+## UC03 - Editar perfil - Atualizado
 |||
 |--|--|
 |**Descrição**|Esta funcionalidade é responsável por permitir que o usuário possa editar seu perfil na aplicação.|
