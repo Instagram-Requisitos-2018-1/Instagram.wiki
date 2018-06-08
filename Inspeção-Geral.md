@@ -8,6 +8,8 @@
 ### Registro de Inspeção Atualizado
 [![](https://uploaddeimagens.com.br/images/001/456/732/original/uc01realizarcadastro.png?1528474483)](https://uploaddeimagens.com.br/images/001/456/732/original/uc01realizarcadastro.png?1528474483)
 
+### Medição da Inspeção Atualizado
+[![](https://uploaddeimagens.com.br/images/001/456/735/original/medicaoRealizarCadastro.png?1528474878)](https://uploaddeimagens.com.br/images/001/456/735/original/medicaoRealizarCadastro.png?1528474878)
 
 ----------------------------------------------------------------------------------------------------------------
 ## [UC02 - Realizar Login](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral#uc02---realizar-login)
