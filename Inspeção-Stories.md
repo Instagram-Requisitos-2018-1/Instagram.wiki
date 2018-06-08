@@ -19,7 +19,19 @@
 [![](https://uploaddeimagens.com.br/images/001/456/876/original/Captura_de_tela_de_2018-06-08_14-30-27.png?1528479036)](https://uploaddeimagens.com.br/images/001/456/876/original/Captura_de_tela_de_2018-06-08_14-30-27.png?1528479036)
 
 ### Medição da Inspeção Atualizado
-[![]()]()
+[![](https://uploaddeimagens.com.br/images/001/456/882/original/Captura_de_tela_de_2018-06-08_14-33-33.png?1528479225)](https://uploaddeimagens.com.br/images/001/456/882/original/Captura_de_tela_de_2018-06-08_14-33-33.png?1528479225)
+
+## UC01 - Publicar Stories - Atualizado
+|||
+|--|--|
+|**Descrição**|	Este caso de uso permite ao usuário publicar um stories.|
+|**Tipo de Requisito**|Não Funcional|
+|**Atores**|Usuário|
+|**Pré-condições**|O usuário estar logado na aplicação e ter conexão com a internet|
+|**Pós-condições**|O usuário recebe como resposta da aplicação a postagem do storie realizado|
+|**Fluxo principal**|1. O usuário captura uma foto/vídeo [UC03]<br>2. O usuário clica em “Sua história”  no canto inferior esquerdo da página<br>3. Usuário tem a possibilidade de editar a foto/vídeo<br>4. Stories é publicado pelo usuário[FE01]|
+|**Fluxo de exceção**|**FE01 - Conexão com a Internet**<br>Caso o usuário não possua conexão com a internet, o sistema deverá mostrar uma mensagem de erro|
+
 ----------------------------------------------------------------------------------------------------------------
 ## [UC06 - Personalizar Foto/Vídeo](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Stories#uc06---personalizar-fotov%C3%ADdeo)
 ### Registro da Inspeção
