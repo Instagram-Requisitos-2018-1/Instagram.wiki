@@ -8,11 +8,11 @@
 ## UC01 - Publicar Stories
 |||
 |--|--|
-|**Descrição**|	Este caso de uso permite ao usuário publicar um stories.|
+|**Descrição**|	Este caso de uso permite ao usuário publicar um store.|
 |**Atores**|Usuário|
 |**Pré-condições**|O usuário deve estar logado na aplicação e ter conexão com a internet|
-|**Pós-condições**|O usuário deverá ter um stories publicado|
-|**Fluxo principal**|1. O usuário captura uma foto/vídeo [UC03]<br>2. O usuário clica em “Sua história”  no canto inferior esquerdo da página<br>3. Stories é publicado [FE01]|
+|**Pós-condições**|O usuário deverá ter um store publicado|
+|**Fluxo principal**|1. O usuário captura uma foto/vídeo [UC03]<br>2. O usuário clica em “Sua história”  no canto inferior esquerdo da página<br>3. Store é publicado [FE01]|
 |**Fluxo de exceção**|**FE01 - Conexão com a Internet**<br>Se não houver conexão com a internet, o sistema deverá mostrar uma mensagem de erro|
 
 ### Registro da Inspeção Atualizado
@@ -24,12 +24,12 @@
 ### UC01 - Publicar Stories - Atualizado
 |||
 |--|--|
-|**Descrição**|	Este caso de uso permite ao usuário publicar um stories.|
+|**Descrição**|	Este caso de uso permite ao usuário publicar um store.|
 |**Tipo de Requisito**|Não Funcional|
 |**Atores**|Usuário|
 |**Pré-condições**|O usuário estar logado na aplicação e ter conexão com a internet|
-|**Pós-condições**|O usuário recebe como resposta da aplicação a postagem do storie realizado|
-|**Fluxo principal**|1. O usuário captura uma foto/vídeo [UC03]<br>2. O usuário clica em “Sua história”  no canto inferior esquerdo da página<br>3. Usuário tem a possibilidade de editar a foto/vídeo<br>4. Stories é publicado pelo usuário[FE01]|
+|**Pós-condições**|O usuário recebe como resposta da aplicação a postagem do store realizado|
+|**Fluxo principal**|1. O usuário captura uma foto/vídeo [UC03]<br>2. O usuário clica em “Sua história”  no canto inferior esquerdo da página<br>3. Usuário tem a possibilidade de editar a foto/vídeo<br>4. Store é publicado pelo usuário[FE01]|
 |**Fluxo de exceção**|**FE01 - Conexão com a Internet**<br>Caso o usuário não possua conexão com a internet, o sistema deverá mostrar uma mensagem de erro|
 
 ----------------------------------------------------------------------------------------------------------------
