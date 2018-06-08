@@ -21,7 +21,7 @@
 ### Medição da Inspeção Atualizado
 [![](https://uploaddeimagens.com.br/images/001/456/882/original/Captura_de_tela_de_2018-06-08_14-33-33.png?1528479225)](https://uploaddeimagens.com.br/images/001/456/882/original/Captura_de_tela_de_2018-06-08_14-33-33.png?1528479225)
 
-## UC01 - Publicar Stories - Atualizado
+### UC01 - Publicar Stories - Atualizado
 |||
 |--|--|
 |**Descrição**|	Este caso de uso permite ao usuário publicar um stories.|
