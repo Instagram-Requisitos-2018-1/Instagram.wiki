@@ -86,3 +86,21 @@
 |**Pós-condições**|Usuário terá seus dados atualizados|
 |**Fluxo principal**| **[FP01]Este fluxo se inicia quando o usuário deseja editar seu perfil:**<br>1. Usuário clica em “Editar Perfil”<br>2. Usuário é redirecionado para página de informações do seu perfil<br>3. Usuário pode alterar foto do seu perfil<br>4. Usuário pode alterar seu nome<br>5. Usuário pode alterar nome de usuário<br>6. Usuário pode adicionar/alterar site e biografia<br>7. Usuário pode alterar endereço de e-mail<br>8. Usuário pode adicionar/alterar número de telefone<br>9. Usuário pode alterar gênero e escolher entre “Feminino”, “Masculino” e “Não especificado”<br>10. Usuário deve clicar “Enviar”**[FE01]**|
 |**Fluxo de exceção**|**[FE01] Verificação de conexão à internet**<br>No passo 10 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se não, o sistema não permitirá a edição do perfil do usuário|
+
+### Registro de Inspeção Atualizado
+[![](https://uploaddeimagens.com.br/images/001/456/815/original/Captura_de_tela_de_2018-06-08_14-09-24.png?1528477774)](https://uploaddeimagens.com.br/images/001/456/815/original/Captura_de_tela_de_2018-06-08_14-09-24.png?1528477774)
+
+### Medição da Inspeção Atualizado
+[![](https://uploaddeimagens.com.br/images/001/456/825/original/Captura_de_tela_de_2018-06-08_14-12-10.png?1528477941)](https://uploaddeimagens.com.br/images/001/456/825/original/Captura_de_tela_de_2018-06-08_14-12-10.png?1528477941)
+
+## UC03 - Editar perfil - Atualização
+|||
+|--|--|
+|**Descrição**|Esta funcionalidade é responsável por permitir que o usuário possa editar seu perfil na aplicação.|
+|**Tipo de Requisito**|Não Funcional|
+|**Atores**|Usuário|
+|**Pré-condições**|Usuário estar logado na aplicação <br> Usuário estar conectado à internet<br>Usuário estar em seu perfil|
+|**Pós-condições**|Usuário tem seus dados de perfil atualizados na aplicação.|
+|**Fluxo principal**| **[FP01]Este fluxo se inicia quando o usuário deseja editar seu perfil:**<br>1. Usuário clica em “Editar Perfil”<br>2. Usuário é redirecionado para página de informações do seu perfil<br>3. Usuário pode alterar foto do seu perfil<br>4. Usuário pode alterar seu nome<br>5. Usuário pode alterar nome de usuário<br>6. Usuário pode adicionar/alterar site e biografia<br>7. Usuário pode alterar endereço de e-mail<br>8. Usuário pode adicionar/alterar número de telefone<br>9. Usuário pode alterar gênero e escolher entre “Feminino”, “Masculino” e “Não especificado”<br>10. Usuário deve clicar “Enviar”**[FE01]**<br>Usuário consegue editar seus dados de perfil.|
+|**Fluxo de exceção**|**[FE01] Verificação de conexão à internet**<br>No passo 10 do fluxo principal, a aplicação verifica se o usuário está conectado a internet, se não, o sistema não permiti a edição do perfil do usuário|
+
