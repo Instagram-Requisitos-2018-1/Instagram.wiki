@@ -52,11 +52,12 @@
 |**Fluxo Alternativo**|**[FA01] Usuário pode entrar com sua conta do Facebook [FE01]**<br>No passo 1 do fluxo principal o usuário tem a opção de entrar com a conta do seu Facebook.|
 |**Fluxo de exceção**|**[FE01] Verificação de conexão à internet**<br>No passo 5 do fluxo principal e no 1 do fluxo alternativo, a aplicação verificará se o usuário está conectado a internet, se não, o sistema não permitirá o login|
 
+### Registro da Inspeção
+[![](https://uploaddeimagens.com.br/images/001/456/800/original/Captura_de_tela_de_2018-06-08_13-59-52.png?1528477248)](https://uploaddeimagens.com.br/images/001/456/800/original/Captura_de_tela_de_2018-06-08_13-59-52.png?1528477248)
+
 ### Registro da Inspeção Atualizado
 [![](https://uploaddeimagens.com.br/images/001/456/779/original/medicaoRealizarLogin.png?1528476487)](https://uploaddeimagens.com.br/images/001/456/779/original/medicaoRealizarLogin.png?1528476487)
 
-### Medição da Inspeção Atualizado
-[![]()]()
 ----------------------------------------------------------------------------------------------------------------
 ## [UC03 - Editar Perfil](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral#uc03---editar-perfil)
 ### Registro da Inspeção
