@@ -57,6 +57,28 @@
 
 ### Registro da Inspeção Atualizado
 [![](https://uploaddeimagens.com.br/images/001/456/779/original/medicaoRealizarLogin.png?1528476487)](https://uploaddeimagens.com.br/images/001/456/779/original/medicaoRealizarLogin.png?1528476487)
+## UC02 - Realizar login - Atualização
+|||
+|--|--|
+|**Descrição**|Esta funcionalidade é responsável por permitir que o usuário possa fazer login à aplicação|
+|Tipo de Requisito|Não Funcional|
+|**Atores**|Usuário|
+|**Pré-condições**|Usuário estar conectado à internet|
+|**Pós-condições**|Usuário estar logado na aplicação<br>Usuário tem acesso às funcionalidades da aplicação|
+|**Fluxo principal**| **[FP01]** Este fluxo se inicia quando o usuário deseja realizar login na aplicação:<br>1. Usuário insere o seu e-mail<br>2. Usuário insere sua senha<br>3. Usuário clica “Entrar” **[FE01]**<br>Usuário é direcionado para o feed inicial do aplicação.|
+|**Fluxo Alternativo**|**[FA01] Usuário entra com sua conta do Facebook [FE01]**<br>No passo 1 do fluxo principal o usuário tem a opção de entrar com a conta do seu Facebook.<br>Usuário clica no botão "Conectar-se pelo Facebook".|
+|**Fluxo de exceção**|**[FE01] Verificação de conexão à internet**<br>No passo 5 do fluxo principal e no 1 do fluxo alternativo, a aplicação verificará se o usuário está conectado a internet, se não, o sistema não permitirá o login|
+## UC02 - Realizar login - Atualização
+|||
+|--|--|
+|**Descrição**|Esta funcionalidade é responsável por permitir que o usuário possa fazer login à aplicação|
+|**Tipo de Requisito**|Não Funcional|
+|**Atores**|Usuário|
+|**Pré-condições**|Usuário estar conectado à internet|
+|**Pós-condições**|Usuário estar logado na aplicação<br>Usuário tem acesso às funcionalidades da aplicação|
+|**Fluxo principal**| **[FP01]** Este fluxo se inicia quando o usuário deseja realizar login na aplicação:<br>1. Usuário insere o seu e-mail<br>2. Usuário insere sua senha<br>3. Usuário clica “Entrar” **[FE01]**<br>Usuário é direcionado para o feed inicial do aplicação.|
+|**Fluxo Alternativo**|**[FA01] Usuário entra com sua conta do Facebook [FE01]**<br>No passo 1 do fluxo principal o usuário tem a opção de entrar com a conta do seu Facebook.<br>Usuário clica no botão "Conectar-se pelo Facebook".|
+|**Fluxo de exceção**|**[FE01] Verificação de conexão à internet**<br>No passo 5 do fluxo principal e no 1 do fluxo alternativo, a aplicação verificará se o usuário está conectado a internet, se não, o sistema não permitirá o login|
 
 ----------------------------------------------------------------------------------------------------------------
 ## [UC03 - Editar Perfil](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral#uc03---editar-perfil)
