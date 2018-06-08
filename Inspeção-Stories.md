@@ -49,10 +49,21 @@
 |**Pós-condições**|O usuário deverá ter personalizado a foto/vídeo capturado|
 |**Fluxo principal**|1. O usuário pode clicar no ícone de adesivos para adicionar à foto/vídeo adesivos, localizações, enquetes, gifs, hashtags, datas, temperaturas e/ou fotos<br>2. O usuário pode clicar no ícone de texto ou em qualquer parte da foto/vídeo para adicionar textos<br>3. O usuário pode escolher uma cor para o texto<br>4. O usuário pode aumentar ou diminuir o texto<br>5. O usuário pode mudar o estilo do texto<br>6. O usuário pode escolher o posicionamento do texto<br>7. O usuário pode adicionar o texto<br>8. O usuário pode mover e redimensionar itens adicionados na foto/vídeo<br>9. O usuário pode mover itens adicionados para a lixeira para removê-los<br>10. O usuário pode escolher um efeito para a foto/vídeo<br>11. O usuário conclui e personalização|
 ### Registro da Inspeção Atualizado
-[![]()]()
+[![](https://uploaddeimagens.com.br/images/001/456/943/original/Captura_de_tela_de_2018-06-08_14-59-20.png?1528480767)](https://uploaddeimagens.com.br/images/001/456/943/original/Captura_de_tela_de_2018-06-08_14-59-20.png?1528480767)
 
 ### Medição da Inspeção Atualizado
-[![]()]()
+[![](https://uploaddeimagens.com.br/images/001/456/932/original/Captura_de_tela_de_2018-06-08_14-56-20.png?1528480589)](https://uploaddeimagens.com.br/images/001/456/932/original/Captura_de_tela_de_2018-06-08_14-56-20.png?1528480589)
+
+## UC06 - Personalizar Foto/Vídeo Atualizado
+|||
+|--|--|
+|**Descrição**|Este caso de uso permite ao usuário personalizar foto/vídeo capturado para stories|
+|**Tipo de Requisito**|Não Funcional|
+|**Atores**|Usuário|
+|**Pré-condições**|O usuário deve estar logado na aplicação e deve ter capturado uma foto/vídeo|
+|**Pós-condições**|O usuário terá sua foto/vídeo personalizado com filtros ou adesivos|
+|**Fluxo principal**|1. O usuário clica no ícone de adesivos para adicionar à foto/vídeo adesivos, localizações, enquetes, gifs, hashtags, datas, temperaturas e/ou fotos<br>2. O usuário clica no ícone de texto ou em qualquer parte da foto/vídeo para adicionar textos<br>3. O usuário escolhe uma cor para o texto<br>4. O usuário aumenta ou diminue o texto<br>5. O usuário muda ou não o estilo do texto<br>6. O usuário escolhe ou não o posicionamento do texto<br>7. O usuário adiciona ou não o texto<br>8. O usuário move e redimensiona caso sejam utilizados itens na foto/vídeo<br>9. O usuário move ou não itens adicionados para a lixeira para retirar da foto/vídeo utilizado<br>10. O usuário escolhe ou não um efeito para a foto/vídeo<br>11. O usuário conclui a edição com sucesso.|
+
 ----------------------------------------------------------------------------------------------------------------
 ## [UC08 - Visualizar Stories Publicado](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Stories#uc08---visualizar-stories-publicado)
 ### Registro da Inspeção
