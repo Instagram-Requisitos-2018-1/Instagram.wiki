@@ -1,3 +1,9 @@
+## Histórico de Versões
+
+Data|Autor(es)|Descrição|Versão
+-|-|-|-
+08/06/2018|Kamilla Costa|<p align="justify">Refatorando e atualizando Casos de Uso baseado na inspeção já realizada|0.1
+
 ## [UC01 - Realizar cadastro](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral#uc01---realizar-cadastro)
 ### Registro da Inspeção
 [![](https://github.com/Instagram-Requisitos-2018-1/Instagram/blob/master/images/inspecao/Registro%20de%20inspe%C3%A7%C3%A3o%20-%20Geral/Registro%20de%20inspe%C3%A7%C3%A3o%20-%20Geral-1.jpg)](https://raw.githubusercontent.com/Instagram-Requisitos-2018-1/Instagram/master/images/inspecao/Registro%20de%20inspe%C3%A7%C3%A3o%20-%20Geral/Registro%20de%20inspe%C3%A7%C3%A3o%20-%20Geral-1.jpg)
