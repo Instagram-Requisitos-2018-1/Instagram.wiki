@@ -33,7 +33,6 @@ Data|Autor(es)|Descrição|Versão
 ### 1.1. Propósito
 <p align="justify">O documento presente tem a finalidade de apresentar a inspeção dos casos de uso feitos pelo grupo no módulo de Modelagem de Requisitos, que é uma das técnicas utilizadas na verificação de requisitos.</p>
 
-
 ### 1.2. Escopo
 <p align="justify">O presente documento indica questões de Checklist para a inspeção de Casos de Uso, e a inspeção feita por parte do grupo para cada Caso de Uso feito.</p>
 
