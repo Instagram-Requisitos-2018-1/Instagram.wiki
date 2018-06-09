@@ -129,5 +129,6 @@ Data|Autor(es)|Descrição|Versão
 ## 5. Resultados
 <p align="justify">Com a análise feita, foram descritos 79 cenários, fazendo com que as interações feitas entre os ambientes e o sistema fosse bem compreendida.
 
+
 ## 6. Conclusão
 <p align="justify">Ao decorrer da análise dos cenários foi possível elicitar a parte comportamental do software, sua dinâmica e seu fluxo. 
