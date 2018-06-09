@@ -83,7 +83,7 @@ Data|Autor(es)|Descrição|Versão
 - i(p1): Outras aplicações também possibilitam o chat e com mais recursos.
 - i(p2): Um chat no Instagram facilita o compartilhamento de conteúdo privado dentro da aplicação.
 - i(p3): Além de ter a possibilidade de fazer referências para posts
-- i(p4): Utilizar o direct, exclusivamente, como bate papo não é viável pelo fato de consumir uma maior quantidade de dados móveis
+- i(p4): Utilizar o direct, exclusivamente, como bate papo não é viável pelo fato de consumir uma maior quantidade de dados móveis.
 
 [![](https://uploaddeimagens.com.br/images/001/410/935/original/Argumentacao-direct.png?1525960824)](https://uploaddeimagens.com.br/images/001/410/935/original/Argumentacao-direct.png?1525960824)
 
