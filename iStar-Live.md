@@ -9,7 +9,7 @@
 [![](https://uploaddeimagens.com.br/images/001/420/162/full/InstagramLiveSR.png?1526477561)](https://uploaddeimagens.com.br/images/001/420/162/full/InstagramLiveSR.png?1526477561) 
 
 ## Versão 2.0
-[![](https://uploaddeimagens.com.br/images/001/420/162/full/InstagramLiveSR.png?1526477561)](https://uploaddeimagens.com.br/images/001/420/162/full/InstagramLiveSR.png?1526477561) 
+[![](https://uploaddeimagens.com.br/images/001/458/415/original/srInstagramVers%C3%A3o2.png?1528586850)](https://uploaddeimagens.com.br/images/001/458/415/original/srInstagramVers%C3%A3o2.png?1528586850) 
 
 ## SR Usuário
 
