@@ -29,6 +29,7 @@ Data|Autor(es)|Descrição|Versão
 ## 2. Objetivos
 <p align="justify">O objetivo de utilizar o questionário é entender os perfis dos usuários que utilizam o Instagram, ter conhecimento sobre quais funcionalidades são mais utilizadas e entender o por quê das pessoas que não utilizam a aplicação. Além de compreender melhor a usabilidade do Instagram a partir da experiência do usuário, oportunidade de sugestões dos usuários para melhoria do Instagram e novas funcionalidades que podiam ser inseridas na aplicação.<p />
 
+
 ## 3. Metodologia 
 
 <p align="justify">O questionário foi elaborado pela plataforma Formulários Google, inicialmente com perguntas voltadas somente para usuários do Instagram buscando informações sobre a usabilidade das funcionalidades do aplicativo, feitas pelos membros do grupo: Maria Luiza, Andrew, Natália,Gabriela e Kamilla. Depois foi validado com o grupo sendo acrescentado perguntas para não usuários e mais perguntas sobre a usabilidade.<p />
