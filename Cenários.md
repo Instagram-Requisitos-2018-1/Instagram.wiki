@@ -16,6 +16,7 @@ Data|Autor(es)|Descrição|Versão
 10/04/2018|Gabriela Moraes|<p align="justify">Adicionando cenários: "Iniciar Live", "Salvar Live na galeria", "Compartilhar Live nos stories", "Descartar Live", "Visualizar Live", "Comentar em uma Live", "Curtir uma Live", "Iniciar uma Live com um amigo", "Remover amigo da Live em conjunto", "Solicitar participação na Live de um amigo" e "Desativar notificação de início de uma Live"|--
 11/04/2018|Lucas Penido|<p align="justify">Inserindo Introdução, propósito, escopo, objetivos, metodologia, resultados e conclusões|--
 13/04/2018|Lucas Lermen|<p align="justify">Adicionando cenários: “Silenciar Direct”, “Enviar imagem ou vídeo no Direct ”, “Ver se a mensagem no Direct foi visualizada”, “Visualizar os participantes de uma conversa no Direct”, “Reportar Direct”, “Visualizar notificação de stories no Direct”|--
+09/06/2018|Lucas Penido|<p align="justify">Adicionando cenários: “Excluir uma postagem”, “Compartilhar uma postagem com outras redes sociais”, “Curtir mensagem no Direct”, “Gerenciar atividade do status do Direct”, “Ver se um usuário está digitando no Direct”, “Bloquear um perfil”, “Selecionar usuário para iniciar chat”.(Cenários criados em 11/04/2018)|--
 
 
 # Sumário
@@ -115,9 +116,16 @@ Data|Autor(es)|Descrição|Versão
 - [C070 - Reportar Direct](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cen%C3%A1rio-Reportar-Direct)
 - [C071 - Visualizar os participantes de uma conversa no Direct](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cen%C3%A1rio-Visualizar-os-participantes-de-uma-conversa-no-Direct)
 - [C072 - Visualizar notificação de stories no Direct](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cen%C3%A1rio-Visualizar-notifica%C3%A7%C3%A3o-de-stories-no-Direct)
+- [C073 - Excluir uma postagem](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cen%C3%A1rio-Excluir-uma-postagem)
+- [C074 - Compartilhar uma postagem com outras redes sociais](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cen%C3%A1rio-Compartilhar-uma-postagem-com-outras-redes-sociais)
+- [C075 - Curtir mensagem no Direct](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cen%C3%A1rio-Curtir-mensagem-no-Direct)
+- [C076 - Gerenciar atividade do status do Direct](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cen%C3%A1rio-Gerenciar-atividade-do-status-do-Direct)
+- [C077 - Ver se um usuário está digitando no Direct](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cen%C3%A1rio-Ver-se-um-usu%C3%A1rio-est%C3%A1-digitando-no-Direct)
+- [C078 - Bloquear um perfil](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cen%C3%A1rio-Bloquear-um-perfil)
+- [C079 - Selecionar usuário para iniciar chat](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cen%C3%A1rio-Selecionar-usu%C3%A1rio-para-iniciar-chat)
 
 ## 5. Resultados
-<p align="justify">Com a análise feita, foram descritos 72 cenários, fazendo com que as interações feitas entre os ambientes e o sistema fosse bem compreendida.
+<p align="justify">Com a análise feita, foram descritos 79 cenários, fazendo com que as interações feitas entre os ambientes e o sistema fosse bem compreendida.
 
 ## 6. Conclusão
 <p align="justify">Ao decorrer da análise dos cenários foi possível elicitar a parte comportamental do software, sua dinâmica e seu fluxo. 
