@@ -56,6 +56,7 @@ Data|Autor(es)|Descrição|Versão
 
 <p align="justify">A produção do documento nos conduziu a identificar e especificar casos de uso específicos do software em questão. Pudemos, assim, modelar funcionalidades e comportamentos de forma a esclarecer o funcionamento do sistema analisado.
 
+
 ## 6. Conclusões
 
 <p align="justify">A partir da construção de todos os diagramas e especificações, conclui-se que a identificação, diagramação e especificação de casos de uso são, dentro da modelagem de requisitos, fatores importantes, que auxiliam no entendimento do sistema como um todo, assim como comportamentos específicos do mesmo.
