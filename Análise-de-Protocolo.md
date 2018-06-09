@@ -9,6 +9,7 @@
 |10/05/2018|Kamilla Costa|Adicionando estrutura de documento e linkando páginas de análises|0.6|
 |10/05/2018|Maria Luiza|Adicionando resultados|0.7|
 |07/06/2018|Gabriela Moraes|Cenário: Shopping|0.8|
+|09/06/2018|Lucas Lermen|Cenário: Perfil|0.9|
 
 # Sumário
 1. [Introdução](#1-introdução)  
@@ -46,6 +47,8 @@
 [Cenário: Direct (mensagens)](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cen%C3%A1rio:-Direct-(mensagens))
 
 [Cenário: Shopping](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cen%C3%A1rio:-Shopping)
+
+[Cenário: Perfil](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cen%C3%A1rio:-Perfil)
 
 ## 5. Resultados
 <p align="justify">Com a análise feita, foram realizados 5 análises de protocolo, fazendo com que as interações feitas entre o usuário e alguns fluxos de navegação fosse bem compreendidos. Os requisitos encontrados com essa técnica estão elicitados abaixo na tabela.<p />
