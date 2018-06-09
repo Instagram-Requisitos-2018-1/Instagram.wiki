@@ -43,6 +43,7 @@ Data|Autor(es)|Descrição|Versão
 ## 3. Metodologia
 <p align="justify">Inicialmente, dividimos as funcionalidades do <a href="https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/MoSCoW">Moscow</a> e <a href= "https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/First-Things-First">First Things First</a> em uma planilha e foi acrescida com algumas funcionalidades encontradas nos <a href = "https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso">Casos de Uso</a>. Utilizamos os artefatos de priorização citados (<a href="https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/MoSCoW">Moscow</a> e <a href="https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/First-Things-First">First Things First</a>) como base para definir a pioridade das histórias de forma simplificada e intuitiva. Dividimos de modo que cada integrante do grupo ficasse com uma quantidade de Critérios de Aceitação para fazer. Para realizar o planejamento da Sprint 1, de forma unânime foram escolhidas funcionalidades mais básicas relacionadas ao Cadastro, Perfil e Login do usuário.  
 
+
 ## [4. Product Backlog](https://docs.google.com/spreadsheets/d/1f31qNJPuNeQ1N1osiXiRfn-WglLpvDIg_PWIHk4Kfqo/edit?usp=sharing)
 ### [4.1. Cadastro](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Product-Backlog-Cadastro)  
 ### [4.2. Login](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Product-Backlog-Login)   
