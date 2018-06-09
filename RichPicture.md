@@ -9,7 +9,6 @@ Data|Autor(es)|Descrição|Versão
 21/05/2018|Natália Rodrigues|Adição dos RichPictures de Monetização e Postagem v3.0|0.5
 07/06/2018|Gabriela Moraes|Adição dos RichPictures de Conta Oficial e Shopping v1.0|0.6
 08/06/2018|Lucas Penido|Adição de mais um RichPicture de Monetização|0.7 
-
 ## Sumário
 
 1. [Introdução](#1-introdução)  
