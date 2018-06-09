@@ -27,7 +27,7 @@ Data|Autor(es)|Descrição|Versão
 4.2. [Controle de usuário](#42-controle-de-usuário)  
 4.3. [Segurança](#43-segurança)    
 4.4. [Usabilidade](#44-usabilidade)  
-4.5. [Desempenho](#45-desempenho)
+4.5. [Desempenho](#45-desempenho)<br/>
 4.6. [Satisfação do Usuário](#46-satisfação-do-usuário)  
 5. [Resultados](#5-resultados)  
 6. [Conclusão](#6-conclusão)
