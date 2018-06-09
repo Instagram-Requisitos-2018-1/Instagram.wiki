@@ -8,6 +8,7 @@ Data|Autor(es)|Descrição|Versão
 10/05/2018|Maria Luiza|<p align="justify">Escrita da introdução, metodologia, resultados e conclusão</p>|0.4
 21/05/2018|Natália Rodrigues|Adição dos RichPictures de Monetização e Postagem v3.0|0.5
 07/06/2018|Gabriela Moraes|Adição dos RichPictures de Conta Oficial e Shopping v1.0|0.6
+08/06/2018|Lucas Penido|Adição de mais um RichPicture de Monetização|0.7 
 
 ## Sumário
 
@@ -71,6 +72,9 @@ Autor: Kamilla Costa
 Autora: Natália Rodrigues
 [![](http://uploaddeimagens.com.br/images/001/427/925/original/Rich_Picture_-_Monetiza%C3%A7%C3%A3o_%28Individual%29.jpg?1526902951)](http://uploaddeimagens.com.br/images/001/427/925/original/Rich_Picture_-_Monetiza%C3%A7%C3%A3o_%28Individual%29.jpg?1526902951)
 
+Autor: Lucas Penido
+[![](http://uploaddeimagens.com.br/images/001/457/687/original/RichPicture.jpg?1528511641)](http://uploaddeimagens.com.br/images/001/457/687/original/RichPicture.jpg?1528511641)
+
 ### 4.9.1. Conta Oficial v1.0
 Autora: Gabriela Moraes
 [![](https://uploaddeimagens.com.br/images/001/455/061/original/RichPicture_Conta_Oficial.jpg?1528388870)](https://uploaddeimagens.com.br/images/001/455/061/original/RichPicture_Conta_Oficial.jpg?1528388870)
@@ -111,6 +115,9 @@ Referenciar Hashtag|Funcional|Versão 2.0
 Realizar login|Funcional|Versão 2.0
 Ter estatísticas em perfil comercial|Funcional|Versão 2.0
 Patrocinar postagem|Funcional|Versão 2.0
+Adicionar produtos às postagens|Funcional|Versão 2.0
+Realizar compra a partir de produtos das postagens|Funcional|Versão 2.0
+
 
 ## 6. Conclusão
 <p align="justify">Através do RichPicture conseguimos compreender melhor o domínio em que serão levantados os requisitos e  várias funcionalidades foram destacadas desde a Pré Rastreabilidade. Isso mostrou que apesar do RichPicture não ser uma técnica complexa, ela é poderosa para entender o contexto de um determinado domínio de forma fácil e rápida.</p>
