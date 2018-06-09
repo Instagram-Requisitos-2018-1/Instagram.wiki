@@ -4,6 +4,7 @@ Data|Autor(es)|Descrição|Versão
 -|-|-|-
 26/05/2018|Maria Luiza|Adicionando planilha ROI|0.1
 07/06/2018|Maria Luiza|Adicionando metodologia|0.2
+09/06/2018|Maria Luiza|Estruturando melhor o documento e adicionando fórmulas utilizadas para o cálculo|0.3
 
 ## Sumário
 
