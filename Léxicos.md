@@ -41,6 +41,7 @@
 ## 3. Metodologia
 <p align="justify">Inicialmente, para elaboração deste documento foram discutidos todos os possíveis léxicos dispostos na aplicação que poderíamos estudar e modelar, em seguida nos dividimos para a realização dos mesmos de modo que todos fossem apresentados da forma mais clara possível.
 
+
 ## 4. Léxicos
 
 - [L01 - Usuario](#usuario)
