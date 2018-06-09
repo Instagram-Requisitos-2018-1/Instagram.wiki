@@ -41,7 +41,6 @@ Data|Autor(es)|Descrição|Versão
 <p align="justify">Foram feitos os argumentos por parte de cada membro do grupo para cada tema proposto e com esses argumentos foram feitos os diagramas para cada um deles.<p /> 
 
 ## 4. Argumentações
-
 ### 4.1. Argumentação Diferencial 
 - i(p1): Postar fotos e vídeos é o diferencial da aplicação.
 - i(p2): Outras aplicações também possibilitam a postagem de fotos e vídeos.
