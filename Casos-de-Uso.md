@@ -52,6 +52,7 @@ Data|Autor(es)|Descrição|Versão
 - [Interação com Publicação](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Intera%C3%A7%C3%A3o-com-Publica%C3%A7%C3%A3o)
 - [Transmissão ao vivo](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Transmissão-ao-vivo)
 
+
 ## 5. Resultados
 
 <p align="justify">A produção do documento nos conduziu a identificar e especificar casos de uso específicos do software em questão. Pudemos, assim, modelar funcionalidades e comportamentos de forma a esclarecer o funcionamento do sistema analisado.
