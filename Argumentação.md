@@ -10,6 +10,7 @@ Data|Autor(es)|Descrição|Versão
 21/05/2018|Natália Rodrigues|Adição das Argumentações de Stories, Perfis Públicos e Privados, Perfis Comerciais, Publicações Salvas e Postagens de Texto|0.5
 21/05/2018|Maria Luiza|Adição das Argumentações de Estatísticas de perfis do Instagram e Argumentação  Funcionalidade Shopping|0.6
 08/06/2018|Lucas Penido|Adição de mais uma Argumentação sobre dinheiro|0.7
+09/06/2018|Lucas Lermen|Adição de mais uma Argumentação sobre Stories|0.8
 
 ## Sumário
 
@@ -88,6 +89,7 @@ Data|Autor(es)|Descrição|Versão
 [![](https://uploaddeimagens.com.br/images/001/410/935/original/Argumentacao-direct.png?1525960824)](https://uploaddeimagens.com.br/images/001/410/935/original/Argumentacao-direct.png?1525960824)
 
 ### 4.5. Argumentação Stories
+1.
 - i(p1): É um diferencial para a aplicação, as pessoas gostam de inovação.
 - i(p2): Já existem outros aplicativos que oferecem as mesmas funcionalidades.
 - i(p3): Usuários já acostumados com a aplicação podem não gostar das novas funcionalidades.
@@ -97,6 +99,14 @@ Data|Autor(es)|Descrição|Versão
 - i(p7): Integrado ao conjunto de funcionalidades já existentes, a funcionalidade concentraria as atividades dos usuários no aplicativo.
 
 [![Stories](http://uploaddeimagens.com.br/images/001/427/970/original/Stories.jpg?1526904635)](http://uploaddeimagens.com.br/images/001/427/970/original/Stories.jpg?1526904635)
+
+2.
+- i(p1) – Postar fotos apenas por 24h pode ser uma adição interessante para o usuário.
+- i(p2) – Não haveria necessidade dessa funcionalidade já que podem ser postadas fotos e vídeos permanentemente no perfil do usuário.
+- i(p3) – Se o usuário não quiser lotar o perfil com fotos ou vídeos  desnecessários ele pode se utilizar dessa ferramenta.
+- i(p4) – Além disso faz com que os seguidores não sejam necessariamente obrigados a ver as postagens, apenas se tiverem interesse.
+
+[![Stories](https://uploaddeimagens.com.br/images/001/458/203/original/Modelo_Ace_Stories.png?1528570186)](https://uploaddeimagens.com.br/images/001/458/203/original/Modelo_Ace_Stories.png?1528570186)
 
 ### 4.6. Argumentação Perfis Públicos e Privados
 - i(p1): Não é necessária a diferenciação de perfis, se a pessoa se cadastrou, ela deve ter consciência de que todos os usuários poderão ver suas postagens.
