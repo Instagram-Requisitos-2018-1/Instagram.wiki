@@ -30,6 +30,7 @@ Data|Autor(es)|Descrição|Versão
 
 ## 1. Introdução
 
+
 ### 1.1. Propósito
 <p align="justify">O documento presente tem a finalidade de apresentar o <i>product backlog</i>, as histórias de usuário e seus critérios de aceitação e o <i>sprint backlog</i> da Sprint 01 que são as principais formas de modelar requisitos na metodologia Ágil.
  
