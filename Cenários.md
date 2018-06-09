@@ -29,6 +29,7 @@ Data|Autor(es)|Descrição|Versão
 5. [Resultados](#5-resultados)  
 6. [Conclusão](#6-conclusão)  
 
+
 ## 1. Introdução
 ### 1.1. Propósito
 <p align="justify">O documento presente tem a finalidade de apresentar e estabelecer uma visão ampla sobre os cenários existentes no aplicativo Instagram.
