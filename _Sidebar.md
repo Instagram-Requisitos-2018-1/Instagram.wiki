@@ -15,6 +15,7 @@
 - [:milky_way: StoryTelling](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/StoryTelling)
 - [:microphone: Entrevistas](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Entrevistas)
 - [:speech_balloon: Brainstorming / :eyes: Observação / :thought_balloon: Introspecção](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Brainstorming-Observação-Introspecção)
+- [:iphone: Protótipo](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Protótipo)
 
 #### Priorização 
 - [:pushpin: MoSCoW](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/MoSCoW)
