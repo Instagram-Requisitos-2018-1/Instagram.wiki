@@ -56,6 +56,7 @@ A lista de perguntas utilizadas para fazer o registro de inspeção e seus respe
 - [Interações com Publicações](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Inspeção-Interações)  
 - [Transmissão ao vivo](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Inspeção-Live)  
 
+
 ## 5. Resultados
 <p align="justify">Após a inspeção e a medição da inspeção, conseguimos medir a qualidade do nossos casos de uso. Dentro da amostragem selecionada, percebemos um maior percentual de não conformidades no casos de uso Geral, com 32,71% de não conformidades, e já começamos a refatoração do documento.
 
