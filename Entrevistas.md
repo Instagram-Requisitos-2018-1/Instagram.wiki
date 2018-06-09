@@ -3,34 +3,33 @@
 Data|Autor(es)|Descrição|Versão
 -|-|-|-
 30/05/2018|Natália Rodrigues|Adicionando Entrevista Sobre Comércio e Monetização|0.1
+08/06/2018|Natália Rodrigues|Adicionando Introdução, Objetivos, Metodologia e Conclusão|0.2
 
 ## Sumário
 
 1. [Introdução](#1-introdução)  
 2. [Objetivos](#2-objetivos)  
 3. [Metodologia](#3-metodologia)  
-4. [Entrevistas](#4-entrevistas)<br/>
-4.1. [Comércio e Monetização](#41-comércio-e-monetização)
+4. [Entrevista](#4-entrevista)<br/>
 5. [Conclusão](#5-conclusão)
 
 ## 1. Introdução
 
 ### 1.1 Propósito
-<p align="justify"><p />
+<p align="justify">A finalidade deste documento é apresentar as perguntas e respostas utilizadas na entrevista sobre comércio e monetização no Instagram, para auxiliar no processo de elicitação de requisitos.<p />
 
 ### 1.2. Escopo
-<p align="justify"><p/>
+<p align="justify">A entrevista aqui apresentada foi realizada com 5 usuários do Instagram, que apresentam idade média por volta de 20 anos e é baseada nas funcionalidades que contemplam o contexto de comércio online com a utilização do sistema.<p/>
 
 ## 2. Objetivos
-<p align="justify"><p /> 
+<p align="justify">Os objetivos que motivaram a realização da entrevista foram identificar, entre usuários do Instagram, aqueles que se beneficiam de atividades para fins lucrativos exercidas dentro da aplicação, entender os diversos papéis existentes no ambiente do sistema e analisar os atores envolvidos no processo de monetização por meio da aplicação, tanto “influenciadores” quanto lojas e clientes, que interagem entre si e integram uma das formas mais ascendentes de comércio. <p /> 
 
 ## 3. Metodologia 
-<p align="justify"><p /> 
+<p align="justify"> As perguntas da entrevista foram elaboradas a partir das funcionalidades que propiciam a existência de monetização e comércio dentro da aplicação e as respostas foram coletadas a partir de texto e áudios gravados pelos entrevistados.<p /> 
 
-## 4. Entrevistas
+## 4. Entrevista
 
-### 4.1. Comércio e Monetização
-#### Perguntas
+### Perguntas
 |||
 |-|-|
 |1|Você segue algum “influenciador digital”?|
@@ -47,7 +46,7 @@ Data|Autor(es)|Descrição|Versão
 |12|O que você acha da divulgação de produtos e serviços pelo Instagram?|
 |13|Você gostaria que houvessem menos anúncios no Instagram? Por quê?|
 
-#### Respostas
+### Respostas
 ___
 **Entrevistada:** Gessika Cristina Cavalcante Frota<br>
 **Idade:** 26 anos
@@ -128,5 +127,6 @@ ___
 ___
 
 ## 5. Conclusão
-<p align="justify"><p />
+<p align="justify">A partir das respostas obtidas depois de entrevistar alguns usuários do Instagram, pôde-se notar a grande participação do comércio no ambiente da aplicação. Mesmo usuários não tão influenciáveis já compraram por influência do Instagram, isso reafirma a importância de funcionalidades que atendam às necessidades das pessoas que se beneficiam do comércio on-line pela aplicação, assim como de funcionalidades inovadoras que agregam valor à aplicação e satisfazem aos ​stakeholders 
+​ do ambiente comercial. Um exemplo seria a funcionalidade lançada recentemente no Brasil “Instagram Shopping”, que permite a marcação de preços de itens presentes nas publicações, o que facilita a vida tanto de quem quer vender quanto de quem quer comprar.<p />
 
