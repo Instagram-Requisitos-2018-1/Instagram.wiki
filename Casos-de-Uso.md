@@ -36,6 +36,7 @@ Data|Autor(es)|Descrição|Versão
 ### 1.2. Escopo
 <p align="justify">O presente documento indica os diagramas e especificações de caso de uso existentes no Instagram, de forma a apresentar de maneira detalhada a descrição, atores, pré-condições, pós-condições e os fluxos de eventos que podem ser divididos em principal, alternativo e de exceção. 
 
+
 ## 2. Objetivos
 <p align="justify">O objetivo pretendido com a produção deste artefato é aplicar modelagem de requisitos, identificando casos de uso que sejam capazes de representar características ou comportamentos do software estudado. 
 
