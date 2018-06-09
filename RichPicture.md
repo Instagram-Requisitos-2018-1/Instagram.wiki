@@ -28,6 +28,7 @@ Data|Autor(es)|Descrição|Versão
 5. [Resultados](#5-resultados)
 6. [Conclusão](#6-conclusão)
 
+
 ## 1. Introdução
 <p align="justify">A Pré-Rastreabilidade, que é o estudo do domínio a fim de levantar os requisitos. Para isso podem ser aplicadas diversas técnicas, variando de acordo com o contexto e os envolvidos. Duas técnicas foram abordadas neste projeto, como as práticas de Rich Pictures e os modelos de Argumentação.<p/>
 
