@@ -115,6 +115,7 @@
 |**Impacto**|Assim que o [usuário](#usuario) passar a [seguir](#seguir) outro, as [publicações](#postagem) deste passam a aparecer em seu [feed](#feed);<br />O [usuário](#usuario) pode [curtir](#curtir), [comentar](#comentar), [compartilhar](#compartilhar) ou [salvar](#salvar) [postagem](#postagem) do [usuário](#usuario) que ele começou a [seguir](#seguir);<br />O [usuário](#usuario) pode conversar no [direct](#direct) com o [usuário](#usuario) que ele começou a [seguir](#seguir);<br />O [usuário](#usuario) pode visualizar os [stories](#stories) do [usuário](#usuario) que ele começou a [seguir](#seguir)|
 |||
 
+
 ### Seguidores
 |||
 |--|--|
