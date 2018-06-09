@@ -56,7 +56,6 @@ Data|Autor(es)|Descrição|Versão
 ## 5. Resultados
 <p align="justify">Como resultado, obtivemos o planejamento da Sprint 1, com funcionalidades mais básicas relacionadas ao Cadastro, Perfil e Login do usuário na aplicação. Visto que elas são necessárias para que o usuário tenha acesso à aplicação.
 
-
 ![](https://uploaddeimagens.com.br/images/001/388/864/original/sprint.png?1524630850)
 ### Justificativa
 |**US**|**Pontos**|**Justificativa**|
