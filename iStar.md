@@ -14,6 +14,7 @@ Data|Autor(es)|Descrição|Versão
 16/05/2018|Maria Luiza|Adicionando resultados e conclusão|1.0
 22/05/2018|Lucas Lermen|Editando SR de Instagram do iStar de interação|1.1
 07/06/2018|Gabriela Moraes|Refatorando iStar Direct|1.2
+09/06/2018|Maria Luiza|Refatorando iStar Interação (SD e SR de outro usuário)|1.3
 
 # Sumário
 1. [Introdução](#1-introdução)  
