@@ -13,7 +13,7 @@ Data|Autor(es)|Descrição|Versão
 07/05/2018|Andrew Lucas|Escrita do escopo, resultados, conclusão e inserção das imagens dos modelos|0.9
 07/06/2018|Gabriela Moraes|Refatoração do NFR de Desempenho|1.0
 08/06/2018|Natália Rodrigues|Refatoração do NFR de Segurança|1.1
-09/06/2018|Maria Luiza|Adicionando NFR de satisfação do usuário|1.2
+09/06/2018|Maria Luiza|Adicionando NFR de satisfação do usuário e refatorando NFR de usabilidade|1.2
 
 ## Sumário
 
@@ -65,7 +65,11 @@ Inicialmente, foi feita uma análise da documentação de [Central de Ajuda](htt
 [![](http://uploaddeimagens.com.br/images/001/457/675/original/Seguran%C3%A7a.jpg?1528510998)](http://uploaddeimagens.com.br/images/001/457/675/original/Seguran%C3%A7a.jpg?1528510998)
 
 ### 4.4. Usabilidade
+#### Versão 1.0
 [![](http://uploaddeimagens.com.br/images/001/406/353/original/Usabilidade.jpg?1525709003)](http://uploaddeimagens.com.br/images/001/406/353/original/Usabilidade.jpg?1525709003)
+
+#### Versão 2.0
+[![](https://uploaddeimagens.com.br/images/001/457/963/original/usabilidade.jpeg?1528555875)](https://uploaddeimagens.com.br/images/001/457/963/original/usabilidade.jpeg?1528555875)
 
 ### 4.5. Desempenho
 #### Versão 1.0
