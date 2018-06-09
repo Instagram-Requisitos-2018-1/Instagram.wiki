@@ -21,6 +21,7 @@
 - [:pushpin: MoSCoW](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/MoSCoW)
 - [:clipboard: First Things First](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/First-Things-First)
 - [:books: ROI](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/ROI)
+- [:chart_with_upwards_trend: Comparação Priorização](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Comparação-Priorização)
 
 #### Módulo 4 - Modelagem
 - [:sunrise_over_mountains: Cenários](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cenários)
