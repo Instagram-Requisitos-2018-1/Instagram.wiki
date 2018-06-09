@@ -203,7 +203,6 @@ ID|Requisito|Tipo
 |10|Visualizar Comentário|Funcional|
 
 ### 4.4. [Especificação Suplementar](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Especifica%C3%A7%C3%A3o-suplementar)
-
 ID|Requisito|Tipo
 --|--|--
 |1|Confiabilidade|Não Funcional|
