@@ -13,4 +13,8 @@
 
 ## SR Usuário
 
-[![](https://uploaddeimagens.com.br/images/001/420/168/original/UsuarioLiveSR.png?1526477733)](https://uploaddeimagens.com.br/images/001/420/168/original/UsuarioLiveSR.png?1526477733) 
+## Versão 1.0
+[![](https://uploaddeimagens.com.br/images/001/420/168/original/UsuarioLiveSR.png?1526477733)](https://uploaddeimagens.com.br/images/001/420/168/original/UsuarioLiveSR.png?1526477733)
+
+## Versão 2.0
+[![](https://uploaddeimagens.com.br/images/001/458/409/original/srUsuarioVers%C3%A3o2.png?1528586200)](https://uploaddeimagens.com.br/images/001/458/409/original/srUsuarioVers%C3%A3o2.png?1528586200) 
