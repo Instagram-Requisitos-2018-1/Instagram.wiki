@@ -18,7 +18,6 @@ Data|Autor(es)|Descrição|Versão
 25/04/2018|Maria Luiza|<p align="justify">Desenvolvimento da metodologia, resultados e conclusão|1.4
 
 ## Sumário
-
 1. [Introdução](#1-introdução)  
 1.1. [Propósito](#11-propósito)  
 1.2. [Escopo](#12-escopo)  
