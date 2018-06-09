@@ -43,6 +43,7 @@ Data|Autor(es)|Descrição|Versão
 ## 3. Metodologia
 <p align="justify">Inicialmente, para elaboração deste documento foram discutidos todos os possíveis cenários dispostos na aplicação que poderíamos estudar e modelar, em seguida nos dividimos para a realização dos mesmos de modo que todos fossem apresentados da forma mais clara possível.
 
+
 ## 4. Cenários Mobile
 
 - [C001 - Cadastro](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cenário-Cadastro)
