@@ -14,10 +14,10 @@ Data|Autor(es)|Descrição|Versão
 5. [Conclusão](#5-conclusão)
 
 ## 1. Introdução
-<p align="justify"><p/>
+<p align="justify">O presente apresenta a análise do ROI, Retorno sobre o Investimento, no aplicativo Instagram, com base em alguns requisitos que foram elicitados.<p/>
 
 ## 2. Objetivos
-<p align="justify"><p /> 
+<p align="justify">O presente documento tem como objetivo estabelecer uma análise do ROI, Retorno sobre o Investimento, que permite saber quanto a empresa perdeu ou ganhou com os investimentos feitos com base em alguns fatores de implementação, dificuldades, treinamento e equipe técnica.<p /> 
 
 ## 3. Metodologia 
 <p align="justify"> Foi utilizado como épicos e temas as funcionalidades do Moscow do grupo, acrescida da nova funcionalidade de Photoshop sugerida, a fim de entender melhor as priorizações.
@@ -31,5 +31,5 @@ Na coluna de estimativa atribuída foi valores de 1-100 considerando o custo de 
 [![](https://uploaddeimagens.com.br/images/001/437/945/original/roi.jpg?1527385775)](https://uploaddeimagens.com.br/images/001/437/945/original/roi.jpg?1527385775)
 
 ## 5. Conclusão
-<p align="justify">
+<p align="justify"> É possível perceber algumas relações entre dificuldade de implementação com agregação de valor ao usuário.  O ROI consegue através do seu cálculo estabelecer essa relação entre a implementação, agregação de valor e o retorno de investimento à empresa posteriormente.
 
