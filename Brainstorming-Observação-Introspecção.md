@@ -7,6 +7,7 @@ Data|Autor(es)|Descrição|Versão
 |31/03/2018|Gabriela Moraes|Adicionando funcionalidades|0.2|
 |31/03/2018|Maria Luiza e Natalia|Adicionando funcionalidades|0.3|
 |11/05/2018|Kamilla Costa|Adicionando funcionalidades|0.4|
+|09/06/2018|Natália Rodrigues|Refatoração da Introdução, Objetivos e Metodologia|0.5
 
 # Sumário
 1. [Introdução](#1-introdução)<br />
@@ -20,24 +21,28 @@ Data|Autor(es)|Descrição|Versão
 
 ## 1. Introdução
 ### 1.1. Propósito
-<p align="justify">O documento presente tem a finalidade de apresentar e registrar, os requisitos levantados, através de um conjunto de técnicas de elicitação, sendo elas Observação, Introspecção e Brainstorming entre os membros do grupo.
+<p align="justify">O documento presente tem a finalidade de apresentar e registrar os requisitos levantados, através de um conjunto de técnicas de elicitação, sendo elas Observação, Introspecção e Brainstorming entre os membros do grupo.
 
 ### 1.2. Escopo
-<p align="justify">
-Será apresentada aqui a lista de requisitos, e a metodologia adotada na sua elicitação. Os requisitos foram agrupados por temas, e cada tema é uma tabela.
+<p align="justify">Serão apresentados aqui os requisitos elicitados, de forma a apontar o momento em que a necessidade de elicitá-los surgiu, isto é, serão apontados em quais documentos que estavam sendo elaborados foi-se necessário o uso de Observação, Introspecção e/ou Brainstorming para elicitar requisitos e, também, os resultados da elicitação realizada.
+ 
 
 ## 2. Objetivos
 <p align="justify">
-Esse documento tem o objetivo de documentar, os resultados obtidos através das metodologias utilizadas.
+Os objetivos pretendidos com a realização das técnicas de elicitação citadas foi a identificação de requisitos ainda não elicitados com as técnicas realizadas anteriormente.
 
 ## 3. Metodologia
 <p align="justify">
-Os requisitos aqui documentados, foram elicitados através de técnicas de Observação, Introspecção e Brainstorming.
-A observação foi realizada, através da utilização do Instagram, e analisando o comportamento do sistema, observando as necessidades, do ponto de vista de um usuário, e do ponto de vista técnico. Já a realização da introspecção, se deu através da reflexão de cada membro do grupo, que são usuários do aplicativo. E por fim um Brainstorming, onde cada membro expôs os requisitos que elicitou, através das outras técnicas, e foi discutido, o que era realmente um requisito, e também quando foram expostos os requisitos levou a elicitação de novos requisitos.
+Os requisitos aqui documentados foram elicitados através de técnicas de Observação, Introspecção e Brainstorming. <br>
+A observação foi realizada através da utilização do Instagram, na qual foi analisado o comportamento do sistema, e as necessidades, do ponto de vista de um usuário e do ponto de vista técnico, foram observadas. Já a realização da introspecção se deu através da reflexão de cada membro do grupo, que são usuários do aplicativo. E, por fim, foram feitos Brainstormings, nos quais cada membro expôs os requisitos que elicitou através das outras técnicas, havendo uma discussão do que deveria ser considerado como requisito, causando aparições de outros requisitos.<br>
+A realização do conjunto de ações citado se deu várias vezes ao longo do estudo do sistema, isso porque, na elaboração dos documentos de priorização e modelagem, por exemplo, observou-se que alguns requisitos presentes na aplicação ainda não tinha sido elicitados e isso causaria uma lacuna na <i>baseline</i> de requisitos que estava sendo elaborada. <br>
+Desta forma, a cada documento realizado, onde apresentou-se a necessidade de elicitação, as técnicas citadas foram utilizadas, e os requisitos levantados em cada um estão indicados a seguir.
+</p>
 
 ## 4. Requisitos
 
-### MoSCoW
+### 4.1. [MoSCoW](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/MoSCoW)
+
 ID|Requisito|Tipo
 --|--|--
 001|Solicitar autorização para seguir usuários (perfil privado)|Funcional
@@ -147,7 +152,7 @@ ID|Requisito|Tipo
 105|Central de Ajuda|Não Funcional
 106|Relatar um problema|Funcional
 
-### Cenários
+### 4.2. [Cenários](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cen%C3%A1rios)
 
 ID|Requisito|Tipo
 --|--|--
@@ -182,7 +187,7 @@ ID|Requisito|Tipo
 |29|Solicitar participação na Live|Funcional|
 |30|Desativar notificação de início de uma Live|Funcional|
 
-### Casos de Uso
+### 4.3. [Casos de Uso](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso)
 
 ID|Requisito|Tipo
 --|--|--
@@ -197,7 +202,7 @@ ID|Requisito|Tipo
 |09|Curtir mensagem no direct|Funcional|
 |10|Visualizar Comentário|Funcional|
 
-### Especificação Suplementar
+### 4.4. [Especificação Suplementar](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Especifica%C3%A7%C3%A3o-suplementar)
 
 ID|Requisito|Tipo
 --|--|--
@@ -207,7 +212,7 @@ ID|Requisito|Tipo
 |4|Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line|Não Funcional|
 |5|Interface|Não Funcional|
 
-### Product Backlog
+### 4.5. [Product Backlog](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Product-Backlog)
 
 ID|Requisito|Tipo
 --|--|--
@@ -222,7 +227,7 @@ ID|Requisito|Tipo
 |09|Receber mensagem de marcação nos stories|Funcional|
 |10|Associar a pesquisa do aplicativo para iniciar uma conversa|Funcional|
 
-### NFR
+### 4.6. [NFR](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/NFR-Framework)
 
 ID|Requisito|Tipo
 --|--|--
