@@ -15,7 +15,7 @@
 
 ## 1. Introdução
 ### 1.1. Propósito
-<p align="justify">O documento presente tem a finalidade de apresentar e estabelecer uma visão ampla sobre as priorizações feitas com o [Moscow](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/MoSCoW), [First Things First](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/First-Things-First) e [ROI](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/ROI).
+O documento presente tem a finalidade de apresentar e estabelecer uma visão ampla sobre as priorizações feitas com o [Moscow](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/MoSCoW), [First Things First](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/First-Things-First) e [ROI](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/ROI).
 
 ### 1.2. Escopo
 <p align="justify">O presente documento apresenta as priorizações de forma comparativa.
