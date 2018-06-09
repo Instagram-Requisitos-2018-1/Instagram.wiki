@@ -8,6 +8,7 @@ Data|Autor(es)|Descrição|Versão
 10/05/2018|Maria Luiza|<p align="justify">Tabela de metodologia</p>|0.4
 19/05/2018|Natália Rodrigues|<p align="justify">Adicionando tópicos de Introdução, Objetivos, Resultados e Conclusão</p>|0.5
 19/05/2018|Natália Rodrigues|<p align="justify">Modificando apresentação do FTF</p>|0.6
+09/06/2018|Maria Luiza|<p align="justify">Adicionando argumentação do FTF</p>|0.6
 
 ## Sumário
 
@@ -15,7 +16,8 @@ Data|Autor(es)|Descrição|Versão
 1.1. [Propósito](#11-propósito)<br />
 1.2. [Escopo](#12-escopo)
 2. [Objetivos](#2-objetivos)  
-3. [Metodologia](#3-metodologia)  
+3. [Metodologia](#3-metodologia)<br />
+3.1. [Argumentação](#31-argumentação)  
 4. [First Things Fisrt](#4-first-things-first)<br/>
 5. [Resultados](#5-resultados)
 6. [Conclusão](#6-conclusão)
@@ -126,6 +128,19 @@ Data|Autor(es)|Descrição|Versão
 |Visualizar atividade dos seguidores|Não permanece|Depende de "Seguir usuário" e "Postar foto/vídeo"|
 |Visualizar própria atividade|Não permanece|Depende de "Seguir usuário" e "Postar foto/vídeo"|
 |Receber notificações|Não permanece|Depende de "Seguir usuário" e "Postar foto/vídeo"|
+
+
+### 3.1. Argumentação
+
+i(p1): Para a técnica de priorização First Things First é necessário eliminar funcionalidade que são dependentes de outras.<br />
+i(p2): Deixar apenas as funcionalidades que não possuem dependência. <br />
+i(p3): No caso de postagem, tudo será dependente de “Escolher foto”.<br />
+i(p4): Há a necessidade de agrupar as funcionalidades que permitem a postagem.<br />
+i(p5): Fica mais fácil pensar nas funcionalidades em um nível mais alto, pois o sistema já existe e as funcionalidades já estão implementadas.<br />
+
+[![](https://uploaddeimagens.com.br/images/001/458/261/original/arg.jpg?1528573607)](https://uploaddeimagens.com.br/images/001/458/261/original/arg.jpg?1528573607)
+
+
 
 ## 4. First Things First
 
