@@ -8,7 +8,7 @@ Data|Autor(es)|Descrição|Versão
 10/05/2018|Maria Luiza|<p align="justify">Tabela de metodologia</p>|0.4
 19/05/2018|Natália Rodrigues|<p align="justify">Adicionando tópicos de Introdução, Objetivos, Resultados e Conclusão</p>|0.5
 19/05/2018|Natália Rodrigues|<p align="justify">Modificando apresentação do FTF</p>|0.6
-09/06/2018|Maria Luiza|<p align="justify">Adicionando argumentação do FTF</p>|0.6
+09/06/2018|Maria Luiza|<p align="justify">Adicionando argumentação do FTF</p>|0.7
 
 ## Sumário
 
