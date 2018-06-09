@@ -27,6 +27,14 @@ Os valores considerados para a análise foram: aumento da satisfação do client
 Na coluna de estimativa atribuída foi valores de 1-100 considerando o custo de complexidade de implementação, a interface de usuário necessária e a capacidade da equipe de implementação, baseado na minha experiência e no questionário feito pelo grupo, visando as funcionalidades mais utilizadas pelos usuários e a aceitação deles.  
 <p /> 
 
+As fórmulas utilizados nos cálculos foram: 
+
+**Valor Total** = (Aumento da satisfação do cliente) + (Aumento das vendas) + (Aumento de visitantes)
+
+**Custo percentual** = (Estimativa*100) / (Total da estimativa) 
+
+**ROI** = (Valor Total) / (Custo percentual)
+
 ## 4. ROI
 [![](https://uploaddeimagens.com.br/images/001/437/945/original/roi.jpg?1527385775)](https://uploaddeimagens.com.br/images/001/437/945/original/roi.jpg?1527385775)
 
