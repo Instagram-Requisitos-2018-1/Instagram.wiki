@@ -19,7 +19,6 @@ Data|Autor(es)|Descrição|Versão
 18/04/2018|Lucas Lermen|<p align="justify">Refatorando caso de uso relacionado ao Direct|1.5
 24/04/2018|Natália Rodrigues|<p align="justify">Refatorando casos de uso relacionados ao Stories|1.6
 
-
 ## Sumário
 1. [Introdução](#1-introdução)  
 1.1. [Propósito](#11-propósito)  
