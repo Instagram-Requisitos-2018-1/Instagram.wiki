@@ -10,8 +10,9 @@ Data|Autor(es)|Descrição|Versão
 06/05/2018|Natália Rodrigues|<p align="justify">NFR de Segurança</p>|0.6
 06/05/2018|Kamilla Costa|<p align="justify">NFR de Controle de Conteúdo</p>|0.7
 06/05/2018|Lucas Lermen|<p align="justify">NFR Geral</p>|0.8
-07/05/2018|Andrew Lucas| Escrita do escopo, resultados, conclusão e inserção das imagens dos modelos|**0.9**
-07/06/2018|Gabriela Moraes| Refatoração do NFR de Desempenho|**1.0**
+07/05/2018|Andrew Lucas|Escrita do escopo, resultados, conclusão e inserção das imagens dos modelos|0.9
+07/06/2018|Gabriela Moraes|Refatoração do NFR de Desempenho|1.0
+08/06/2018|Natália Rodrigues|Refatoração do NFR de Segurança|1.1
 
 ## Sumário
 
@@ -54,16 +55,21 @@ Inicialmente, foi feita uma análise da documentação de [Central de Ajuda](htt
 [![](https://uploaddeimagens.com.br/images/001/410/808/original/ControleConteudo2.png?1525954517)](https://uploaddeimagens.com.br/images/001/410/808/original/ControleConteudo2.png?1525954517)
 
 ### 4.3. Segurança
+
+#### Versão 1.0
 [![](http://uploaddeimagens.com.br/images/001/406/357/original/Seguran%C3%A7a.jpg?1525709055)](http://uploaddeimagens.com.br/images/001/406/357/original/Seguran%C3%A7a.jpg?1525709055)
+
+#### Versão 2.0
+[![](http://uploaddeimagens.com.br/images/001/457/675/original/Seguran%C3%A7a.jpg?1528510998)](http://uploaddeimagens.com.br/images/001/457/675/original/Seguran%C3%A7a.jpg?1528510998)
 
 ### 4.4. Usabilidade
 [![](http://uploaddeimagens.com.br/images/001/406/353/original/Usabilidade.jpg?1525709003)](http://uploaddeimagens.com.br/images/001/406/353/original/Usabilidade.jpg?1525709003)
 
 ### 4.5. Desempenho
-## Versão 1.0
+#### Versão 1.0
 [![](https://uploaddeimagens.com.br/images/001/406/032/original/performance.png?1525696534)](https://uploaddeimagens.com.br/images/001/406/032/original/performance.png?1525696534)
 
-## Versão 2.0
+#### Versão 2.0
 [![](https://uploaddeimagens.com.br/images/001/454/672/original/Desempenho.png?1528371481)](https://uploaddeimagens.com.br/images/001/454/672/original/Desempenho.png?1528371481)
 
 ## 5. Resultados
