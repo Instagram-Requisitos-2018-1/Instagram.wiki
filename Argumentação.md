@@ -9,6 +9,7 @@ Data|Autor(es)|Descrição|Versão
 10/05/2018|Maria Luiza|<p align="justify">Inserção da introdução, objetivos, metodologia e resultados</p>|0.4
 21/05/2018|Natália Rodrigues|Adição das Argumentações de Stories, Perfis Públicos e Privados, Perfis Comerciais, Publicações Salvas e Postagens de Texto|0.5
 21/05/2018|Maria Luiza|Adição das Argumentações de Estatísticas de perfis do Instagram e Argumentação  Funcionalidade Shopping|0.6
+08/06/2018|Lucas Penido|Adição de mais uma Argumentação sobre dinheiro|0.7
 
 ## Sumário
 
@@ -50,6 +51,7 @@ Data|Autor(es)|Descrição|Versão
 [![](https://uploaddeimagens.com.br/images/001/410/895/full/Argumentacao-diferencial.png?1525959086)](https://uploaddeimagens.com.br/images/001/410/895/full/Argumentacao-diferencial.png?1525959086) 
 
 ### 4.2. Argumentação Dinheiro
+1.
 - i(p1): Comerciantes se beneficiam da aplicação promovendo seus produtos através de anúncios.
 - i(p2): Usuários não gostam de excesso de anúncios.
 - i(p3): Usuários influenciadores, divulgam produtos de empresas, através de suas postagens.
@@ -58,6 +60,17 @@ Data|Autor(es)|Descrição|Versão
 - i(p6): O Instagram é um meio de movimentar o mercado online
 
 [![](https://uploaddeimagens.com.br/images/001/410/902/original/Argumentacao-dinheiro.png?1525959309)](https://uploaddeimagens.com.br/images/001/410/902/original/Argumentacao-dinheiro.png?1525959309) 
+
+2.
+- i(p1): Não é possível ganhar dinheiro no Instagram.
+- i(p2): As pessoas não gostam de anúncios, e quando os veem os ignoram.
+- i(p3): Várias empresas têm procurado usuários famosos do Instagram para divulgarem seus produtos.
+- i(p4): As pessoas se sentem mais influenciadas a comprar determinado produto vendo que os influenciadores também usam.
+- i(p5): Agora é mais fácil comprar pelo Instagram já que é possível acessar o preço, o produto e compra-lo, direto de um post sem sair da aplicação
+
+
+
+[![](http://uploaddeimagens.com.br/images/001/457/705/original/Argumenta%C3%A7%C3%A3oDinheiro.png?1528512827)](http://uploaddeimagens.com.br/images/001/457/705/original/Argumenta%C3%A7%C3%A3oDinheiro.png?1528512827)
 
 ### 4.3. Argumentação Por quê Web?
 - i(p1): A versão mobile abrange as necessidades de todos usuários.
