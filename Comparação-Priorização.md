@@ -31,6 +31,7 @@ O documento presente tem a finalidade de apresentar e estabelecer uma visão amp
 
 ## 5. Resultados
 <p align="justify">Com a análise feita foi possível ver quais são os requisitos mais prioritários para a implementação com base nas técnicas de elicitação feitas. A tabela abaixo mostra quais são esses requisitos:<p />
+
 [![](https://uploaddeimagens.com.br/images/001/458/242/original/aa.jpg?1528572309)](https://uploaddeimagens.com.br/images/001/458/242/original/aa.jpg?1528572309)
 
 ## 6. Conclusões
