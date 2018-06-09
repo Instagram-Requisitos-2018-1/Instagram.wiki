@@ -25,7 +25,7 @@ Data|Autor(es)|Descrição|Versão
 1.2. [Escopo](#12-escopo)  
 2. [Objetivos](#2-objetivos)  
 3. [Metodologia](#3-metodologia)  
-4. [Inspeção Casos de uso](#4-inspeção-casos-de-uso)  
+4. [Inspeção Casos de uso](#4-inspeção-de-casos-de-uso)  
 5. [Resultados](#5-resultados)  
 6. [Conclusão](#6-conclusão)  
 
