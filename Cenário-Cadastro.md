@@ -2,6 +2,7 @@
 
 **Objetivo:** Descrever o processo realizado por um não [usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Léxicos#usuario) do [Instagram](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Léxicos#instagram), que quer se cadastrar no sistema.
 
+
 **Atore(s):** Não [usuário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Léxicos#usuario), [Instagram](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Léxicos#instagram).
 
 **Recurso(s):** Dispositivo que possibilite a utilização da aplicação mobile, conexão com a internet.
