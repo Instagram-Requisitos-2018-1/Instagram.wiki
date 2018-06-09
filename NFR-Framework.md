@@ -13,6 +13,7 @@ Data|Autor(es)|Descrição|Versão
 07/05/2018|Andrew Lucas|Escrita do escopo, resultados, conclusão e inserção das imagens dos modelos|0.9
 07/06/2018|Gabriela Moraes|Refatoração do NFR de Desempenho|1.0
 08/06/2018|Natália Rodrigues|Refatoração do NFR de Segurança|1.1
+09/06/2018|Maria Luiza|Adicionando NFR de satisfação do usuário|1.2
 
 ## Sumário
 
@@ -26,7 +27,8 @@ Data|Autor(es)|Descrição|Versão
 4.2. [Controle de usuário](#42-controle-de-usuário)  
 4.3. [Segurança](#43-segurança)    
 4.4. [Usabilidade](#44-usabilidade)  
-4.5. [Desempenho](#45-desempenho)  
+4.5. [Desempenho](#45-desempenho)
+4.6. [Satisfação do Usuário](#46-satisfação-do-usuário)  
 5. [Resultados](#5-resultados)  
 6. [Conclusão](#6-conclusão)
 
@@ -71,6 +73,9 @@ Inicialmente, foi feita uma análise da documentação de [Central de Ajuda](htt
 
 #### Versão 2.0
 [![](https://uploaddeimagens.com.br/images/001/454/672/original/Desempenho.png?1528371481)](https://uploaddeimagens.com.br/images/001/454/672/original/Desempenho.png?1528371481)
+
+### 4.6. Satisfação do Usuário
+[![](https://uploaddeimagens.com.br/images/001/457/955/original/satisfacaoUsuario.jpeg?1528555681)](https://uploaddeimagens.com.br/images/001/457/955/original/satisfacaoUsuario.jpeg?1528555681)
 
 ## 5. Resultados
 <p align="justify">
