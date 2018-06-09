@@ -11,6 +11,7 @@
 |19/05/2018|Natália Rodrigues|Adicionando tópicos restantes na Introdução e Objetivos, Metodologia, Resultados e Conclusão|0.8|
 |20/05/2018|Maria Luiza|Adicionando tabela de requisitos elicitados em Resultados|0.9|
 |07/06/2018|Gabriela Moraes|Adicionando Moscow de Shopping|1.0|
+|08/06/2018|Lucas Penido|Adicionando mais priorizações no Moscow de Interação (ações relacionadas às publicações) e de Stories|1.1|
 
 # Sumário
 1. [Introdução](#1-introdução)  
@@ -103,6 +104,11 @@
 |11|Arquivar publicação||||x|
 |12|Curtir um comentário|||x||
 |13|Responder comentário||||x||
+|14|Bloquear comentários ofensivos|||x||
+|15|Manter pressionado o nome de um usuário para adicioná-lo ao comentário||||x|
+|16|Transformar postagem em rascunho||||x|
+|17|Gerenciar Filtros|||x||
+|18|Ações usando o Force Touch (iPhone 6 +)||||x|
 
 #### Direct
 |ID|Descrição|Must|Should|Could|Would|
@@ -136,6 +142,10 @@
 |8|Ocultar stories para usuários||||x||
 |9|Arquivar stories||||x||
 |10|Colocar como destaque||||x|
+|11|Acessar fotos e vídeos tiradas pelo celular nas últimas 24 horas|||x||
+|12|Mencionar pessoas|||x||
+|13|Enviar Stories para pessoas específicas|||x||
+|14|Silenciar Stories||||x|
 
 #### Live
 |ID|Descrição|Must|Should|Could|Would|
@@ -304,6 +314,8 @@ Ativar/Desativar notificação de publicação|Funcional|Moscow Interação
 Traduzir publicação|Funcional|Moscow Interação
 Arquivar publicação|Funcional|Moscow Interação
 Responder comentário|Funcional|Moscow Interação
+Transformar publicação em rascunho|Funcional|Moscow Interação|
+Bloquear comentários ofensivos|Funcional|Moscow Interação|
 Ver se a mensagem foi visualizada|Funcional|Moscow Direct
 Ver se a pessoa está digitando|Funcional|Moscow Direct
 Silenciar notificações|Funcional|Moscow Direct
@@ -322,6 +334,10 @@ Ocultar stories para usuários|Funcional|Moscow Stories
 Arquivar stories|Funcional|Moscow Stories
 Colocar stories como destaque|Funcional|Moscow Stories
 Fixar stories no perfil|Funcional|Moscow Stories
+Listar fotos e vídeos salvos na galeria do celular que foram tiradas nas últimas 24 horas|Funcional|Moscow Stories|
+Mencionar outros usuários nos stories|Funcional|Moscow Stories|
+Enviar Stories por Direct|Funcional|Moscow Stories|
+Silenciar Stories|Funcional|Moscow Stories|
 Permitir visualização da live dentro de 24 horas|Funcional|Moscow Live
 Comentar lives|Funcional|Moscow Live
 Reagir lives (dar like)|Funcional|Moscow Live
@@ -380,5 +396,5 @@ Autenticação de dois fatores (código para confirmação de login)|Funcional|M
 Visualizar publicações que o usuário curtiu|Funcional|Moscow Conta
 Visualizar usuários bloqueados|Funcional|Moscow Conta
 
-## 6. Conclusões
+## 6. Conclusão
 <p align="justify">Com a priorização de requisitos feita com a técnica 'MoSCoW', pudemos, além de identificar funcionalidades até então não identificadas, classificar as mesmas de acordo com uma ordem de necessidade que elas apresentam para o sistema. Podemos, assim, definir quais funcionalidades devem ser antepostas nos estudos sobre a aplicação Instagram e direcionar os esforços do grupo para aquelas que foram consideradas com maior importância para o sistema.</p>
