@@ -1,4 +1,14 @@
 ## [UC02 - Visualizar Postagem](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Intera%C3%A7%C3%A3o-com-Publica%C3%A7%C3%A3o#uc02---visualizar-postagem)
+
+### UC02 - Visualizar Postagem
+|||
+|--|--|
+|**Descrição**|Este caso de uso permite ao usuário visualizar uma publicação.|
+|**Atores**|Usuário|
+|**Pré-condições**|O usuário deve estar logado na aplicação e ter acesso a internet|
+|**Pós-condições**|O usuário passa a visualizar uma postagem e pode interagir com ela.|
+|**Fluxo principal**|[FP01] Este fluxo se inicia quando o usuário deseja visualizar uma publicação:<br>1. O usuário abre o aplicativo<br>2. Postagens são carregadas e exibidas automaticamente no Feed.|
+
 ### Registro da Inspeção
 [![](http://uploaddeimagens.com.br/images/001/431/401/original/1_interacao.jpg?1527078280)](http://uploaddeimagens.com.br/images/001/431/401/original/1_interacao.jpg?1527078280)
 
@@ -13,6 +23,16 @@
 [![](http://uploaddeimagens.com.br/images/001/431/415/original/2_med_interacao.jpg?1527078890)](http://uploaddeimagens.com.br/images/001/431/415/original/2_med_interacao.jpg?1527078890)
 
 ## [UC07 - Compartilhar Publicação](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Intera%C3%A7%C3%A3o-com-Publica%C3%A7%C3%A3o#uc07---compartilhar-publica%C3%A7%C3%A3o)
+
+### UC07 - Compartilhar Publicação
+|||
+|--|--|
+|**Descrição**|Este caso de uso permite ao usuário compartilhar uma publicação|
+|**Atores**|Usuário|
+|**Pré-condições**|O usuário deve estar logado na aplicação, deve ter acesso a internet e deve estar visualizando uma postagem|
+|**Pós-condições**|A publicação será compartilhado pelo usuário|
+|**Fluxo principal**|[FP01] Este fluxo se inicia quando o usuário deseja compartilhar uma publicação:<br>1. O usuário clica no ícone de três pontinhos que fica em cima da publicação no lado direito.<br>2. O usuário escolhe onde deseja compartilhar a postagem clicando em “Compartilhar no Facebook” ou em “Compartilhar com o Messenger”.<br>3. Após isso o usuário faz as edições desejadas e confirma a publicação. Acionando o caso de uso UC06 - Compartilhar publicação.|
+
 ### Registro da Inspeção
 [![](http://uploaddeimagens.com.br/images/001/431/420/original/3_interacao.jpg?1527079040)](http://uploaddeimagens.com.br/images/001/431/420/original/3_interacao.jpg?1527079040)
 
