@@ -1,6 +1,6 @@
 ## [UC01 - Criar Grupo no Direct](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Direct#uc01---criar-grupo-no-direct)
 
-## UC01 - Criar grupo no Direct
+### UC01 - Criar grupo no Direct
 |||
 |--|--|
 |**Descrição**|Esta funcionalidade é responsável por criar um grupo no direct da aplicação Instagram|
