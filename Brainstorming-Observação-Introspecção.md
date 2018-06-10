@@ -8,7 +8,7 @@ Data|Autor(es)|Descrição|Versão
 |31/03/2018|Maria Luiza e Natalia|Adicionando funcionalidades|0.3|
 |11/05/2018|Kamilla Costa|Adicionando funcionalidades|0.4|
 |09/06/2018|Natália Rodrigues|Refatoração da Introdução, Objetivos e Metodologia|0.5|
-|09/06/2018|Lucas Penido|Adicionando funcionalidades|0.6|
+|09/06/2018|Lucas Penido|Adicionando requisitos elicitados|0.6|
 
 # Sumário
 1. [Introdução](#1-introdução)<br />
@@ -287,7 +287,7 @@ ID|Requisito|Tipo
 
 
 ## 5. Resultados
-<p align="justify">
+<p align="justify">Como resultados da realização da observação, introspecção e brainstorming para elicitar requisitos, obtivemos, além de experiência e maior familiaridade com o sistema estudado, um grande volume de <a href="#4-requisitos">requisitos</a> que não tinham sido identificados com a utilização das técnicas de elicitação documentadas anteriormente.</p>
 
 ## 6. Conclusão
-<p align="justify">
+<p align="justify">O entendimento e levantamento de requisitos são processos bastante complexos, que podem acontecer durante todo o desenvolvimento de um sistema. Requisitos estão sempre surgindo, ou seja, a elicitação é uma etapa necessária, que acontece várias vezes no desenvolvimento de software. No caso, não foi diferente. A realização da elicitação de requisitos por meio da observação, instrospecção e brainstorming foi de extrema importância para o complemento da <i>baseline</i> de requisitos que vinha sendo construída, elas se fizeram necessárias no que diz respeito a maior facilidade de elicitação, muito pelo fato de que o sistema estudado já existe, e retornaram resultados satisfatório quantos aos objetivos pretendidos com sua realização.</p>
