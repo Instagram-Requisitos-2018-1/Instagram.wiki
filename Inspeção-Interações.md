@@ -15,13 +15,25 @@
 ### Medição da Inspeção
 [![](http://uploaddeimagens.com.br/images/001/431/405/original/1_med_interacao.jpg?1527078453)](http://uploaddeimagens.com.br/images/001/431/405/original/1_med_interacao.jpg?1527078453)
 
+## UC02 - Visualizar Postagem - Atualizado
+|||
+|--|--|
+|**Descrição**|Este caso de uso permite ao usuário visualizar uma publicação.|
+|**Tipo de Requisito**|Não Funcional|
+|**Atores**|Usuário|
+|**Pré-condições**|O usuário estar logado na aplicação e ter acesso a internet|
+|**Pós-condições**|O usuário vizualiza uma postagem e pode interagir com ela.|
+|**Fluxo principal**|[FP01] Este fluxo se inicia quando o usuário deseja visualizar uma publicação:<br>1. O usuário abre o aplicativo<br>2.Postagens são exibidas no Feed por meio do sistema.|
+|**Fluxo Alternativo**|**[FA01] - Usuário vizualiza postagem por meio de uma notificação.<br>[FA02] - Usuário vizualiza postagem por meio do Explorar.<br> [FE01] - Caso usuário não esteja conectado a internet não será possivel que o sistema exiba as novas postagens uma vez que não poderá ser atualizado.|
+----------------------------------------------------------------------------------------------------------------
+
 ## [UC09 - Salvar publicação](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Intera%C3%A7%C3%A3o-com-Publica%C3%A7%C3%A3o#uc09---salvar-publica%C3%A7%C3%A3o)
 ### Registro da Inspeção
 [![](http://uploaddeimagens.com.br/images/001/431/412/original/2_interacao.jpg?1527078633)](http://uploaddeimagens.com.br/images/001/431/412/original/2_interacao.jpg?1527078633)
 
 ### Medição da Inspeção
 [![](http://uploaddeimagens.com.br/images/001/431/415/original/2_med_interacao.jpg?1527078890)](http://uploaddeimagens.com.br/images/001/431/415/original/2_med_interacao.jpg?1527078890)
-
+----------------------------------------------------------------------------------------------------------------
 ## [UC07 - Compartilhar Publicação](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Intera%C3%A7%C3%A3o-com-Publica%C3%A7%C3%A3o#uc07---compartilhar-publica%C3%A7%C3%A3o)
 
 ### UC07 - Compartilhar Publicação
