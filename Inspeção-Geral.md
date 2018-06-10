@@ -21,12 +21,6 @@ Data|Autor(es)|Descrição|Versão
 |**Fluxo Alternativo**|**[FA01] Usuário associa-se com sua conta do Facebook[FE01]**<br>No passo 1 do fluxo principal o usuário tem a opção de associar sua conta com a conta do seu Facebook e retorna ao fluxo principal no passo 3.|
 |**Fluxo de exceção**|**[FE01] Verificação de conexão à internet**<br>No passo 5 do fluxo principal e no 1 do fluxo alternativo, a aplicação verifica se o usuário está conectado a internet, se não, o sistema não permitirá o cadastro na aplicação|
 
-### Registro de Inspeção Atualizado
-[![](https://uploaddeimagens.com.br/images/001/456/732/original/uc01realizarcadastro.png?1528474483)](https://uploaddeimagens.com.br/images/001/456/732/original/uc01realizarcadastro.png?1528474483)
-
-### Medição da Inspeção Atualizado
-[![](https://uploaddeimagens.com.br/images/001/456/735/original/medicaoRealizarCadastro.png?1528474878)](https://uploaddeimagens.com.br/images/001/456/735/original/medicaoRealizarCadastro.png?1528474878)
-
 ### UC01 - Realizar cadastro - Atualizado
 |||
 |--|--|
@@ -58,11 +52,7 @@ Data|Autor(es)|Descrição|Versão
 |**Fluxo Alternativo**|**[FA01] Usuário pode entrar com sua conta do Facebook [FE01]**<br>No passo 1 do fluxo principal o usuário tem a opção de entrar com a conta do seu Facebook.|
 |**Fluxo de exceção**|**[FE01] Verificação de conexão à internet**<br>No passo 5 do fluxo principal e no 1 do fluxo alternativo, a aplicação verificará se o usuário está conectado a internet, se não, o sistema não permitirá o login|
 
-### Registro da Inspeção
-[![](https://uploaddeimagens.com.br/images/001/456/800/original/Captura_de_tela_de_2018-06-08_13-59-52.png?1528477248)](https://uploaddeimagens.com.br/images/001/456/800/original/Captura_de_tela_de_2018-06-08_13-59-52.png?1528477248)
 
-### Registro da Inspeção Atualizado
-[![](https://uploaddeimagens.com.br/images/001/456/779/original/medicaoRealizarLogin.png?1528476487)](https://uploaddeimagens.com.br/images/001/456/779/original/medicaoRealizarLogin.png?1528476487)
 ## UC02 - Realizar login - Atualizado
 |||
 |--|--|
@@ -92,12 +82,6 @@ Data|Autor(es)|Descrição|Versão
 |**Pós-condições**|Usuário terá seus dados atualizados|
 |**Fluxo principal**| **[FP01]Este fluxo se inicia quando o usuário deseja editar seu perfil:**<br>1. Usuário clica em “Editar Perfil”<br>2. Usuário é redirecionado para página de informações do seu perfil<br>3. Usuário pode alterar foto do seu perfil<br>4. Usuário pode alterar seu nome<br>5. Usuário pode alterar nome de usuário<br>6. Usuário pode adicionar/alterar site e biografia<br>7. Usuário pode alterar endereço de e-mail<br>8. Usuário pode adicionar/alterar número de telefone<br>9. Usuário pode alterar gênero e escolher entre “Feminino”, “Masculino” e “Não especificado”<br>10. Usuário deve clicar “Enviar”**[FE01]**|
 |**Fluxo de exceção**|**[FE01] Verificação de conexão à internet**<br>No passo 10 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se não, o sistema não permitirá a edição do perfil do usuário|
-
-### Registro de Inspeção Atualizado
-[![](https://uploaddeimagens.com.br/images/001/456/815/original/Captura_de_tela_de_2018-06-08_14-09-24.png?1528477774)](https://uploaddeimagens.com.br/images/001/456/815/original/Captura_de_tela_de_2018-06-08_14-09-24.png?1528477774)
-
-### Medição da Inspeção Atualizado
-[![](https://uploaddeimagens.com.br/images/001/456/825/original/Captura_de_tela_de_2018-06-08_14-12-10.png?1528477941)](https://uploaddeimagens.com.br/images/001/456/825/original/Captura_de_tela_de_2018-06-08_14-12-10.png?1528477941)
 
 ## UC03 - Editar perfil - Atualizado
 |||
