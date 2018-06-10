@@ -150,5 +150,6 @@ Usuário terá seus dados atualizados -> Usuário tem seus dados de perfil atual
 Usuário deve clicar “Enviar”[FE01] -> Usuário clica em 'Envar'. <br>
 - Implementação de um passo de finalização no caso de uso:<br> 
 11 - Usuário edita seus dados de perfil.
-- Implementado indicação de requisito não funcional na tabela: **Tipo de Requisito**: Não Funcional.
+- Implementado indicação de requisito não funcional na tabela: <br>
+**Tipo de Requisito**: Não Funcional.
 
