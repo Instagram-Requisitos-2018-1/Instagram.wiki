@@ -28,6 +28,16 @@
 ----------------------------------------------------------------------------------------------------------------
 
 ## [UC09 - Salvar publicação](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Intera%C3%A7%C3%A3o-com-Publica%C3%A7%C3%A3o#uc09---salvar-publica%C3%A7%C3%A3o)
+
+### UC09 - Salvar publicação
+|||
+|--|--|
+|**Descrição**|Este caso de uso permite ao usuário salvar uma publicação..|
+|**Atores**|Usuário|
+|**Pré-condições**|O usuário deve estar logado na aplicação e deve estar conectado à internet.|
+|**Pós-condições**|A publicação fica salva no perfil do usuário.|
+|**Fluxo principal**|[FP01] Este fluxo se inicia quando o usuário deseja salvar uma publicação:<br>1. O usuário clica no ícone de bandeira situado no lado direito da postagem. O caso de uso UC08 - Salvar publicação é acionado.<br>2. A publicação é salva na aba “Salvo” no perfil do usuário.<br>|
+
 ### Registro da Inspeção
 [![](http://uploaddeimagens.com.br/images/001/431/412/original/2_interacao.jpg?1527078633)](http://uploaddeimagens.com.br/images/001/431/412/original/2_interacao.jpg?1527078633)
 
