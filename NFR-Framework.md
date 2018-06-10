@@ -14,6 +14,7 @@ Data|Autor(es)|Descrição|Versão
 07/06/2018|Gabriela Moraes|Refatoração do NFR de Desempenho|1.0
 08/06/2018|Natália Rodrigues|Refatoração do NFR de Segurança|1.1
 09/06/2018|Maria Luiza|Adicionando NFR de satisfação do usuário e refatorando NFR de usabilidade|1.2
+09/06/2018|Lucas Penido|Adicionando NFR de organização do Feed|1.3
 
 ## Sumário
 
@@ -28,7 +29,8 @@ Data|Autor(es)|Descrição|Versão
 4.3. [Segurança](#43-segurança)    
 4.4. [Usabilidade](#44-usabilidade)  
 4.5. [Desempenho](#45-desempenho)<br/>
-4.6. [Satisfação do Usuário](#46-satisfação-do-usuário)  
+4.6. [Satisfação do Usuário](#46-satisfação-do-usuário)
+4.7. [Organização do Feed](#47-organização-do-feed)  
 5. [Resultados](#5-resultados)  
 6. [Conclusão](#6-conclusão)
 
@@ -80,6 +82,9 @@ Inicialmente, foi feita uma análise da documentação de [Central de Ajuda](htt
 
 ### 4.6. Satisfação do Usuário
 [![](https://uploaddeimagens.com.br/images/001/457/955/original/satisfacaoUsuario.jpeg?1528555681)](https://uploaddeimagens.com.br/images/001/457/955/original/satisfacaoUsuario.jpeg?1528555681)
+
+### 4.7. Organização do Feed
+[![](https://uploaddeimagens.com.br/images/001/458/529/original/Feed.png?1528595785)](https://uploaddeimagens.com.br/images/001/458/529/original/Feed.png?1528595785)
 
 ## 5. Resultados
 <p align="justify">
