@@ -7,7 +7,8 @@ Data|Autor(es)|Descrição|Versão
 |31/03/2018|Gabriela Moraes|Adicionando funcionalidades|0.2|
 |31/03/2018|Maria Luiza e Natalia|Adicionando funcionalidades|0.3|
 |11/05/2018|Kamilla Costa|Adicionando funcionalidades|0.4|
-|09/06/2018|Natália Rodrigues|Refatoração da Introdução, Objetivos e Metodologia|0.5
+|09/06/2018|Natália Rodrigues|Refatoração da Introdução, Objetivos e Metodologia|0.5|
+|09/06/2018|Lucas Penido|Adicionando funcionalidades|0.6|
 
 # Sumário
 1. [Introdução](#1-introdução)<br />
@@ -76,81 +77,87 @@ ID|Requisito|Tipo
 029|Traduzir publicação|Funcional
 030|Arquivar publicação|Funcional
 031|Responder comentário|Funcional
-032|Ver se a mensagem foi visualizada|Funcional
-033|Ver se a pessoa está digitando|Funcional
-034|Silenciar notificações|Funcional
-035|Visualizar os participantes da conversa|Funcional
-036|Reportar  Mensagem|Funcional
-037|Ver sugestões de pessoas para conversar|Funcional
-038|Procurar usuário para enviar mensagem|Funcional
-039|Selecionar usuário para iniciar chat|Funcional
-040|Receber mensagem de marcação nos stories|Funcional
-041|Permitir visualização do stories dentro de 24 horas|Funcional
-042|Comentar stories|Funcional
-043|Escolher stories favoritos|Funcional
-044|Ver pessoas que visualizaram o stories|Funcional
-045|Selecionar usuários que podem responder|Funcional
-046|Ocultar stories para usuários|Funcional
-047|Arquivar stories|Funcional
-048|Colocar stories como destaque|Funcional
-049|Fixar stories no perfil|Funcional
-050|Permitir visualização da live dentro de 24 horas|Funcional
-051|Comentar lives|Funcional
-052|Reagir lives (dar like)|Funcional
-053|Notificar seguidores da live|Funcional
-054|Fazer transmissão compartilhada com mais usuários|Funcional
-055|Mostrar quem está assistindo a live|Funcional
-056|Mostrar total de pessoas que estão assistindo|Funcional
-057|Pesquisar usuário|Funcional
-058|Pesquisar hashtag|Funcional
-059|Pesquisar lugar|Funcional
-060|Visualizar publicações sugeridas|Funcional
-061|Visualizar stories sugeridos|Funcional
-062|Visualizar atividade dos seguidores|Funcional
-063|Visualizar própria atividade|Funcional
-064|Receber notificações|Funcional
-065|Alterar Foto|Funcional
-066|Alterar Nome|Funcional
-067|Adicionar/Alterar Site|Funcional
-068|Experimentar Ferramentas de negócio (Perfil Comercial)|Funcional
-069|Editar Email|Funcional
-070|Editar número de telefone|Funcional
-071|Editar Gênero|Funcional
-072|Convidar amigos do Facebook|Funcional
-073|Convidar amigos de outras redes sociais por meio de link|Funcional
-074|Seguir pessoas por meio do Facebook|Funcional
-075|Seguir pessoas por meio da agenda de contatos|Funcional
-076|Limpar Histórico de pesquisa|Funcional
-077|Adicionar conta|Funcional
-078|Sair da conta do usuário|Funcional
-079|Sair de todas as contas|Funcional
-080|Modo de Permissão para adicionar fotos ao perfil do usuário que foi marcado|Funcional
-081|Modo de Permissão para recebimento de mensagens por Direct|Funcional
-082|Modo de Salvar publicações|Funcional
-083|Modo de compartilhar stories com seguidores e Facebook|Funcional
-084|Alterar Senha|Funcional
-085|Autenticação de dois fatores (código para confirmação de login)|Funcional
-086|Visualizar publicações que o usuário curtiu|Funcional
-087|Visualizar usuários bloqueados|Funcional
-088|Exibir anúncios|Funcional
-089|Opção blogue|Funcional
-090|Política de Privacidade|Não Funcional
-091|Termos|Não Funcional
-092|Bibliotecas de código aberto|Funcional
-093|Gerenciar Contas Vinculadas|Funcional
-094|Gerenciar Contatos|Funcional
-095|Alterar idioma|Não Funcional
-096|Receber Notificações push|Funcional
-097|Receber Notificação por email e sms|Funcional
-098|Gerenciar Uso de dados de celular|Funcional
-099|Visualizar Atualização de aplicativos|Funcional
-100|Salvar fotos originais|Funcional
-101|Salvar fotos publicadas|Funcional
-102|Salvar vídeos após publicar|Funcional
-103|Mostrar status da atividade|Funcional
-104|Visualizar todos os Comentários|Funcional
-105|Central de Ajuda|Não Funcional
-106|Relatar um problema|Funcional
+032|Transformar publicação em rascunho|Funcional
+033|Bloquear comentários ofensivos|Funcional
+034|Ver se a mensagem foi visualizada|Funcional
+035|Ver se a pessoa está digitando|Funcional
+036|Silenciar notificações|Funcional
+037|Visualizar os participantes da conversa|Funcional
+038|Reportar  Mensagem|Funcional
+039|Ver sugestões de pessoas para conversar|Funcional
+040|Procurar usuário para enviar mensagem|Funcional
+041|Selecionar usuário para iniciar chat|Funcional
+042|Receber mensagem de marcação nos stories|Funcional
+043|Permitir visualização do stories dentro de 24 horas|Funcional
+044|Comentar stories|Funcional
+045|Escolher stories favoritos|Funcional
+046|Ver pessoas que visualizaram o stories|Funcional
+047|Selecionar usuários que podem responder|Funcional
+048|Ocultar stories para usuários|Funcional
+049|Arquivar stories|Funcional
+050|Colocar stories como destaque|Funcional
+051|Fixar stories no perfil|Funcional
+052|Listar fotos e vídeos salvos na galeria do celular que foram tiradas nas últimas 24 horas|Funcional
+053|Mencionar outros usuários nos stories|Funcional
+054|Enviar Stories por Direct|Funcional
+055|Silenciar Stories|Funcional
+056|Permitir visualização da live dentro de 24 horas|Funcional
+057|Comentar lives|Funcional
+058|Reagir lives (dar like)|Funcional
+059|Notificar seguidores da live|Funcional
+060|Fazer transmissão compartilhada com mais usuários|Funcional
+061|Mostrar quem está assistindo a live|Funcional
+062|Mostrar total de pessoas que estão assistindo|Funcional
+063|Pesquisar usuário|Funcional
+064|Pesquisar hashtag|Funcional
+065|Pesquisar lugar|Funcional
+066|Visualizar publicações sugeridas|Funcional
+067|Visualizar stories sugeridos|Funcional
+068|Visualizar atividade dos seguidores|Funcional
+069|Visualizar própria atividade|Funcional
+070|Receber notificações|Funcional
+071|Alterar Foto|Funcional
+072|Alterar Nome|Funcional
+073|Adicionar/Alterar Site|Funcional
+074|Experimentar Ferramentas de negócio (Perfil Comercial)|Funcional
+075|Editar Email|Funcional
+076|Editar número de telefone|Funcional
+077|Editar Gênero|Funcional
+078|Convidar amigos do Facebook|Funcional
+079|Convidar amigos de outras redes sociais por meio de link|Funcional
+080|Seguir pessoas por meio do Facebook|Funcional
+081|Seguir pessoas por meio da agenda de contatos|Funcional
+082|Limpar Histórico de pesquisa|Funcional
+083|Adicionar conta|Funcional
+084|Sair da conta do usuário|Funcional
+085|Sair de todas as contas|Funcional
+086|Modo de Permissão para adicionar fotos ao perfil do usuário que foi marcado|Funcional
+087|Modo de Permissão para recebimento de mensagens por Direct|Funcional
+088|Modo de Salvar publicações|Funcional
+089|Modo de compartilhar stories com seguidores e Facebook|Funcional
+090|Alterar Senha|Funcional
+091|Autenticação de dois fatores (código para confirmação de login)|Funcional
+092|Visualizar publicações que o usuário curtiu|Funcional
+093|Visualizar usuários bloqueados|Funcional
+094|Exibir anúncios|Funcional
+095|Opção blogue|Funcional
+096|Política de Privacidade|Não Funcional
+097|Termos|Não Funcional
+098|Bibliotecas de código aberto|Funcional
+099|Gerenciar Contas Vinculadas|Funcional
+100|Gerenciar Contatos|Funcional
+101|Alterar idioma|Não Funcional
+102|Receber Notificações push|Funcional
+103|Receber Notificação por email e sms|Funcional
+104|Gerenciar Uso de dados de celular|Funcional
+105|Visualizar Atualização de aplicativos|Funcional
+106|Salvar fotos originais|Funcional
+107|Salvar fotos publicadas|Funcional
+108|Salvar vídeos após publicar|Funcional
+109|Mostrar status da atividade|Funcional
+110|Visualizar todos os Comentários|Funcional
+111|Central de Ajuda|Não Funcional
+112|Relatar um problema|Funcional
 
 ### 4.2. [Cenários](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cen%C3%A1rios)
 
@@ -186,6 +193,9 @@ ID|Requisito|Tipo
 |28|Remover amigo da Live em conjunto|Funcional|
 |29|Solicitar participação na Live|Funcional|
 |30|Desativar notificação de início de uma Live|Funcional|
+|31|Excluir uma postagem|Funcional|
+|32|Compartilhar uma postagem com outras redes sociais|Funcional|
+|33|Gerenciar atividade do status do Direct
 
 ### 4.3. [Casos de Uso](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso)
 
@@ -273,6 +283,7 @@ ID|Requisito|Tipo
 |41|Carregamento mais rápido|Não Funcional|
 |42|Redução de uso da memória|Não Funcional|
 |43|Reduzir número de comentários exibidos em cada publicação no feed|Não Funcional|
+|44|Mostrar postagens que sejam mais relevantes para o usuário em primeiro lugar|Não Funcional|
 
 
 ## 5. Resultados
