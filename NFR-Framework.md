@@ -11,10 +11,13 @@ Data|Autor(es)|Descrição|Versão
 06/05/2018|Kamilla Costa|<p align="justify">NFR de Controle de Conteúdo</p>|0.7
 06/05/2018|Lucas Lermen|<p align="justify">NFR Geral</p>|0.8
 07/05/2018|Andrew Lucas|Escrita do escopo, resultados, conclusão e inserção das imagens dos modelos|0.9
-07/06/2018|Gabriela Moraes|Refatoração do NFR de Desempenho|1.0
-08/06/2018|Natália Rodrigues|Refatoração do NFR de Segurança|1.1
-09/06/2018|Maria Luiza|Adicionando NFR de satisfação do usuário e refatorando NFR de usabilidade|1.2
-09/06/2018|Lucas Penido|Adicionando NFR de organização do Feed|1.3
+07/05/2018|Andrew Lucas|Refatoração NFR Geral|1.0
+07/05/2018|Andrew Lucas|Refatoração do NFR Controle de Conteúdo|1.1
+07/06/2018|Gabriela Moraes|Refatoração do NFR de Desempenho|1.2
+08/06/2018|Natália Rodrigues|Refatoração do NFR de Segurança|1.3
+09/06/2018|Maria Luiza|Adicionando NFR de satisfação do usuário e refatorando NFR de usabilidade|1.4
+09/06/2018|Lucas Penido|Adicionando NFR de organização do Feed|1.5
+10/06/2018|Andrew Lucas|Adicionando NFR de Escalabilidade|1.6
 
 ## Sumário
 
@@ -29,8 +32,9 @@ Data|Autor(es)|Descrição|Versão
 4.3. [Segurança](#43-segurança)    
 4.4. [Usabilidade](#44-usabilidade)  
 4.5. [Desempenho](#45-desempenho)<br/>
-4.6. [Satisfação do Usuário](#46-satisfação-do-usuário)
+4.6. [Satisfação do Usuário](#46-satisfação-do-usuário)  
 4.7. [Organização do Feed](#47-organização-do-feed)  
+4.8. [Escalabilidade](#48-escalabilidade)  
 5. [Resultados](#5-resultados)  
 6. [Conclusão](#6-conclusão)
 
@@ -85,6 +89,9 @@ Inicialmente, foi feita uma análise da documentação de [Central de Ajuda](htt
 
 ### 4.7. Organização do Feed
 [![](https://uploaddeimagens.com.br/images/001/458/529/original/Feed.png?1528595785)](https://uploaddeimagens.com.br/images/001/458/529/original/Feed.png?1528595785)
+
+### 4.8. Escalabilidade
+[![](https://uploaddeimagens.com.br/images/001/459/057/original/Escalabilidade-Page-1.png?1528656381)](https://uploaddeimagens.com.br/images/001/459/057/original/Escalabilidade-Page-1.png?1528656381)
 
 ## 5. Resultados
 <p align="justify">
