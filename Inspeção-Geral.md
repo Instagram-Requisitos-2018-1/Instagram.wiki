@@ -3,13 +3,8 @@
 Data|Autor(es)|Descrição|Versão
 -|-|-|-
 08/06/2018|Kamilla Costa|<p align="justify">Refatorando e atualizando Casos de Uso baseado na inspeção já realizada|0.1
-
 ## [UC01 - Realizar cadastro](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral#uc01---realizar-cadastro)
-### Registro da Inspeção
-[![](https://github.com/Instagram-Requisitos-2018-1/Instagram/blob/master/images/inspecao/Registro%20de%20inspe%C3%A7%C3%A3o%20-%20Geral/Registro%20de%20inspe%C3%A7%C3%A3o%20-%20Geral-1.jpg)](https://raw.githubusercontent.com/Instagram-Requisitos-2018-1/Instagram/master/images/inspecao/Registro%20de%20inspe%C3%A7%C3%A3o%20-%20Geral/Registro%20de%20inspe%C3%A7%C3%A3o%20-%20Geral-1.jpg)
 
-### Medição da Inspeção
-[![](https://raw.githubusercontent.com/Instagram-Requisitos-2018-1/Instagram/master/images/inspecao/Medi%C3%A7%C3%A3o%20da%20Inspe%C3%A7%C3%A3o%20%20-%20Geral/Medi%C3%A7%C3%A3o%20da%20Inspe%C3%A7%C3%A3o%20%20-%20Geral-1.jpg)](https://raw.githubusercontent.com/Instagram-Requisitos-2018-1/Instagram/master/images/inspecao/Medi%C3%A7%C3%A3o%20da%20Inspe%C3%A7%C3%A3o%20%20-%20Geral/Medi%C3%A7%C3%A3o%20da%20Inspe%C3%A7%C3%A3o%20%20-%20Geral-1.jpg)
 ### UC01 - Realizar cadastro
 |||
 |--|--|
@@ -20,6 +15,12 @@ Data|Autor(es)|Descrição|Versão
 |**Fluxo principal**| **[FP01]** Este fluxo se inicia quando o usuário deseja realizar cadastro na aplicação:<br>Usuário insere seu e-mail ou telefone<br> Usuário insere seu nome completo<br>Usuário insere seu nome de usuário (username)<br>Usuário insere sua senha<br>Usuário clica “Cadastre-se”"**[FE01]**|
 |**Fluxo Alternativo**|**[FA01] Usuário associa-se com sua conta do Facebook[FE01]**<br>No passo 1 do fluxo principal o usuário tem a opção de associar sua conta com a conta do seu Facebook e retorna ao fluxo principal no passo 3.|
 |**Fluxo de exceção**|**[FE01] Verificação de conexão à internet**<br>No passo 5 do fluxo principal e no 1 do fluxo alternativo, a aplicação verifica se o usuário está conectado a internet, se não, o sistema não permitirá o cadastro na aplicação|
+
+### Registro da Inspeção
+[![](https://github.com/Instagram-Requisitos-2018-1/Instagram/blob/master/images/inspecao/Registro%20de%20inspe%C3%A7%C3%A3o%20-%20Geral/Registro%20de%20inspe%C3%A7%C3%A3o%20-%20Geral-1.jpg)](https://raw.githubusercontent.com/Instagram-Requisitos-2018-1/Instagram/master/images/inspecao/Registro%20de%20inspe%C3%A7%C3%A3o%20-%20Geral/Registro%20de%20inspe%C3%A7%C3%A3o%20-%20Geral-1.jpg)
+
+### Medição da Inspeção
+[![](https://raw.githubusercontent.com/Instagram-Requisitos-2018-1/Instagram/master/images/inspecao/Medi%C3%A7%C3%A3o%20da%20Inspe%C3%A7%C3%A3o%20%20-%20Geral/Medi%C3%A7%C3%A3o%20da%20Inspe%C3%A7%C3%A3o%20%20-%20Geral-1.jpg)](https://raw.githubusercontent.com/Instagram-Requisitos-2018-1/Instagram/master/images/inspecao/Medi%C3%A7%C3%A3o%20da%20Inspe%C3%A7%C3%A3o%20%20-%20Geral/Medi%C3%A7%C3%A3o%20da%20Inspe%C3%A7%C3%A3o%20%20-%20Geral-1.jpg)
 
 ### UC01 - Realizar cadastro - Atualizado
 |||
@@ -35,11 +36,6 @@ Data|Autor(es)|Descrição|Versão
 
 ----------------------------------------------------------------------------------------------------------------
 ## [UC02 - Realizar Login](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral#uc02---realizar-login)
-### Registro da Inspeção
-[![](https://raw.githubusercontent.com/Instagram-Requisitos-2018-1/Instagram/master/images/inspecao/Registro%20de%20inspe%C3%A7%C3%A3o%20-%20Geral/Registro%20de%20inspe%C3%A7%C3%A3o%20-%20Geral-2.jpg)](https://raw.githubusercontent.com/Instagram-Requisitos-2018-1/Instagram/master/images/inspecao/Registro%20de%20inspe%C3%A7%C3%A3o%20-%20Geral/Registro%20de%20inspe%C3%A7%C3%A3o%20-%20Geral-2.jpg)
-
-### Medição da Inspeção
-[![](https://raw.githubusercontent.com/Instagram-Requisitos-2018-1/Instagram/master/images/inspecao/Medi%C3%A7%C3%A3o%20da%20Inspe%C3%A7%C3%A3o%20%20-%20Geral/Medi%C3%A7%C3%A3o%20da%20Inspe%C3%A7%C3%A3o%20%20-%20Geral-2.jpg)](https://raw.githubusercontent.com/Instagram-Requisitos-2018-1/Instagram/master/images/inspecao/Medi%C3%A7%C3%A3o%20da%20Inspe%C3%A7%C3%A3o%20%20-%20Geral/Medi%C3%A7%C3%A3o%20da%20Inspe%C3%A7%C3%A3o%20%20-%20Geral-2.jpg)
 
 ### UC02 - Realizar login
 |||
@@ -52,8 +48,13 @@ Data|Autor(es)|Descrição|Versão
 |**Fluxo Alternativo**|**[FA01] Usuário pode entrar com sua conta do Facebook [FE01]**<br>No passo 1 do fluxo principal o usuário tem a opção de entrar com a conta do seu Facebook.|
 |**Fluxo de exceção**|**[FE01] Verificação de conexão à internet**<br>No passo 5 do fluxo principal e no 1 do fluxo alternativo, a aplicação verificará se o usuário está conectado a internet, se não, o sistema não permitirá o login|
 
+### Registro da Inspeção
+[![](https://raw.githubusercontent.com/Instagram-Requisitos-2018-1/Instagram/master/images/inspecao/Registro%20de%20inspe%C3%A7%C3%A3o%20-%20Geral/Registro%20de%20inspe%C3%A7%C3%A3o%20-%20Geral-2.jpg)](https://raw.githubusercontent.com/Instagram-Requisitos-2018-1/Instagram/master/images/inspecao/Registro%20de%20inspe%C3%A7%C3%A3o%20-%20Geral/Registro%20de%20inspe%C3%A7%C3%A3o%20-%20Geral-2.jpg)
 
-## UC02 - Realizar login - Atualizado
+### Medição da Inspeção
+[![](https://raw.githubusercontent.com/Instagram-Requisitos-2018-1/Instagram/master/images/inspecao/Medi%C3%A7%C3%A3o%20da%20Inspe%C3%A7%C3%A3o%20%20-%20Geral/Medi%C3%A7%C3%A3o%20da%20Inspe%C3%A7%C3%A3o%20%20-%20Geral-2.jpg)](https://raw.githubusercontent.com/Instagram-Requisitos-2018-1/Instagram/master/images/inspecao/Medi%C3%A7%C3%A3o%20da%20Inspe%C3%A7%C3%A3o%20%20-%20Geral/Medi%C3%A7%C3%A3o%20da%20Inspe%C3%A7%C3%A3o%20%20-%20Geral-2.jpg)
+
+### UC02 - Realizar login - Atualizado
 |||
 |--|--|
 |**Descrição**|Esta funcionalidade é responsável por permitir que o usuário possa fazer login à aplicação|
@@ -67,13 +68,8 @@ Data|Autor(es)|Descrição|Versão
 
 ----------------------------------------------------------------------------------------------------------------
 ## [UC03 - Editar Perfil](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral#uc03---editar-perfil)
-### Registro da Inspeção
-[![](https://github.com/Instagram-Requisitos-2018-1/Instagram/blob/master/images/inspecao/Registro%20de%20inspe%C3%A7%C3%A3o%20-%20Geral/Registro%20de%20inspe%C3%A7%C3%A3o%20-%20Geral-3.jpg?raw=true)](https://github.com/Instagram-Requisitos-2018-1/Instagram/blob/master/images/inspecao/Registro%20de%20inspe%C3%A7%C3%A3o%20-%20Geral/Registro%20de%20inspe%C3%A7%C3%A3o%20-%20Geral-3.jpg?raw=true)
 
-### Medição da Inspeção
-[![](https://raw.githubusercontent.com/Instagram-Requisitos-2018-1/Instagram/master/images/inspecao/Medi%C3%A7%C3%A3o%20da%20Inspe%C3%A7%C3%A3o%20%20-%20Geral/Medi%C3%A7%C3%A3o%20da%20Inspe%C3%A7%C3%A3o%20%20-%20Geral-3.jpg)](https://raw.githubusercontent.com/Instagram-Requisitos-2018-1/Instagram/master/images/inspecao/Medi%C3%A7%C3%A3o%20da%20Inspe%C3%A7%C3%A3o%20%20-%20Geral/Medi%C3%A7%C3%A3o%20da%20Inspe%C3%A7%C3%A3o%20%20-%20Geral-3.jpg)
-
-## UC03 - Editar perfil
+### UC03 - Editar perfil
 |||
 |--|--|
 |**Descrição**|Esta funcionalidade é responsável por editar o perfil do usuário na aplicação.|
@@ -83,7 +79,13 @@ Data|Autor(es)|Descrição|Versão
 |**Fluxo principal**| **[FP01]Este fluxo se inicia quando o usuário deseja editar seu perfil:**<br>1. Usuário clica em “Editar Perfil”<br>2. Usuário é redirecionado para página de informações do seu perfil<br>3. Usuário pode alterar foto do seu perfil<br>4. Usuário pode alterar seu nome<br>5. Usuário pode alterar nome de usuário<br>6. Usuário pode adicionar/alterar site e biografia<br>7. Usuário pode alterar endereço de e-mail<br>8. Usuário pode adicionar/alterar número de telefone<br>9. Usuário pode alterar gênero e escolher entre “Feminino”, “Masculino” e “Não especificado”<br>10. Usuário deve clicar “Enviar”**[FE01]**|
 |**Fluxo de exceção**|**[FE01] Verificação de conexão à internet**<br>No passo 10 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se não, o sistema não permitirá a edição do perfil do usuário|
 
-## UC03 - Editar perfil - Atualizado
+### Registro da Inspeção
+[![](https://github.com/Instagram-Requisitos-2018-1/Instagram/blob/master/images/inspecao/Registro%20de%20inspe%C3%A7%C3%A3o%20-%20Geral/Registro%20de%20inspe%C3%A7%C3%A3o%20-%20Geral-3.jpg?raw=true)](https://github.com/Instagram-Requisitos-2018-1/Instagram/blob/master/images/inspecao/Registro%20de%20inspe%C3%A7%C3%A3o%20-%20Geral/Registro%20de%20inspe%C3%A7%C3%A3o%20-%20Geral-3.jpg?raw=true)
+
+### Medição da Inspeção
+[![](https://raw.githubusercontent.com/Instagram-Requisitos-2018-1/Instagram/master/images/inspecao/Medi%C3%A7%C3%A3o%20da%20Inspe%C3%A7%C3%A3o%20%20-%20Geral/Medi%C3%A7%C3%A3o%20da%20Inspe%C3%A7%C3%A3o%20%20-%20Geral-3.jpg)](https://raw.githubusercontent.com/Instagram-Requisitos-2018-1/Instagram/master/images/inspecao/Medi%C3%A7%C3%A3o%20da%20Inspe%C3%A7%C3%A3o%20%20-%20Geral/Medi%C3%A7%C3%A3o%20da%20Inspe%C3%A7%C3%A3o%20%20-%20Geral-3.jpg)
+
+### UC03 - Editar perfil - Atualizado
 |||
 |--|--|
 |**Descrição**|Esta funcionalidade é responsável por permitir que o usuário possa editar seu perfil na aplicação.|
