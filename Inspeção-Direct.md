@@ -66,3 +66,15 @@
 
 ### Medição da Inspeção
 [![](https://uploaddeimagens.com.br/images/001/431/592/original/uc06MedicaoDirect.png?1527084098)](https://uploaddeimagens.com.br/images/001/431/592/original/uc06MedicaoDirect.png?1527084098)
+
+### UC06 -  Enviar foto
+|||
+|--|--|
+|**Descrição**|Esta funcionalidade é responsável por enviar foto a outro usuário por meio do direct na aplicação Instagram|
+|**Tipo de Requisito**|Não Funcional|
+|**Atores**|Usuário|
+|**Pré-condições**|Usuário deve estar logado na aplicação <br> Usuário deve estar conectado à internet|
+|**Pós-condições**|Usuário consegue enviar uma foto a outro usuário|
+|**Fluxo principal**|**[FP01] Este fluxo se inicia quando o usuário deseja enviar uma foto a outro usuário  pelo direct:**<br>1. O Usuário clica/pesquisar pelo usuário que deseja enviar a foto na página do direct<br>2.O sistema exibe a página a aba de conversa entre os usuários.<br>3.O Usuário clica no ícone de foto<br>4.O Usuário tira a foto e envia diretamente ao usuário selecionado **[FE01]**<br>5.O sistema envia ao usuário selecionado a foto capturada.|
+|**Fluxo Alternativo**|**[FA01] Este fluxo se inicia usuário deseja enviar uma foto a outro usuário  pelo direct:**<br>1. Usuário entra na aba de direct<br>2. Usuário clica no ícone de enviar foto ao lado do nome do usuário que deseja encaminhar foto<br>O próximo passo retorna ao passo 3 do fluxo principal|
+|**Fluxo de exceção**|**[FE01] Verificação de conexão à internet:**<br>No passo 3 do fluxo principal, a aplicação verifica se o usuário está conectado a internet, caso não esteja a foto não será enviada.|
