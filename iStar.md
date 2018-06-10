@@ -17,6 +17,7 @@ Data|Autor(es)|Descrição|Versão
 07/06/2018|Gabriela Moraes|Refatorando iStar Direct|1.3
 09/06/2018|Maria Luiza|Refatorando iStar Interação (SD e SR de outro usuário)|1.4
 09/06/2018|Kamilla Costa Souza|Refatorando iStar Live|1.5
+10/06/2018| Maria Luiza| Refatorando o iStar Live|1.6
 
 # Sumário
 1. [Introdução](#1-introdução)  
