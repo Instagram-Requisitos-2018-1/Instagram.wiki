@@ -17,6 +17,9 @@
 ## Versão 2.0
 [![](https://uploaddeimagens.com.br/images/001/455/048/original/InstagramSR.png?1528388260)](https://uploaddeimagens.com.br/images/001/455/048/original/InstagramSR.png?1528388260) 
 
+## Versão 3.0
+[![](https://uploaddeimagens.com.br/images/001/459/047/original/InstagramSR.png?1528655857)](https://uploaddeimagens.com.br/images/001/459/047/original/InstagramSR.png?1528655857) 
+
 ## SR Outro Usuário
 
 ## Versão 1.0
@@ -24,3 +27,6 @@
 
 ## Versão 2.0
 [![](https://uploaddeimagens.com.br/images/001/455/027/original/outroUsuarioSR.png?1528387366)](https://uploaddeimagens.com.br/images/001/455/027/original/outroUsuarioSR.png?1528387366) 
+
+## Versão 3.0
+[![](https://uploaddeimagens.com.br/images/001/459/051/original/outroUsuarioSR.png?1528656016)](https://uploaddeimagens.com.br/images/001/459/051/original/outroUsuarioSR.png?1528656016) 
