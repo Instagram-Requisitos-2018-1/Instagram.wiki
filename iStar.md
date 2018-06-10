@@ -10,12 +10,13 @@ Data|Autor(es)|Descrição|Versão
 15/05/2018|Gabriela Moraes|iStar Direct|0.6
 16/05/2018|Kamilla Costa|iStar Live|0.7
 16/05/2018|Lucas Lermen|iStar Interação|0.8
-16/05/2018|Natália Rodrigues|Adição da Metodologia|0.9
-16/05/2018|Maria Luiza|Adicionando resultados e conclusão|1.0
-22/05/2018|Lucas Lermen|Editando SR de Instagram do iStar de interação|1.1
-07/06/2018|Gabriela Moraes|Refatorando iStar Direct|1.2
-09/06/2018|Maria Luiza|Refatorando iStar Interação (SD e SR de outro usuário)|1.3
-09/06/2018|Kamilla Costa Souza|Refatorando iStar Live|1.4
+16/05/2018|Andrew Lucas| iStar Stories|0.9
+16/05/2018|Natália Rodrigues|Adição da Metodologia|1.0
+16/05/2018|Maria Luiza|Adicionando resultados e conclusão|1.1
+22/05/2018|Lucas Lermen|Editando SR de Instagram do iStar de interação|1.2
+07/06/2018|Gabriela Moraes|Refatorando iStar Direct|1.3
+09/06/2018|Maria Luiza|Refatorando iStar Interação (SD e SR de outro usuário)|1.4
+09/06/2018|Kamilla Costa Souza|Refatorando iStar Live|1.5
 
 # Sumário
 1. [Introdução](#1-introdução)  
