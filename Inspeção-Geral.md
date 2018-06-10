@@ -38,7 +38,7 @@ Data|Autor(es)|Descrição|Versão
 Ao aplicar o método gerencial de reunião(Inspeção) ou seja uma estratégia de verificação,foi possível realizar a avaliação para descobrir defeitos existentes antes do sistema ser testado, definindo assim quais pontos estavam inconsistentes e como foram solucionados.  
 
 **Soluções implementadas:** <br>
-- Alteração na descrição do caso de uso no qual é especificado que o responsável por realizar o cadastro na aplicação é a funcionalidade e não o sistema. <br>
+- Alteração na descrição do caso de uso no qual é especificado que o responsável por realizar o cadastro na aplicação é a funcionalidade e não o usuário. <br>
 Esta funcionalidade é responsável por realizar cadastro -> Esta funcionalidade é responsável por permitir que o usuário realize cadastro na aplicação.
 - Alteração da utilização de voz passiva para voz ativa na frase: <br>
 Usuário deve estar conectado à internet -> Usuário estar conectado à internet.
@@ -49,7 +49,8 @@ Usuário deve estar conectado à internet -> Usuário estar conectado à interne
 - Alteração de passo no fluxo Alternativo de como o usuário pode se cadastrar por meio da vinculação com o Faceook:<br>
 [FA01] Usuário associa-se com sua conta do Facebook por meio do botão 'Conectar-se com o Facebook'[FE01] 
 - Implementação de numeração nos passos existentes nos fluxo principal.
-- Implementado indicação de requisito não funcional na tabela: **Tipo de Requisito**: Não Funcional.
+- Implementado indicação de requisito não funcional na tabela: <br>
+**Tipo de Requisito**: Não Funcional.
 ----------------------------------------------------------------------------------------------------------------
 ## [UC02 - Realizar Login](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral#uc02---realizar-login)
 
@@ -86,7 +87,7 @@ Usuário deve estar conectado à internet -> Usuário estar conectado à interne
 Ao aplicar o método gerencial de reunião(Inspeção) ou seja uma estratégia de verificação,foi possível realizar a avaliação para descobrir defeitos existentes antes do sistema ser testado, definindo assim quais pontos estavam inconsistentes e como foram solucionados.  
 
 **Soluções implementadas:** <br>
-- Alteração na descrição do caso de uso no qual é especificado que o responsável por realizar o login na aplicação é a funcionalidade e não o sistema. <br>
+- Alteração na descrição do caso de uso no qual é especificado que o responsável por realizar o login na aplicação é a funcionalidade e não o usuário. <br>
 Esta funcionalidade é responsável por realizar login na aplicação -> Esta funcionalidade é responsável por permitir que o usuário possa fazer login à aplicação <br>
 - Alteração da utilização de voz passiva para voz ativa e do futuro para o presente no fluxo principal, pré e pós condições nas frases: <br>
 Usuário deve estar conectado à internet -> Usuário estar conectado à internet.<br>
@@ -132,4 +133,19 @@ Usuário clica no botão "Conectar-se pelo Facebook".
 |**Pós-condições**|Usuário tem seus dados de perfil atualizados na aplicação.|
 |**Fluxo principal**| **[FP01]Este fluxo se inicia quando o usuário deseja editar seu perfil:**<br>1. Usuário clica em “Editar Perfil”<br>2. Usuário é redirecionado para página de informações do seu perfil<br>3. Usuário pode alterar foto do seu perfil<br>4. Usuário pode alterar seu nome<br>5. Usuário pode alterar nome de usuário<br>6. Usuário pode adicionar/alterar site e biografia<br>7. Usuário pode alterar endereço de e-mail<br>8. Usuário pode adicionar/alterar número de telefone<br>9. Usuário pode alterar gênero e escolher entre “Feminino”, “Masculino” e “Não especificado”<br>10. Usuário deve clicar “Enviar”**[FE01]**<br>Usuário consegue editar seus dados de perfil.|
 |**Fluxo de exceção**|**[FE01] Verificação de conexão à internet**<br>No passo 10 do fluxo principal, a aplicação verifica se o usuário está conectado a internet, se não, o sistema não permiti a edição do perfil do usuário|
+
+## Análise da atualização de inspeção realizada
+Ao aplicar o método gerencial de reunião(Inspeção) ou seja uma estratégia de verificação,foi possível realizar a avaliação para descobrir defeitos existentes antes do sistema ser testado, definindo assim quais pontos estavam inconsistentes e como foram solucionados.  
+
+**Soluções implementadas:** <br>
+- Alteração na descrição do caso de uso no qual é especificado que o responsável por editar perfil do usuário na aplicação é a funcionalidade e não o usuário. <br>
+Esta funcionalidade é responsável por editar o perfil do usuário na aplicação -> Esta funcionalidade é responsável por permitir que o usuário possa editar seu perfil na aplicação <br>
+- Alteração da utilização de voz passiva para voz ativa e do futuro para o presente no pré e pós condições nas frases: <br>
+Usuário deve estar logado na aplicação -> Usuário estar logado na aplicação <br>
+Usuário deve estar conectado à internet -> Usuário estar conectado à internet <br>
+Usuário deve estar em seu perfil -> Usuário estar em seu perfil <br>
+Usuário terá seus dados atualizados -> Usuário tem seus dados de perfil atualizados na aplicação <br>
+Usuário deve clicar “Enviar”[FE01] -> Usuário clica em 'Envar'. <br>
+- Implementação de um passo de finalização no caso de uso: 11 - Usuário edita seus dados de perfil.
+- Implementado indicação de requisito não funcional na tabela: **Tipo de Requisito**: Não Funcional.
 
