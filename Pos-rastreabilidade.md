@@ -7,6 +7,7 @@ Data|Autor(es)|Descrição|Versão
 05/06/2018|Maria Luiza|Inicialização da planilha de Forward-To e Foward-From|0.3
 05/06/2018|Natália Rodrigues|Adição da Introdução, Objetivos e Metodologia|0.4
 10/06/2018|Maria Luiza|Adicionando planilha Forward-To|0.5
+10/06/2018|Natália Rodrigues|Refatorando planilha Foward-To|0.6
 
 # Sumário
 1. [Introdução](#1-introdução)  
@@ -34,7 +35,7 @@ Data|Autor(es)|Descrição|Versão
 <p align="justify">Para construir as planilhas apresentadas, foram identificados os requisitos levantados em cada um dos artefatos produzidos nas fases de elicitação e modelagem. Assim, o rastreamento de tudo o que foi levantado durante o estudo do sistema tornou-se possível.
 
 ## 4. Forward-To
-[![](https://uploaddeimagens.com.br/images/001/459/073/original/forward.jpg?1528658340)](https://uploaddeimagens.com.br/images/001/459/073/original/forward.jpg?1528658340)
+[![](http://uploaddeimagens.com.br/images/001/459/198/original/foto_%281%29.jpg?1528669146)](http://uploaddeimagens.com.br/images/001/459/198/original/foto_%281%29.jpg?1528669146)
 
 ## 5. Backward-From
 
