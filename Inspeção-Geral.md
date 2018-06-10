@@ -34,6 +34,21 @@ Data|Autor(es)|Descrição|Versão
 |**Fluxo Alternativo**|**[FA01] Usuário associa-se com sua conta do Facebook por meio do botão 'Conectar-se com o Facebook'[FE01]** <br> **[FA02] Usuário recebe mensagem "e-mail já cadastrado" caso o e-mail já tenha sido cadastrado na aplicação'[FE01]** <br> **[FA03] Usuário recebe mensagem "Nome já existente" caso nome de usuário já exista na aplicação'[FE01]**|**<br>No passo 1 do fluxo principal o usuário tem a opção de associar sua conta com a conta do seu Facebook e retorna ao fluxo principal no passo 3.|
 |**Fluxo de exceção**|**[FE01] Verificação de conexão à internet**<br>No passo 5 do fluxo principal e no 1 do fluxo alternativo, a aplicação verifica se o usuário está conectado a internet, se não, o sistema não permiti o cadastro na aplicação|
 
+## Análise da atualização de inspeção realizada
+Ao aplicar o método gerencial de reunião(Inspeção) ou seja uma estratégia de verificação,foi possível realizar a avaliação para descobrir defeitos existentes antes do sistema ser testado, definindo assim quais pontos estavam inconsistentes e como foram solucionados.  
+
+**Soluções implementadas:** <br>
+- Alteração na descrição do caso de uso no qual é especificado que o responsável por realizar o cadastro é o usuário e não o sistema.
+- Alteração da utilização de voz passiva para voz ativa na frase:
+Usuário deve estar conectado à internet -> Usuário estar conectado à internet.
+- Implementação de um passo de finalização no caso de uso: 8 - Usuário é cadastrado na aplicação.
+- Implementação do fluxo Alternativo quando o username já está cadastro e quando o email já está cadastro ou é inválido: <br>
+[FA02] Usuário recebe mensagem "e-mail já cadastrado" caso o e-mail já tenha sido cadastrado na aplicação'[FE01] <br>
+[FA03] Usuário recebe mensagem "Nome já existente" caso nome de usuário já exista na aplicação'[FE01]
+- Alteração de passo no fluxo Alternativo de como o usuário pode se cadastrar por meio da vinculação com o Faceook:<br>
+[FA01] Usuário associa-se com sua conta do Facebook por meio do botão 'Conectar-se com o Facebook'[FE01] 
+- Implementação de numeração nos passos existentes nos fluxo principal.
+- Implementado indicação de requisito não funcional na tabela: **Tipo de Requisito**: Não Funcional.
 ----------------------------------------------------------------------------------------------------------------
 ## [UC02 - Realizar Login](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral#uc02---realizar-login)
 
