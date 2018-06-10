@@ -6,6 +6,7 @@ Data|Autor(es)|Descrição|Versão
 05/06/2018|Maria Luiza|Planilha de Backward-From e Backward-To|0.2|
 05/06/2018|Maria Luiza|Inicialização da planilha de Forward-To e Foward-From|0.3
 05/06/2018|Natália Rodrigues|Adição da Introdução, Objetivos e Metodologia|0.4
+10/06/2018|Maria Luiza|Adicionando planilha Forward To|0.4
 
 # Sumário
 1. [Introdução](#1-introdução)  
