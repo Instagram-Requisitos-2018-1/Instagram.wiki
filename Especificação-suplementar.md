@@ -4,6 +4,7 @@ Data|Autor(es)|Descrição|Versão
 -|-|-|-
 18/04/2018|Lucas Lermen|<p align="justify">Iniciando documento|0.1
 18/04/2018|Gabriela Moraes, Lucas Lermen, Maria Luiza |<p align="justify">Elaborando documento|0.2
+10/06/2018|Lucas Lermen|<p align="justify">Ajustando requisitos de confiabilidade|0.3
 
 1. [Introdução](#1-introdução)    
 1.1. [Finalidade](#11-finalidade)    
@@ -18,6 +19,7 @@ Data|Autor(es)|Descrição|Versão
 4. [Confiabilidade](#4-confiabilidade)  
 4.1. [Requisito de Confiabilidade Um](#41-requisito-de-confiabilidade-um)  
 4.2. [Requisito de Confiabilidade Dois](#42-requisito-de-confiabilidade-dois)  
+4.3. [Requisito de Confiabilidade Três](#43-requisito-de-confiabilidade-três)  
 5. [Suportabilidade](#5-suportabilidade)  
 5.1. [Requisito de Suportabilidade Um](#51-requisito-de-suportabilidade-um)  
 6. [Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line](#6-requisitos-de-sistema-de-ajuda-e-de-documentação-de-usuário-on-line)  
@@ -67,13 +69,16 @@ O documento está organizado da seguinte maneira:
 <p align="justify">Para que o usuário realize uma postagem é necessário que ele esteja utilizando um dispositivo mobile.
 
 ## 4. Confiabilidade
-<p align="justify">As informações pessoais adicionadas pelos usuários não devem ser divulgadas sem autorização prévia desse mesmo usuário. Além disso, sempre que um usuário precise do sistema ele deve estar online.
+<p align="justify">As informações pessoais adicionadas pelos usuários não devem ser divulgadas sem autorização prévia desse mesmo usuário. Além disso o sistema tenta ao máximo estar disponível para o usuário
 
 ### 4.1. Requisito de Confiabilidade Um 
-<p align="justify">O sistema estará disponível 24 horas por dia, 7 dias por semana.
+<p align="justify">Informações não serão alugadas nem vendidas a terceiros fora do Instagram (ou do grupo de empresas do qual o Instagram faz parte) a autorização do usuário.
 
 ### 4.2. Requisito de Confiabilidade Dois
 <p align="justify">Quando inseridos dados pessoais do usuário, o sistema deve mantê-los protegidos de qualquer influência externa.
+
+### 4.3. Requisito de Confiabilidade Três
+<p align="justify">O sistema deve apresentar a menor quantidade possível de falhas, mas não garante que a plataforma seja livre de imprecisões, falhas, erros ou interrupções.
 
 ## 5. Suportabilidade
 <p align="justify">O usuário conseguirá utilizar o aplicativo em várias plataformas, como dispositivos móveis IOS, Android, Windows phone e plataformas computacionais, na versão Web.
