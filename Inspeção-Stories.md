@@ -9,22 +9,12 @@
 |**Pós-condições**|O usuário deverá ter um store publicado|
 |**Fluxo principal**|1. O usuário captura uma foto/vídeo [UC03]<br>2. O usuário clica em “Sua história”  no canto inferior esquerdo da página<br>3. Store é publicado [FE01]|
 |**Fluxo de exceção**|**FE01 - Conexão com a Internet**<br>Se não houver conexão com a internet, o sistema deverá mostrar uma mensagem de erro|
+
 ### Registro da Inspeção
 [![](https://raw.githubusercontent.com/Instagram-Requisitos-2018-1/Instagram/master/images/inspecao/Registro%20de%20inspe%C3%A7%C3%A3o%20-%20Stories/Registro%20de%20inspe%C3%A7%C3%A3o%20-%20Stories-01.jpg)](https://raw.githubusercontent.com/Instagram-Requisitos-2018-1/Instagram/master/images/inspecao/Registro%20de%20inspe%C3%A7%C3%A3o%20-%20Stories/Registro%20de%20inspe%C3%A7%C3%A3o%20-%20Stories-01.jpg)
 
 ### Medição da Inspeção
 [![](https://raw.githubusercontent.com/Instagram-Requisitos-2018-1/Instagram/master/images/inspecao/Medi%C3%A7%C3%A3o%20da%20Inspe%C3%A7%C3%A3o%20%20-%20Stories/Medi%C3%A7%C3%A3o%20da%20Inspe%C3%A7%C3%A3o%20%20-%20Stories-1.jpg)](https://raw.githubusercontent.com/Instagram-Requisitos-2018-1/Instagram/master/images/inspecao/Medi%C3%A7%C3%A3o%20da%20Inspe%C3%A7%C3%A3o%20%20-%20Stories/Medi%C3%A7%C3%A3o%20da%20Inspe%C3%A7%C3%A3o%20%20-%20Stories-1.jpg)
-
-### UC01 - Publicar Stories - Atualizado
-|||
-|--|--|
-|**Descrição**|	Este caso de uso permite ao usuário publicar um store.|
-|**Tipo de Requisito**|Não Funcional|
-|**Atores**|Usuário|
-|**Pré-condições**|O usuário estar logado na aplicação e ter conexão com a internet|
-|**Pós-condições**|O usuário recebe como resposta da aplicação a postagem do store realizado|
-|**Fluxo principal**|1. O usuário captura uma foto/vídeo [UC03]<br>2. O usuário clica em “Sua história”  no canto inferior esquerdo da página<br>3. Usuário tem a possibilidade de editar a foto/vídeo<br>4. Store é publicado pelo usuário[FE01]|
-|**Fluxo de exceção**|**FE01 - Conexão com a Internet**<br>Caso o usuário não possua conexão com a internet, o sistema deverá mostrar uma mensagem de erro|
 
 ----------------------------------------------------------------------------------------------------------------
 ## [UC06 - Personalizar Foto/Vídeo](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Stories#uc06---personalizar-fotov%C3%ADdeo)
