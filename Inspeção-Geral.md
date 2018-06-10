@@ -101,7 +101,8 @@ Usuário deve clicar “Entrar” [FE01] -> Usuário clica “Entrar” [FE01] <
 [FA03] Usuário recebe mensagem "Nome já existente" caso nome de usuário já exista na aplicação'[FE01]
 - Alteração de passo no fluxo Alternativo de como o usuário pode se logar com o Faceook:<br>
 Usuário clica no botão "Conectar-se pelo Facebook".
-- Implementado indicação de requisito não funcional na tabela: **Tipo de Requisito**: Não Funcional.
+- Implementado indicação de requisito não funcional na tabela: <br>
+**Tipo de Requisito**: Não Funcional.
 ----------------------------------------------------------------------------------------------------------------
 ## [UC03 - Editar Perfil](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral#uc03---editar-perfil)
 
