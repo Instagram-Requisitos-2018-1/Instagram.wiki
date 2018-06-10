@@ -42,7 +42,8 @@ Ao aplicar o método gerencial de reunião(Inspeção) ou seja uma estratégia d
 Esta funcionalidade é responsável por realizar cadastro -> Esta funcionalidade é responsável por permitir que o usuário realize cadastro na aplicação.
 - Alteração da utilização de voz passiva para voz ativa na frase: <br>
 Usuário deve estar conectado à internet -> Usuário estar conectado à internet.
-- Implementação de um passo de finalização no caso de uso: 8 - Usuário é cadastrado na aplicação.
+- Implementação de um passo de finalização no caso de uso: <br>
+8 - Usuário é cadastrado na aplicação.
 - Implementação do fluxo Alternativo quando o username já está cadastro e quando o email já está cadastro ou é inválido: <br>
 [FA02] Usuário recebe mensagem "e-mail já cadastrado" caso o e-mail já tenha sido cadastrado na aplicação'[FE01] <br>
 [FA03] Usuário recebe mensagem "Nome já existente" caso nome de usuário já exista na aplicação'[FE01]
@@ -96,7 +97,8 @@ Usuário terá acesso às funcionalidades da aplicação -> Usuário tem acesso 
 Usuário deve inserir o seu e-mail -> Usuário insere o seu e-mail <br>
 Usuário deve inserir sua senha -> Usuário insere sua senha <br>
 Usuário deve clicar “Entrar” [FE01] -> Usuário clica “Entrar” [FE01] <br>
-- Implementação de um passo de finalização no caso de uso: 4 - Usuário é direcionado para o feed inicial do aplicação.
+- Implementação de um passo de finalização no caso de uso: <br>
+4 - Usuário é direcionado para o feed inicial do aplicação.
 - Implementação do fluxo Alternativo quando o username já está cadastro e quando o email já está cadastro ou é inválido: <br>
 [FA02] Usuário recebe mensagem "e-mail já cadastrado" caso o e-mail já tenha sido cadastrado na aplicação'[FE01] <br>
 [FA03] Usuário recebe mensagem "Nome já existente" caso nome de usuário já exista na aplicação'[FE01]
@@ -146,6 +148,7 @@ Usuário deve estar conectado à internet -> Usuário estar conectado à interne
 Usuário deve estar em seu perfil -> Usuário estar em seu perfil <br>
 Usuário terá seus dados atualizados -> Usuário tem seus dados de perfil atualizados na aplicação <br>
 Usuário deve clicar “Enviar”[FE01] -> Usuário clica em 'Envar'. <br>
-- Implementação de um passo de finalização no caso de uso: 11 - Usuário edita seus dados de perfil.
+- Implementação de um passo de finalização no caso de uso:<br> 
+11 - Usuário edita seus dados de perfil.
 - Implementado indicação de requisito não funcional na tabela: **Tipo de Requisito**: Não Funcional.
 
