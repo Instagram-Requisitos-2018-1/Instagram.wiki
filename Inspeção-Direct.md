@@ -67,7 +67,7 @@
 ### Medição da Inspeção
 [![](https://uploaddeimagens.com.br/images/001/431/592/original/uc06MedicaoDirect.png?1527084098)](https://uploaddeimagens.com.br/images/001/431/592/original/uc06MedicaoDirect.png?1527084098)
 
-### UC06 -  Enviar foto
+### UC06 -  Enviar foto - Atualizado
 |||
 |--|--|
 |**Descrição**|Esta funcionalidade é responsável por enviar foto a outro usuário por meio do direct na aplicação Instagram|
