@@ -11,6 +11,7 @@ Data|Autor(es)|Descrição|Versão
 21/05/2018|Maria Luiza|Adição das Argumentações de Estatísticas de perfis do Instagram e Argumentação  Funcionalidade Shopping|0.6
 08/06/2018|Lucas Penido|Adição de mais uma Argumentação sobre dinheiro|0.7
 09/06/2018|Lucas Lermen|Adição de mais uma Argumentação sobre Stories|0.8
+10/06/2018|Andrew Lucas|Adicinando Argumentação Por quê Adicionar Stories?|0.9
 
 ## Sumário
 
@@ -27,8 +28,9 @@ Data|Autor(es)|Descrição|Versão
 4.7. [Argumentação Perfis Comerciais](#47-argumentação-perfis-comerciais)<br />
 4.8. [Argumentação Publicações Salvas](#48-argumentação-publicações-salvas)<br />
 4.9. [Argumentação Postagens de Texto](#49-argumentação-postagens-de-texto)<br />
-4.10. [Argumentação Estatísticas de perfis do Instagram](#410-argumentação-estatísticas-de-perfil-do-instagram)<br />
+4.10. [Argumentação Estatísticas de perfis do Instagram](#410-argumentação-estatísticas-de-perfil-do-instagram)
 4.11. [Argumentação  Funcionalidade Shopping](#411-argumentação-funcionalidade-shopping)<br />
+4.12. [Argumentação Por quê Adicionar Stories?](#412-argumentação-Por-quê-adicionar-stories?)<br />
 5. [Conclusão](#5-conclusão)
 
 ## 1. Introdução
@@ -156,6 +158,16 @@ Data|Autor(es)|Descrição|Versão
 - i(p4):Essa funcionalidade facilita a compra de produtos, pois o usuário consegue visualizar e ser redirecionado para a compra direto pelo Instagram 
 
 [![](https://uploaddeimagens.com.br/images/001/429/432/original/Argumentacao3.jpg?1526950354)](https://uploaddeimagens.com.br/images/001/429/432/original/Argumentacao3.jpg?1526950354)
+
+### 4.12. Argumentação Por quê Adicionar Stories?
+- i(p1): Adicionar stories ao Instagram, atrairia mais usuários ao aplicativo. 
+- i(p2): O Snapchat já possui essa funcionalidade e já possui milhões de usuários.
+- i(p3): Usuários não gostam ou não podem ter aplicativos diferentes em seus smartphones.
+- i(p4): O Snapchat oferece somente os stories aos usuários. 
+- i(p5): Com o stories no Instagram, os usuários não precisam de outro aplicativo para usar
+essa funcionalidade.
+
+[![](https://uploaddeimagens.com.br/images/001/459/082/full/DeepinScrot-2545.png?1528659088)](https://uploaddeimagens.com.br/images/001/459/082/full/DeepinScrot-2545.png?1528659088)
 
 ## 5. Conclusão
 <p align="justify">Foi importante para a solução de conflitos sobre temas relevantes do domínio em questão. A argumentação se mostrou uma arma poderosa para conflitos de argumentos de um determinado tema.<p />
