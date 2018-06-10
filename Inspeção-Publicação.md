@@ -19,6 +19,16 @@
 ----------------------------------------------------------------------------------------------------------------
 ## [UC05 - Editar Foto/Vídeo](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Publica%C3%A7%C3%A3o#uc05---editar-fotov%C3%ADdeo)
 
+### UC05 - Editar Foto/Vídeo
+ |||
+|--|--|
+|**Descrição**|Este caso de uso permite ao usuário editar uma foto/vídeo|
+|**Atores**|Usuário|
+|**Pré-condições**|O usuário deve estar logado na aplicação e deve ter ao menos uma foto/vídeo.|
+|**Pós-condições**|O usuário deve ter uma foto/vídeo editada, para compartilhar ou salvar.|
+|**Fluxo principal**|**FP01 - Fluxo Principal**<br>Usuário clica no ‘+’ na página principal <br>Usuário clica em foto/vídeo<br>Usuário tira foto ou grava um vídeo<br>Usuário pode aplicar efeitos na foto/vídeo<br>Usuário pode aplicar filtros na foto/vídeo<br>Usuário finaliza edição|
+|**Fluxo Alternativo**|**FA01 - Fluxo Alternativo**<br>No passo 2 o usuário pode escolher uma foto da galeria, e retorna ao fluxo no passo 4.|
+
 ### Registro da Inspeção
 [![](https://uploaddeimagens.com.br/images/001/431/563/original/uc05registroPostagem.png?1527083388)](https://uploaddeimagens.com.br/images/001/431/563/original/uc05registroPostagem.png?1527083388)
 
@@ -26,6 +36,17 @@
 [![](https://uploaddeimagens.com.br/images/001/431/564/original/uc05Medi%C3%A7aoPostagem.png?1527083434)](https://uploaddeimagens.com.br/images/001/431/564/original/uc05Medi%C3%A7aoPostagem.png?1527083434)
 ----------------------------------------------------------------------------------------------------------------
 ## [UC07 - Marcar Usuários/Lugares](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Publica%C3%A7%C3%A3o#uc07---marcar-usu%C3%A1riolugares)
+
+### UC07 - Marcar usuário/lugares
+|||
+|--|--|
+|**Descrição**|Este caso de uso permite ao usuário referenciar usuários/lugares em uma foto/vídeo|
+|**Atores**|Usuário|
+|**Pré-condições**|O usuário deve estar logado na aplicação e deve ter ao menos uma foto/vídeo.<br>O usuário deve estar na tela de edição de foto|
+|**Pós-condições**|O usuário deve ter uma foto/vídeo publicado com marcação de pessoas e/ou lugar|
+|**Fluxo principal**|**FP01 - Fluxo Principal**<br>Usuário avança para próxima etapa<br>Usuário pode selecionar adicionar localização<br>Usuário digita o nome do local<br>Usuário  pode selecionar “Marcar Pessoas”<br>Usuário seleciona o local da foto onde se encontra a pessoa<br>Usuário digita quem é aquela pessoa<br>Usuário compartilhar foto/vídeo|
+|**Fluxo alternativos**|**FA01 - Fluxo Alternativo**<br>No passo 2 e 3 o usuário pode escolher não adicionar um local, e retornar ao fluxo principal no passo 4.<br>**FA02 - Fluxo Alternativo**<br>No passo 2 e 3 o usuário pode escolher não marcar uma pessoa, e retornar ao fluxo no passo 7.|
+|**Fluxo de exceção**|**[FE01] Verificação de conexão à internet**<br>No passo 3 e 6 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se não, o sistema não permitirá que um usuário localize o local ou pessoa.<br>**[FE02] Verificação de conexão à internet**<br>No passo 7 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se não, o sistema não permitirá que um usuário publique a foto ou vídeo|
 
 ### Registro da Inspeção
 [![](https://uploaddeimagens.com.br/images/001/431/566/original/uc07RegistroPostagem.png?1527083478)](https://uploaddeimagens.com.br/images/001/431/566/original/uc07RegistroPostagem.png?1527083478)
