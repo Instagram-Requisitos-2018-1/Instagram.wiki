@@ -38,7 +38,7 @@ Data|Autor(es)|Descrição|Versão
 Ao aplicar o método gerencial de reunião(Inspeção) ou seja uma estratégia de verificação,foi possível realizar a avaliação para descobrir defeitos existentes antes do sistema ser testado, definindo assim quais pontos estavam inconsistentes e como foram solucionados.  
 
 **Soluções implementadas:** <br>
-- Alteração na descrição do caso de uso no qual é especificado que o responsável por realizar o cadastro a funcionalidade e não o sistema. <br>
+- Alteração na descrição do caso de uso no qual é especificado que o responsável por realizar o cadastro na aplicação é a funcionalidade e não o sistema. <br>
 Esta funcionalidade é responsável por realizar cadastro -> Esta funcionalidade é responsável por permitir que o usuário realize cadastro na aplicação.
 - Alteração da utilização de voz passiva para voz ativa na frase: <br>
 Usuário deve estar conectado à internet -> Usuário estar conectado à internet.
@@ -86,17 +86,21 @@ Usuário deve estar conectado à internet -> Usuário estar conectado à interne
 Ao aplicar o método gerencial de reunião(Inspeção) ou seja uma estratégia de verificação,foi possível realizar a avaliação para descobrir defeitos existentes antes do sistema ser testado, definindo assim quais pontos estavam inconsistentes e como foram solucionados.  
 
 **Soluções implementadas:** <br>
-- Alteração na descrição do caso de uso no qual é especificado que o responsável por realizar o cadastro a funcionalidade e não o sistema. <br>
-Esta funcionalidade é responsável por realizar cadastro -> Esta funcionalidade é responsável por permitir que o usuário realize cadastro na aplicação.
-- Alteração da utilização de voz passiva para voz ativa na frase: <br>
-Usuário deve estar conectado à internet -> Usuário estar conectado à internet.
-- Implementação de um passo de finalização no caso de uso: 8 - Usuário é cadastrado na aplicação.
+- Alteração na descrição do caso de uso no qual é especificado que o responsável por realizar o login na aplicação é a funcionalidade e não o sistema. <br>
+Esta funcionalidade é responsável por realizar login na aplicação -> Esta funcionalidade é responsável por permitir que o usuário possa fazer login à aplicação <br>
+- Alteração da utilização de voz passiva para voz ativa e do futuro para o presente no fluxo principal, pré e pós condições nas frases: <br>
+Usuário deve estar conectado à internet -> Usuário estar conectado à internet.<br>
+Usuário estará logado na aplicação -> Usuário estar logado na aplicação <br>
+Usuário terá acesso às funcionalidades da aplicação -> Usuário tem acesso às funcionalidades da aplicação. <br>
+Usuário deve inserir o seu e-mail -> Usuário insere o seu e-mail <br>
+Usuário deve inserir sua senha -> Usuário insere sua senha <br>
+Usuário deve clicar “Entrar” [FE01] -> Usuário clica “Entrar” [FE01] <br>
+- Implementação de um passo de finalização no caso de uso: 4 - Usuário é direcionado para o feed inicial do aplicação.
 - Implementação do fluxo Alternativo quando o username já está cadastro e quando o email já está cadastro ou é inválido: <br>
 [FA02] Usuário recebe mensagem "e-mail já cadastrado" caso o e-mail já tenha sido cadastrado na aplicação'[FE01] <br>
 [FA03] Usuário recebe mensagem "Nome já existente" caso nome de usuário já exista na aplicação'[FE01]
-- Alteração de passo no fluxo Alternativo de como o usuário pode se cadastrar por meio da vinculação com o Faceook:<br>
-[FA01] Usuário associa-se com sua conta do Facebook por meio do botão 'Conectar-se com o Facebook'[FE01] 
-- Implementação de numeração nos passos existentes nos fluxo principal.
+- Alteração de passo no fluxo Alternativo de como o usuário pode se logar com o Faceook:<br>
+Usuário clica no botão "Conectar-se pelo Facebook".
 - Implementado indicação de requisito não funcional na tabela: **Tipo de Requisito**: Não Funcional.
 ----------------------------------------------------------------------------------------------------------------
 ## [UC03 - Editar Perfil](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral#uc03---editar-perfil)
