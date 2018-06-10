@@ -15,7 +15,7 @@
 ### Medição da Inspeção
 [![](http://uploaddeimagens.com.br/images/001/431/405/original/1_med_interacao.jpg?1527078453)](http://uploaddeimagens.com.br/images/001/431/405/original/1_med_interacao.jpg?1527078453)
 
-## UC02 - Visualizar Postagem - Atualizado
+### UC02 - Visualizar Postagem - Atualizado
 |||
 |--|--|
 |**Descrição**|Este caso de uso permite ao usuário visualizar uma publicação.|
