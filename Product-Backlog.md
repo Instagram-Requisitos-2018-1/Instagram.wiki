@@ -16,7 +16,8 @@ Data|Autor(es)|Descrição|Versão
 24/04/2018|Lucas Lermen|<p align="justify">Desenvolvimento dos critérios de aceitação de: pesquisar lugar, mostrar publicações recomendadas, mostrar stories recomendados e do Tema Atividade|1.1
 24/04/2018|Natália Rodrigues|<p align="justify">Desenvolvimento dos critérios de aceitação de: ver sugestões de pessoas para conversar, procurar usuário, mostrar aos usuários as postagens sugeridas, receber mensagem de marcação nos stories, associar a pesquisa do aplicativo para iniciar uma conversa|1.2
 25/04/2018|Natália Rodrigues|<p align="justify">Desenvolvimento do critério de aceitação de: tirar foto|1.3
-25/04/2018|Maria Luiza|<p align="justify">Desenvolvimento da metodologia, resultados e conclusão|1.4
+25/04/2018|Andrew Lucas|<p align="justify">Adicionanado imagens da planilha de Backlog do Produto à Wiki|1.4
+25/04/2018|Maria Luiza|<p align="justify">Desenvolvimento da metodologia, resultados e conclusão|1.5
 
 ## Sumário
 1. [Introdução](#1-introdução)  
