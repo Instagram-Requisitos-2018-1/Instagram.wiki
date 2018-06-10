@@ -32,7 +32,7 @@
 [![](http://uploaddeimagens.com.br/images/001/431/412/original/2_interacao.jpg?1527078633)](http://uploaddeimagens.com.br/images/001/431/412/original/2_interacao.jpg?1527078633)
 
 ### Medição da Inspeção
-[![](http://uploaddeimagens.com.br/images/001/431/415/original/2_med_interacao.jpg?1527078890)](http://uploaddeimagens.com.br/images/001/431/415/original/2_med_interacao.jpg?1527078890)
+[![](https://uploaddeimagens.com.br/images/001/458/552/original/Captura_de_tela_de_2018-06-09_23-11-15.png?1528596690)](https://uploaddeimagens.com.br/images/001/458/552/original/Captura_de_tela_de_2018-06-09_23-11-15.png?1528596690)
 ----------------------------------------------------------------------------------------------------------------
 ## [UC07 - Compartilhar Publicação](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Intera%C3%A7%C3%A3o-com-Publica%C3%A7%C3%A3o#uc07---compartilhar-publica%C3%A7%C3%A3o)
 
