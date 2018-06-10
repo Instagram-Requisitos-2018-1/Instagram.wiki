@@ -50,3 +50,14 @@
 
 ### Medição da Inspeção
 [![](http://uploaddeimagens.com.br/images/001/431/425/original/3_med_interacao.jpg?1527079149)](http://uploaddeimagens.com.br/images/001/431/425/original/3_med_interacao.jpg?1527079149)
+
+### UC07 - Compartilhar Publicação - Atualizado
+|||
+|--|--|
+|**Descrição**|Este caso de uso permite ao usuário compartilhar uma publicação|
+|**Tipo de Requisito**|
+|**Atores**|Usuário|
+|**Pré-condições**|O usuário deve estar logado na aplicação, deve ter acesso a internet e deve estar visualizando uma postagem|
+|**Pós-condições**|A publicação será compartilhado pelo usuário|
+|**Fluxo principal**|[FP01] Este fluxo se inicia quando o usuário deseja compartilhar uma publicação:<br>1. O usuário clica no ícone de três pontinhos que fica em cima da publicação no lado direito.<br>2. O usuário escolhe onde deseja compartilhar a postagem clicando em “Compartilhar no Facebook” ou em “Compartilhar com o Messenger”.<br>3.O sistema compartilha a publicação selecionada.<br>4.Após isso o usuário faz as edições desejadas e confirma a publicação. Acionando o caso de uso UC06 - Compartilhar publicação.|
+|**Fluxo de Exceção|**[FE01] - Caso o usuário não tenha conecção co a internet, não será possível compartilhar a publicação.|
