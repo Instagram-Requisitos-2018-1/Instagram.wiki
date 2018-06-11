@@ -96,7 +96,7 @@ Data|Autor(es)|Descrição|Versão
 [![](https://uploaddeimagens.com.br/images/001/411/066/original/26.jpg?1525965107)](https://uploaddeimagens.com.br/images/001/411/066/original/26.jpg?1525965107)
 
 ## 5. Resultados
-<p align="justify">Além dos requisitos já levantados na Pré-Rastreabilidade com <a href="https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/RichPicture">RichPicture</a> e <a href="https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Argumenta%C3%A7%C3%A3o">Argumentação</a>, foram encontrados mais requisitos com a utilização do questionário, mostrados na tabela abaixo.</p>
+<p align="justify">Com a realização do questionário, conseguimos levantar alguns requisitos do sistema, exibidos a seguir:</p>
 
 Requisito|Tipo
 -|-
@@ -108,7 +108,7 @@ Poratbilidade (Sistema Mobile)|Não Funcional
 Portabilidade (Sistema Web)|Não Funcional
 Usabilidade|Não Funcional
 
-Nossos resultados foram baseados na resposta de 139 participantes do questionário elaborado
+Nossos resultados foram baseados na resposta de 139 participantes do questionário elaborado.
 
 ## 6. Conclusão
 <p align="justify">A utilização do questionário foi de extrema importância para confirmar os requisitos já levantados na Pré Rastreabilidade e atingir os objetivos estabelecidos neste documento.</p>
