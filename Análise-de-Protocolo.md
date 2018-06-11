@@ -10,6 +10,7 @@
 |10/05/2018|Maria Luiza|Adicionando resultados|0.7|
 |07/06/2018|Gabriela Moraes|Cenário: Shopping|0.8|
 |09/06/2018|Lucas Lermen|Cenário: Perfil|0.9|
+|10/06/2018|Natália Rodrigues|Refatorando Resultados|1.0|
 
 # Sumário
 1. [Introdução](#1-introdução)  
