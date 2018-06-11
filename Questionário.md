@@ -111,4 +111,4 @@ Usabilidade|Não Funcional
 Nossos resultados foram baseados na resposta de 139 participantes do questionário elaborado.
 
 ## 6. Conclusão
-<p align="justify">A utilização do questionário foi de extrema importância para confirmar os requisitos já levantados na Pré Rastreabilidade e atingir os objetivos estabelecidos neste documento.</p>
+<p align="justify">A utilização do questionário foi de extrema importância para elicitar requisitos necessários no sistema.</p>
