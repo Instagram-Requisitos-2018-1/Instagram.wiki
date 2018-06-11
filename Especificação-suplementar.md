@@ -21,6 +21,8 @@ Data|Autor(es)|Descrição|Versão
 4.1. [Requisito de Confiabilidade Um](#41-requisito-de-confiabilidade-um)  
 4.2. [Requisito de Confiabilidade Dois](#42-requisito-de-confiabilidade-dois)  
 4.3. [Requisito de Confiabilidade Três](#43-requisito-de-confiabilidade-três)  
+4.4. [Requisito de Confiabilidade Quatro](#44-requisito-de-confiabilidade-quatro)  
+4.5. [Requisito de Confiabilidade Cinco](#45-requisito-de-confiabilidade-cinco)  
 5. [Suportabilidade](#5-suportabilidade)  
 5.1. [Requisito de Suportabilidade Um](#51-requisito-de-suportabilidade-um)  
 6. [Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line](#6-requisitos-de-sistema-de-ajuda-e-de-documentação-de-usuário-on-line)  
@@ -84,6 +86,12 @@ O documento está organizado da seguinte maneira:
 <p align="justify">Quando inseridos dados pessoais do usuário, o sistema deve mantê-los protegidos de qualquer influência externa.
 
 ### 4.3. Requisito de Confiabilidade Três
+<p align="justify">Deve existir um sistema de autenticação de contas, por meio do uso de e-mail e senha ou telefone e senha ou ainda número de usuário e senha.
+
+### 4.4. Requisito de Confiabilidade Quatro
+<p align="justify">Para garantir uma maior privacidade para o usuário, devem ser permitidas ao usuário configurações acerca dessa privacidade. Isso envolve permitir um controle de visibilidade,  controle de visibilidade de publicações e bloqueio de usuários. 
+
+### 4.5. Requisito de Confiabilidade Cinco
 <p align="justify">O sistema deve apresentar a menor quantidade possível de falhas, mas não garante que a plataforma seja livre de imprecisões, falhas, erros ou interrupções.
 
 ## 5. Suportabilidade
