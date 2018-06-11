@@ -27,13 +27,13 @@ Data|Autor(es)|Descrição|Versão
 <p align="justify">Este documento tem como finalidade a apresentação dos requisitos levantados, assim como o registro da origem dos mesmos e ligação de artefatos que possibilitaram a sua identificação.
 
 ### 1.2. Escopo
-<p align="justify">Serão apresentadas aqui uma planilha <i>Foward-To</i>, que liga os artefatos produzidos durante as fases de elicitação e modelagem aos requisitos levantados, e uma planilha <i>Backward-From</i>, que liga os requisitos aos artefatos produzidos durante todo o processo de elaboração da <i>baseline</i>.
+<p align="justify">Serão apresentadas aqui uma matriz de rastreabilidade <i>Foward-To</i>, que liga os artefatos produzidos durante as fases de elicitação e modelagem aos requisitos levantados, e uma matriz <i>Backward-From</i>, que liga os requisitos aos artefatos produzidos durante todo o processo de elaboração da <i>baseline</i>.
 
 ## 2. Objetivos
-<p align="justify">O principal objetivo da realização da pós rastreabilidade de requisitos por meio das planilhas apresentadas são a manutenção de um registro da ligação entre artefatos produzidos e requisitos levantados, assim como a definição de uma <i>baseline</i> de requisitos estruturada, que ajuda na preservação dos dados levantados.
+<p align="justify">O principal objetivo da realização da pós rastreabilidade de requisitos por meio das matrizes apresentadas é a manutenção de um registro da ligação entre artefatos produzidos e requisitos levantados, assim como a definição de uma <i>baseline</i> de requisitos estruturada, que ajuda na preservação dos dados levantados.
 
 ## 3. Metodologia
-<p align="justify">Para construir as planilhas apresentadas, foram identificados os requisitos levantados em cada um dos artefatos produzidos nas fases de elicitação e modelagem. Assim, o rastreamento de tudo o que foi levantado durante o estudo do sistema tornou-se possível.
+<p align="justify">Para construir as matrizes apresentadas, foram identificados os requisitos levantados em cada um dos artefatos produzidos nas fases de elicitação e modelagem. Assim, o rastreamento de tudo o que foi levantado durante o estudo do sistema tornou-se possível.
 
 ## 4. Forward-To
 [![](http://uploaddeimagens.com.br/images/001/459/198/original/foto_%281%29.jpg?1528669146)](http://uploaddeimagens.com.br/images/001/459/198/original/foto_%281%29.jpg?1528669146)
