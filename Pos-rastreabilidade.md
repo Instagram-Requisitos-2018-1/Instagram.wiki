@@ -3,13 +3,12 @@
 Data|Autor(es)|Descrição|Versão
 -|-|-|-
 26/05/2018|Maria Luiza|Levantamento de todos os requisitos elicitados com todos os artefatos (Baseline)|0.1|
-05/06/2018|Maria Luiza|Planilha de Backward-From e Forward-To|0.2|
-05/06/2018|Maria Luiza|Inicialização da planilha de Forward-To e Backward-From|0.3
-05/06/2018|Natália Rodrigues|Adição da Introdução, Objetivos e Metodologia|0.4
-10/06/2018|Maria Luiza|Adicionando planilha Forward-To|0.5
-10/06/2018|Natália Rodrigues|Refatorando planilha Forward-To|0.6
-10/06/2018|Maria Luiza, Andrew, Gabriela e Natália|Conclusão da planilha de Backward-From|0.7
-10/06/2018|Natália Rodrigues|Adição de Resultados e Conclusão|0.8
+05/06/2018|Maria Luiza|Inicialização da planilha de Forward-To e Backward-From|0.2
+05/06/2018|Natália Rodrigues|Adição da Introdução, Objetivos e Metodologia|0.3
+10/06/2018|Maria Luiza|Conclusão da planilha Forward-To|0.4
+10/06/2018|Natália Rodrigues|Refatorando planilha Forward-To|0.5
+10/06/2018|Maria Luiza, Andrew, Gabriela e Natália|Conclusão da planilha de Backward-From|0.6
+10/06/2018|Natália Rodrigues|Adição de Resultados e Conclusão|0.7
 
 # Sumário
 1. [Introdução](#1-introdução)  
