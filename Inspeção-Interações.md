@@ -19,7 +19,6 @@
 |||
 |--|--|
 |**Descrição**|Este caso de uso permite ao usuário visualizar uma publicação.|
-|**Tipo de Requisito**|Não Funcional|
 |**Atores**|Usuário|
 |**Pré-condições**|O usuário estar logado na aplicação e ter acesso a internet|
 |**Pós-condições**|O usuário vizualiza uma postagem e pode interagir com ela.|
@@ -34,9 +33,6 @@ Ao aplicar o método gerencial de reunião(Inspeção) ou seja uma estratégia d
 O usuário deve estar logado na aplicação e ter acesso a internet -> O usuário estar logado na aplicação e ter acesso a internet.<br>
 - Implementação do fluxo Alternativo quando se deseja vizualizar uma postagem por meio do explorar: <br>
 [FA02] - Usuário vizualiza postagem por meio do Explorar.<br>
-- Implementado indicação de requisito não funcional na tabela: <br>
-**Tipo de Requisito**: Não Funcional.
-
 ----------------------------------------------------------------------------------------------------------------
 
 ## [UC09 - Salvar publicação](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Intera%C3%A7%C3%A3o-com-Publica%C3%A7%C3%A3o#uc09---salvar-publica%C3%A7%C3%A3o)
@@ -77,7 +73,6 @@ O usuário deve estar logado na aplicação e ter acesso a internet -> O usuári
 |||
 |--|--|
 |**Descrição**|Este caso de uso permite ao usuário compartilhar uma publicação|
-|**Tipo de Requisito**|
 |**Atores**|Usuário|
 |**Pré-condições**|O usuário estar logado na aplicação,ter acesso a internet estar visualizando uma postagem|
 |**Pós-condições**|A publicação será compartilhado pelo usuário|
@@ -94,5 +89,4 @@ O usuário deve estar logado na aplicação, deve ter acesso a internet e deve e
 O sistema compartilha a publicação selecionada.<br>
 - Implementação de fluxo de exceção caso o usuário não tenha conexão com a internet :<br>
 [FE01] - Caso o usuário não tenha conecção co a internet, não será possível compartilhar a publicação.
-- Implementado indicação de requisito não funcional na tabela: <br>
-**Tipo de Requisito**: Não Funcional.
+
