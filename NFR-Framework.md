@@ -18,6 +18,7 @@ Data|Autor(es)|Descrição|Versão
 09/06/2018|Maria Luiza|Adicionando NFR de satisfação do usuário e refatorando NFR de usabilidade|1.4
 09/06/2018|Lucas Penido|Adicionando NFR de organização do Feed|1.5
 10/06/2018|Andrew Lucas|Adicionando NFR de Escalabilidade|1.6
+10/06/2018|Natália Rodrigues|Adicionando requisitos elicitados aos resultados|1.7
 
 ## Sumário
 
@@ -95,7 +96,52 @@ Inicialmente, foi feita uma análise da documentação de [Central de Ajuda](htt
 
 ## 5. Resultados
 <p align="justify">
-Foram elaborados 4 modelos com <i>Softgoal Interdependency Graph</i>, e assim podemos identificar como cada operação impacta na aplicação.
+Foram elaborados 4 modelos com <i>Softgoal Interdependency Graph</i>, e assim podemos identificar como cada operação impacta na aplicação. Além disso, para o levantamento de requisitos ainda não elicitados pela equipe, foi-se necessário que se retornasse à fase de elicitação. Os requisitos elicitados estão apresentados a seguir:</p>
+
+Requisito|Tipo
+-|-
+Projetar ícones minimalistas |Não Funcional
+Usar ícones intuitivos |Não Funcional
+Simplificar a linguagem |Não Funcional
+Navegar de forma simples|Não Funcional
+Elaborar documento de usuário|Não Funcional
+Ter funcionalidades específicas dependendo do país  |Não Funcional
+Disponibilizar em vários idiomas|Não Funcional
+Portabilidade|Não Funcional
+Ter compatibilidade de browser|Não Funcional
+Analisar denúncias|Não Funcional
+Regras de conteúdos permitidas bem definidas |Não Funcional
+Permitir denúncias de spam|Funcional
+Tirar publicação do ar|Não Funcional
+Mostrar conteúdo relevante no feed baseado em quem o usuário mais interage|Não Funcional
+Recomendar postagens baseados nas curtidas do usuário|Não Funcional
+Usar pin|Não Funcional
+Usar e-mail e senha|Não Funcional
+Usar telefone e senha|Não Funcional
+Usar nome de usuário e senha|Não Funcional
+Autenticação de contas|Não Funcional
+Armazenamento seguro de informações|Não Funcional
+Restrição de acesso à informação|Não Funcional
+Processamento de informação|Não Funcional
+Elaborar política de privaciade|Não Funcional
+Permitir configuração de privacidade ao usuário|Funcional
+Permitir controle de visibilidade do perfil|Funcional
+Permitir bloqueio dos usuários|Funcional
+Permitir controle de visibilidade de publicações|Funcional
+Proteção ao aplicativo|Não Funcional
+Controle da disponibilidade do aplicativo|Não Funcional
+Bloquear aplicações externas|Não Funcional
+Sustentar plataformas|Não Funcional
+Elaborar termos de uso|Não Funcional
+Balanceamento de carga|Não Funcional
+Utilizar 3 centrais de dados|Não Funcional
+Utilizar vários servidores|Não Funcional
+Redução de uso de dados|Não Funcional
+Criar modo offline|Não Funcional
+Utilizar cache do dispositivo|Não Funcional
+Carregamento mais rápido|Não Funcional
+Redução de uso da memória|Não Funcional
+Reduzir número de comentários exibidos em cada publicação no feed|Não Funcional
 
 ## 6. Conclusão
 <p align="justify">
