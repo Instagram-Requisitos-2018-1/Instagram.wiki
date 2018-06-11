@@ -16,6 +16,7 @@ Data|Autor(es)|Descrição|Versão
 3. [Usabilidade](#3-usabilidade)  
 3.1. [Requisito de Usabilidade Um](#31-requisito-de-usabilidade-um)  
 3.2. [Requisito de Usabilidade Dois](#32-requisito-de-usabilidade-dois)  
+3.3. [Requisito de Usabilidade Três](#33-requisito-de-usabilidade-três)  
 4. [Confiabilidade](#4-confiabilidade)  
 4.1. [Requisito de Confiabilidade Um](#41-requisito-de-confiabilidade-um)  
 4.2. [Requisito de Confiabilidade Dois](#42-requisito-de-confiabilidade-dois)  
@@ -59,14 +60,19 @@ O documento está organizado da seguinte maneira:
 ## 3. Usabilidade
 - Simplicidade no uso;
 - Ícones intuitivos que facilitam o entendimento de seus significados;
-- Fluxos facéis de aprender e memorizar;
-- Linguagem próxima do usuário, o que facilita a compreensão. 
+- Fluxos fáceis de aprender e memorizar;
+- Linguagem próxima do usuário, o que facilita a compreensão; 
+- Internacionalização;
+- Portabilidade;
 
 ### 3.1. Requisito de Usabilidade Um
 <p align="justify">Para que o usuário realize interação com outros usuários cadastrados na aplicação é necessário que ele realize um cadastro.
 
 ### 3.2. Requisito de Usabilidade Dois
 <p align="justify">Para que o usuário realize uma postagem é necessário que ele esteja utilizando um dispositivo mobile.
+
+### 3.3. Requisito de Usabilidade Três
+<p align="justify">O aplicativo deve possuir uma identidade visual que cause uma maior familiaridade do usuário com o sistema, resultando em uma navegação simples, facilitada pelo uso de uma linguagem mais simplificada.
 
 ## 4. Confiabilidade
 <p align="justify">As informações pessoais adicionadas pelos usuários não devem ser divulgadas sem autorização prévia desse mesmo usuário. Além disso o sistema tenta ao máximo estar disponível para o usuário
@@ -81,7 +87,7 @@ O documento está organizado da seguinte maneira:
 <p align="justify">O sistema deve apresentar a menor quantidade possível de falhas, mas não garante que a plataforma seja livre de imprecisões, falhas, erros ou interrupções.
 
 ## 5. Suportabilidade
-<p align="justify">O usuário conseguirá utilizar o aplicativo em várias plataformas, como dispositivos móveis IOS, Android, Windows phone e plataformas computacionais, na versão Web.
+<p align="justify">O usuário conseguirá utilizar o aplicativo em várias plataformas, como dispositivos móveis IOS, Android, Windows phone e plataformas computacionais, na versão Web. A suportabilidade é de extrema importância para facilitar e aumentar o uso da aplicação.
 
 ### 5.1. Requisito de Suportabilidade Um
 <p align="justify">A linguagem de programação deve ser multiplataforma, a qual pode ser utilizada em qualquer sistema operacional.
