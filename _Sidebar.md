@@ -37,7 +37,7 @@
 - [:pencil: Inspeção](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Inspeção)
 
 #### Módulo 6 - Pós-Rastreabilidade
-- [:pencil: Pós Rastreabilidade](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Pos-rastreabilidade)
+- [:pencil: Matrizes de Rastreabilidade](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Matrizes-de-Rastreabilidade)
 
 #### Reuniões
 
