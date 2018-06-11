@@ -6,7 +6,7 @@ Data|Autor(es)|Descrição|Versão
 18/04/2018|Gabriela Moraes, Lucas Lermen, Maria Luiza |<p align="justify">Elaborando documento|0.2
 10/06/2018|Lucas Lermen|<p align="justify">Ajustando requisitos de confiabilidade|0.3
 10/06/2018|Lucas Lermen|<p align="justify">Ajustando requisitos de usabilidade, confiabilidade, desempenho e interface|0.4
-10/06/2018|Natália Rodriges|Adicionando Resultados e Conclusão|0.5
+10/06/2018|Natália Rodrigues|Adicionando Resultados e Conclusão|0.5
 
 1. [Introdução](#1-introdução)    
 1.1. [Finalidade](#11-finalidade)    
