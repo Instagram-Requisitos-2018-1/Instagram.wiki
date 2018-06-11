@@ -19,6 +19,7 @@ Data|Autor(es)|Descrição|Versão
 18/04/2018|Kamilla Costa|<p align="justify">Refatorando caso de uso relacionado ao Direct|1.5
 18/04/2018|Lucas Lermen|<p align="justify">Refatorando caso de uso relacionado ao Direct|1.6
 24/04/2018|Natália Rodrigues|<p align="justify">Refatorando casos de uso relacionados ao Stories|1.7
+10/06/2018|Natália Rodrigues|Refatorando Resultados|1.8
 
 ## Sumário
 1. [Introdução](#1-introdução)  
@@ -55,8 +56,20 @@ Data|Autor(es)|Descrição|Versão
 
 ## 5. Resultados
 
-<p align="justify">A produção do documento nos conduziu a identificar e especificar casos de uso específicos do software em questão. Pudemos, assim, modelar funcionalidades e comportamentos de forma a esclarecer o funcionamento do sistema analisado.
+<p align="justify">A produção do documento nos conduziu a identificar e especificar casos de uso específicos do software em questão. Pudemos, assim, modelar funcionalidades e comportamentos de forma a esclarecer o funcionamento do sistema analisado. É importante ressaltar que, com a produção deste artefato, foi-se necessário voltar à fase de elicitação para que alguns requisitos faltantes fossem levantados. Os requisitos elicitados foram:
 
+Requisito|Tipo
+-|-
+Realizar cadastro|Funcional
+Visualizar Stories Publicado|Funcional
+Denunciar Stories|Funcional
+Permitir Respostas aos Stories|Funcional
+Adicionar pessoas ao grupo|Funcional
+Alterar nome do grupo|Funcional
+Sair do grupo|Funcional
+Enviar mensagem pela foto|Funcional
+Curtir mensagem no direct|Funcional
+Visualizar Comentário|Funcional
 
 ## 6. Conclusões
 
