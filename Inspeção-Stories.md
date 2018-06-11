@@ -93,5 +93,22 @@ O usuário pode mover itens adicionados para a lixeira para removê-los -> O usu
 |**Atores**|Usuário|
 |**Pré-condições**|O usuário deve estar logado na aplicação e deve ter publicado um stories|
 |**Pós-condições**|O usuário poderá visualizar os stories publicados nas últimas 24h|
-|**Fluxo principal**|**[FE01]1. O usuário clica no ícone de stories, na página inicial<br>2.O sistema exibe todos os stories publicados pelo usuário<br>3. O sistema permite que o usuário possa visualizar seus stories publicados nas últimas 24h|
-|**Fluxos Alternativos**|**FA01 -Vizualizar seus stories por meio do ícone de stories no perfil na aplicação **FA02 - Ver Quem Visualizou Stories Publicado** [UC09]<br>**FA03 - Destacar Stories Publicado** [UC10]<br>**FA04 - Compartilhar Stories Publicado Como Publicação** [UC11]<br>**FA05 - Enviar Stories Publicado** [UC12]<br>**FA06 - Excluir Stories Publicado** [UC13]|
+|**Fluxo principal**|**[FE01] 1. O usuário clica no ícone de stories, na página inicial<br>2.O sistema exibe todos os stories publicados pelo usuário<br>3. O sistema permite que o usuário possa visualizar seus stories publicados nas últimas 24h|
+|**Fluxos Alternativos**| **FA01 -Vizualizar seus stories por meio do ícone de stories no perfil na aplicação <br> **FA02 - Ver Quem Visualizou Stories Publicado** [UC09]<br>**FA03 - Destacar Stories Publicado** [UC10]<br>**FA04 - Compartilhar Stories Publicado Como Publicação** [UC11]<br>**FA05 - Enviar Stories Publicado** [UC12]<br>**FA06 - Excluir Stories Publicado** [UC13]|
+
+## Análise da atualização de inspeção realizada
+Ao aplicar o método gerencial de reunião(Inspeção) ou seja uma estratégia de verificação,foi possível realizar a avaliação para descobrir defeitos existentes antes do sistema ser testado, definindo assim quais pontos estavam inconsistentes e como foram solucionados.  
+
+**Soluções implementadas:** <br>
+- Implementação de respostas do sistema no fluxo:<br>
+O usuário clica no ícone de stories, na página inicial<br>
+O sistema exibe todos os stories publicados pelo usuário<br>
+O sistema permite que o usuário possa visualizar seus stories publicados nas últimas 24h<br>
+- Alteração no passo 2 do fluxo principal: <br>
+O usuário visualiza seus stories publicados nas últimas 24h -> O sistema exibe todos os stories publicados pelo usuário <br>
+- Retirando passo do fluxo Alternativo:<br>
+FA01 - Ver Quem Visualizou Stories Publicado [UC09]<br>
+- Implementado indicação de requisito não funcional na tabela: <br>
+**Tipo de Requisito**: Não Funcional.
+
+
