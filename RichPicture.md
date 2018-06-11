@@ -25,8 +25,8 @@ Data|Autor(es)|Descrição|Versão
 4.6. [Usuário v1.0](#46-usuário-v20)<br />
 4.7. [Usuário Comerciante v10](#47-usuárioComerciante-v1.0)<br />
 4.8. [Monetização v1.0](#48-monetização-v10)<br />
-4.9.1 [Conta Oficial v1.0](#491-conta-oficial-v10)<br />
-4.9.2 [Shopping v1.0](#492-shopping-v10)<br />
+4.9 [Conta Oficial v1.0](#49-conta-oficial-v10)<br />
+4.10. [Shopping v1.0](#410-shopping-v10)<br />
 5. [Resultados](#5-resultados)
 6. [Conclusão](#6-conclusão)
 
@@ -69,12 +69,13 @@ Autor: Kamilla Costa
 Autora: Natália Rodrigues
 [![](http://uploaddeimagens.com.br/images/001/427/925/original/Rich_Picture_-_Monetiza%C3%A7%C3%A3o_%28Individual%29.jpg?1526902951)](http://uploaddeimagens.com.br/images/001/427/925/original/Rich_Picture_-_Monetiza%C3%A7%C3%A3o_%28Individual%29.jpg?1526902951)
 
-Autora: Gabriela Moraes
-[![](https://uploaddeimagens.com.br/images/001/455/061/original/RichPicture_Conta_Oficial.jpg?1528388870)](https://uploaddeimagens.com.br/images/001/455/061/original/RichPicture_Conta_Oficial.jpg?1528388870)
+## 4.9. Conta Oficial v1.0
+Autora: Gabriela Moraes<br>
+[![](http://uploaddeimagens.com.br/images/001/459/493/original/foto.jpg?1528689854)](http://uploaddeimagens.com.br/images/001/459/493/original/foto.jpg?1528689854)
 
-### 4.9.2. Shopping v1.0
+### 4.10. Shopping v1.0
 Autora: Gabriela Moraes
-[![](https://uploaddeimagens.com.br/images/001/455/069/original/RichPicture_shopping.JPG?1528389151)](https://uploaddeimagens.com.br/images/001/455/069/original/RichPicture_shopping.JPG?1528389151)
+[![](http://uploaddeimagens.com.br/images/001/459/498/original/foto_%281%29.jpg?1528690346)](http://uploaddeimagens.com.br/images/001/459/498/original/foto_%281%29.jpg?1528690346)
 
 ## 5. Resultados
 Requisitos levantados na Pré-Rastreabilidade com RichPicture são mostrados na tabela abaixo.
