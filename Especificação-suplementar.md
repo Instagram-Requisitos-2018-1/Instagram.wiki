@@ -6,6 +6,7 @@ Data|Autor(es)|Descrição|Versão
 18/04/2018|Gabriela Moraes, Lucas Lermen, Maria Luiza |<p align="justify">Elaborando documento|0.2
 10/06/2018|Lucas Lermen|<p align="justify">Ajustando requisitos de confiabilidade|0.3
 10/06/2018|Lucas Lermen|<p align="justify">Ajustando requisitos de usabilidade, confiabilidade, desempenho e interface|0.4
+10/06/2018|Natália Rodriges|Adicionando Resultados e Conclusão|0.5
 
 1. [Introdução](#1-introdução)    
 1.1. [Finalidade](#11-finalidade)    
@@ -37,7 +38,9 @@ Data|Autor(es)|Descrição|Versão
 8. [Interfaces](#8-interfaces)  
 8.1. [Interfaces de Usuário](#81-interfaces-de-usuário)  
 8.2. [Interfaces de Hardware](#82-interfaces-de-hardware)  
-8.3. [Interfaces de Software](#83-interfaces-de-software)  
+8.3. [Interfaces de Software](#83-interfaces-de-software)
+9. [Resultados](#9-resultados)
+10. [Conclusão](#10-conclusão)
 
 ## 1. Introdução
 <p align="justify">O presente busca identificar requisitos que não são tratados diretamente nas especificações de caso de uso, como requisitos não funcionais, requisitos legais e reguladores, atributos de qualidade, requisitos de compatibilidade e restrições de design entre outros requisitos do aplicativo Instagram.
@@ -143,4 +146,21 @@ O documento está organizado da seguinte maneira:
 - IOS 9.0 ou superior
 - Windows Phone
 - Navegadores Web
+
+## 9. Resultados
+
+<p align="justify">Com a elaboração do documento de especificação suplementar, pudemos especificar alguns requisitos não funcionais do sistema e, assim, fazer com que os mesmos fossem registrados formalmente. Além disso, é importante ressaltar que foi necessário o retorno à fase de elicitação para elicitar requisitos que ainda não tinham sido identificados, eles estão apresentados a seguir:</p>
+
+Requisito|Tipo
+-|-
+Confiabilidade|Não Funcional
+Desempenho|Não Funcional
+Suportabilidade|Não Funcional
+Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line|Não Funcional
+Interface|Não Funcional
+
+# 10. Conclusão
+
+<p align="justify">A especificação suplementar é uma forma de modelar requisitos não funcionais de um software. Neste caso, conseguimos analisar e especificar requisitos não funcionais identificados no sistema estudado, o que nos deu uma visão maior da necessidade e importância dos mesmos</p>
+
 
