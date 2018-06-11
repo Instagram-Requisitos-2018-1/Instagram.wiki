@@ -12,6 +12,7 @@ Data|Autor(es)|Descrição|Versão
 08/06/2018|Lucas Penido|Adição de mais uma Argumentação sobre dinheiro|0.7
 09/06/2018|Lucas Lermen|Adição de mais uma Argumentação sobre Stories|0.8
 10/06/2018|Andrew Lucas|Adicinando Argumentação Por quê Adicionar Stories?|0.9
+11/06/2018|Andrew Lucas|Mesclando Argumentações sobre dinheiro|1.0
 
 ## Sumário
 
@@ -53,26 +54,17 @@ Data|Autor(es)|Descrição|Versão
 [![](https://uploaddeimagens.com.br/images/001/410/895/full/Argumentacao-diferencial.png?1525959086)](https://uploaddeimagens.com.br/images/001/410/895/full/Argumentacao-diferencial.png?1525959086) 
 
 ### 4.2. Argumentação Dinheiro
-1.
+
 - i(p1): Comerciantes se beneficiam da aplicação promovendo seus produtos através de anúncios.
-- i(p2): Usuários não gostam de excesso de anúncios.
+- i(p2): As pessoas não gostam de anúncios, e quando os veem os ignoram.
 - i(p3): Usuários influenciadores, divulgam produtos de empresas, através de suas postagens.
 - i(p4): Pessoas são influenciadas a comprarem produtos que influenciadores usam.
 - i(p5): Comerciantes pagam para o Instagram, para aumentar o alcance do anúncio.
-- i(p6): O Instagram é um meio de movimentar o mercado online
+- i(p6): Agora é mais fácil comprar pelo Instagram já que é possível acessar o preço, o produto e compra-lo, direto de um post sem sair da aplicação
+- i(p7): O Instagram é um meio de movimentar o mercado online
 
-[![](https://uploaddeimagens.com.br/images/001/410/902/original/Argumentacao-dinheiro.png?1525959309)](https://uploaddeimagens.com.br/images/001/410/902/original/Argumentacao-dinheiro.png?1525959309) 
+[![](https://uploaddeimagens.com.br/images/001/459/703/original/Argumentacao-dinheiro-Page-1.png?1528724551)](https://uploaddeimagens.com.br/images/001/459/703/original/Argumentacao-dinheiro-Page-1.png?1528724551) 
 
-2.
-- i(p1): Não é possível ganhar dinheiro no Instagram.
-- i(p2): As pessoas não gostam de anúncios, e quando os veem os ignoram.
-- i(p3): Várias empresas têm procurado usuários famosos do Instagram para divulgarem seus produtos.
-- i(p4): As pessoas se sentem mais influenciadas a comprar determinado produto vendo que os influenciadores também usam.
-- i(p5): Agora é mais fácil comprar pelo Instagram já que é possível acessar o preço, o produto e compra-lo, direto de um post sem sair da aplicação
-
-
-
-[![](http://uploaddeimagens.com.br/images/001/457/705/original/Argumenta%C3%A7%C3%A3oDinheiro.png?1528512827)](http://uploaddeimagens.com.br/images/001/457/705/original/Argumenta%C3%A7%C3%A3oDinheiro.png?1528512827)
 
 ### 4.3. Argumentação Por quê Web?
 - i(p1): A versão mobile abrange as necessidades de todos usuários.
