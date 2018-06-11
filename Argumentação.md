@@ -13,6 +13,7 @@ Data|Autor(es)|Descrição|Versão
 09/06/2018|Lucas Lermen|Adição de mais uma Argumentação sobre Stories|0.8
 10/06/2018|Andrew Lucas|Adicinando Argumentação Por quê Adicionar Stories?|0.9
 11/06/2018|Andrew Lucas|Mesclando Argumentações sobre dinheiro|1.0
+11/06/2018|Andrew Lucas|Mesclando Argumentações sobre Stories|1.1
 
 ## Sumário
 
@@ -31,7 +32,6 @@ Data|Autor(es)|Descrição|Versão
 4.9. [Argumentação Postagens de Texto](#49-argumentação-postagens-de-texto)<br>
 4.10. [Argumentação Estatísticas de perfis do Instagram](#410-argumentação-estatísticas-de-perfil-do-instagram)
 4.11. [Argumentação  Funcionalidade Shopping](#411-argumentação-funcionalidade-shopping)<br>
-4.12. [Argumentação Por quê Adicionar Stories?](#412-argumentação-Por-quê-adicionar-stories?)<br>
 5. [Conclusão](#5-conclusão)
 
 ## 1. Introdução
@@ -82,24 +82,22 @@ Data|Autor(es)|Descrição|Versão
 [![](https://uploaddeimagens.com.br/images/001/410/935/original/Argumentacao-direct.png?1525960824)](https://uploaddeimagens.com.br/images/001/410/935/original/Argumentacao-direct.png?1525960824)
 
 ### 4.5. Argumentação Stories
-1.
-- i(p1): É um diferencial para a aplicação, as pessoas gostam de inovação.
-- i(p2): Já existem outros aplicativos que oferecem as mesmas funcionalidades.
-- i(p3): Usuários já acostumados com a aplicação podem não gostar das novas funcionalidades.
-- i(p4): Tantas funcionalidades podem confundir os usuários.
-- i(p5): Facilita o compartilhamento da vida cotidiana, por serem postagens de rápida duração.
-- i(p6): Oferece outra forma de utilização da aplicação.
-- i(p7): Integrado ao conjunto de funcionalidades já existentes, a funcionalidade concentraria as atividades dos usuários no aplicativo.
 
-[![Stories](http://uploaddeimagens.com.br/images/001/427/970/original/Stories.jpg?1526904635)](http://uploaddeimagens.com.br/images/001/427/970/original/Stories.jpg?1526904635)
+- i(p1): Adicionar stories ao Instagram, é um diferencial que atrairia mais usuários ao aplicativo.
+- i(p2): Já existem outros aplicativos que oferecem essa funcionalidade e já possuem milhões de usuários.
+- i(p3): Usuários não gostam ou não podem ter aplicativos diferentes em seus smartphones.
+- i(p4): O Snapchat oferece somente os stories aos usuários.
+- i(p5): Com o stories no Instagram, os usuários não precisam de outro aplicativo para usar essa funcionalidade.
+- i(p6) – Postar fotos apenas por 24h pode ser uma adição interessante para o usuário.
+- i(p7): Oferece outra forma de utilização da aplicação.
+- i(p8): Usuários já acostumados com a aplicação podem não gostar das novas funcionalidades.
+- i(p9): Tantas funcionalidades podem confundir os usuários.
+- i(p10) – Não haveria necessidade dessa funcionalidade já que podem ser postadas fotos e vídeos permanentemente no perfil do usuário.
+- i(p11): Facilita o compartilhamento da vida cotidiana, por serem postagens de rápida duração.
+- i(p12) – Se o usuário não quiser lotar o perfil com fotos ou vídeos desnecessários ele pode se utilizar dessa -ferramenta.
+- i(p13) – Além disso faz com que os seguidores não sejam necessariamente obrigados a ver as postagens, apenas se tiverem interesse.
 
-2.
-- i(p1) – Postar fotos apenas por 24h pode ser uma adição interessante para o usuário.
-- i(p2) – Não haveria necessidade dessa funcionalidade já que podem ser postadas fotos e vídeos permanentemente no perfil do usuário.
-- i(p3) – Se o usuário não quiser lotar o perfil com fotos ou vídeos  desnecessários ele pode se utilizar dessa ferramenta.
-- i(p4) – Além disso faz com que os seguidores não sejam necessariamente obrigados a ver as postagens, apenas se tiverem interesse.
-
-[![Stories](https://uploaddeimagens.com.br/images/001/458/203/original/Modelo_Ace_Stories.png?1528570186)](https://uploaddeimagens.com.br/images/001/458/203/original/Modelo_Ace_Stories.png?1528570186)
+[![Stories](https://uploaddeimagens.com.br/images/001/459/748/original/Argumentacao-Stories-Page-1.png?1528726414)](https://uploaddeimagens.com.br/images/001/459/748/original/Argumentacao-Stories-Page-1.png?1528726414)
 
 ### 4.6. Argumentação Perfis Públicos e Privados
 - i(p1): Não é necessária a diferenciação de perfis, se a pessoa se cadastrou, ela deve ter consciência de que todos os usuários poderão ver suas postagens.
@@ -150,16 +148,6 @@ Data|Autor(es)|Descrição|Versão
 - i(p4):Essa funcionalidade facilita a compra de produtos, pois o usuário consegue visualizar e ser redirecionado para a compra direto pelo Instagram 
 
 [![](https://uploaddeimagens.com.br/images/001/429/432/original/Argumentacao3.jpg?1526950354)](https://uploaddeimagens.com.br/images/001/429/432/original/Argumentacao3.jpg?1526950354)
-
-### 4.12. Argumentação Por quê Adicionar Stories?
-- i(p1): Adicionar stories ao Instagram, atrairia mais usuários ao aplicativo. 
-- i(p2): O Snapchat já possui essa funcionalidade e já possui milhões de usuários.
-- i(p3): Usuários não gostam ou não podem ter aplicativos diferentes em seus smartphones.
-- i(p4): O Snapchat oferece somente os stories aos usuários. 
-- i(p5): Com o stories no Instagram, os usuários não precisam de outro aplicativo para usar
-essa funcionalidade.
-
-[![](https://uploaddeimagens.com.br/images/001/459/082/full/DeepinScrot-2545.png?1528659088)](https://uploaddeimagens.com.br/images/001/459/082/full/DeepinScrot-2545.png?1528659088)
 
 ## 5. Conclusão
 <p align="justify">Foi importante para a solução de conflitos sobre temas relevantes do domínio em questão. A argumentação se mostrou uma arma poderosa para conflitos de argumentos de um determinado tema.<p />
