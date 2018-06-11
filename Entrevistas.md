@@ -4,14 +4,16 @@ Data|Autor(es)|Descrição|Versão
 -|-|-|-
 30/05/2018|Natália Rodrigues|Adicionando Entrevista Sobre Comércio e Monetização|0.1
 08/06/2018|Natália Rodrigues|Adicionando Introdução, Objetivos, Metodologia e Conclusão|0.2
+10/06/2018|Natália Rodrigues|Adicionando Resultados|0.3
 
 ## Sumário
 
 1. [Introdução](#1-introdução)  
 2. [Objetivos](#2-objetivos)  
 3. [Metodologia](#3-metodologia)  
-4. [Entrevista](#4-entrevista)<br/>
-5. [Conclusão](#5-conclusão)
+4. [Entrevista](#4-entrevista)<br>
+5. [Resultados](#5-resultados)
+6. [Conclusão](#6-conclusão)
 
 ## 1. Introdução
 
@@ -126,7 +128,13 @@ ___
 
 ___
 
-## 5. Conclusão
+## 5. Resultados
+<p align="justify">A realização da entrevista possibilitou a elicitação de um requisito importante para o comércio no sistema:</p>
+
+Requisito|Tipo
+Patrocinar Postagem|Funcional
+
+## 6. Conclusão
 <p align="justify">A partir das respostas obtidas depois de entrevistar alguns usuários do Instagram, pôde-se notar a grande participação do comércio no ambiente da aplicação. Mesmo usuários não tão influenciáveis já compraram por influência do Instagram, isso reafirma a importância de funcionalidades que atendam às necessidades das pessoas que se beneficiam do comércio on-line pela aplicação, assim como de funcionalidades inovadoras que agregam valor à aplicação e satisfazem aos ​stakeholders 
 ​ do ambiente comercial. Um exemplo seria a funcionalidade lançada recentemente no Brasil “Instagram Shopping”, que permite a marcação de preços de itens presentes nas publicações, o que facilita a vida tanto de quem quer vender quanto de quem quer comprar.<p />
 
