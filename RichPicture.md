@@ -23,10 +23,9 @@ Data|Autor(es)|Descrição|Versão
 4.4. [Postagem v2.0](#44-postagem-v20)<br />
 4.5. [Postagem v3.0](#45-postagem-v30)<br />
 4.6. [Usuário v1.0](#46-usuário-v20)<br />
-4.7. [Usuário Comerciante v10](#47-usuárioComerciante-v1.0)<br />
-4.8. [Monetização v1.0](#48-monetização-v10)<br />
-4.9 [Conta Oficial v1.0](#49-conta-oficial-v10)<br />
-4.10. [Shopping v1.0](#410-shopping-v10)<br />
+4.7. [Monetização v1.0](#47-monetização-v10)<br />
+4.8 [Conta Oficial v1.0](#48-conta-oficial-v10)<br />
+4.9. [Shopping v1.0](#49-shopping-v10)<br />
 5. [Resultados](#5-resultados)
 6. [Conclusão](#6-conclusão)
 
@@ -62,24 +61,20 @@ Autore(s): Maria Luiza, Andrew, Natália, Gabriela e Kamilla
 Autore(s): Maria Luiza, Gabriela e Andrew
 [![](https://uploaddeimagens.com.br/images/001/411/033/original/Rich_Picture_-_Usu%C3%A1rio_%28v1%29.jpg?1525963835)](https://uploaddeimagens.com.br/images/001/411/033/original/Rich_Picture_-_Usu%C3%A1rio_%28v1%29.jpg?1525963835)
 
-### 4.7. Usuário Comerciante v1.0
-Autor: Kamilla Costa
-
-### 4.8. Monetização v1.0
+### 4.7. Monetização v1.0
 Autora: Natália Rodrigues
 [![](http://uploaddeimagens.com.br/images/001/427/925/original/Rich_Picture_-_Monetiza%C3%A7%C3%A3o_%28Individual%29.jpg?1526902951)](http://uploaddeimagens.com.br/images/001/427/925/original/Rich_Picture_-_Monetiza%C3%A7%C3%A3o_%28Individual%29.jpg?1526902951)
 
-## 4.9. Conta Oficial v1.0
+## 4.8. Conta Oficial v1.0
 Autora: Gabriela Moraes<br>
 [![](http://uploaddeimagens.com.br/images/001/459/493/original/foto.jpg?1528689854)](http://uploaddeimagens.com.br/images/001/459/493/original/foto.jpg?1528689854)
 
-### 4.10. Shopping v1.0
+### 4.9. Shopping v1.0
 Autora: Gabriela Moraes
 [![](http://uploaddeimagens.com.br/images/001/459/498/original/foto_%281%29.jpg?1528690346)](http://uploaddeimagens.com.br/images/001/459/498/original/foto_%281%29.jpg?1528690346)
 
 ## 5. Resultados
-Requisitos levantados na Pré-Rastreabilidade com RichPicture são mostrados na tabela abaixo.
-
+<p align="justify">Ao todo, foram elaborados 9 RichPictures, com focos em diversos temas e cenários que ocorrem no domínio do Instagram.</p>
 
 ## 6. Conclusão
 <p align="justify">Através do RichPicture conseguimos compreender melhor o domínio em que serão levantados os requisitos e  várias funcionalidades foram destacadas desde a Pré Rastreabilidade. Isso mostrou que apesar do RichPicture não ser uma técnica complexa, ela é poderosa para entender o contexto de um determinado domínio de forma fácil e rápida.</p>
