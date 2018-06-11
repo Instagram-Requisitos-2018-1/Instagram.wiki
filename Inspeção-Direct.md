@@ -40,7 +40,6 @@
 |||
 |--|--|
 |**Descrição**|Esta funcionalidade é responsável por mandar mensagens a outro usuário da aplicação Instagram|
-|**Tipo de Requisito**|Não Funcional|
 |**Atores**|Usuário|
 |**Pré-condições**|Usuário estar logado na aplicação <br> Usuário estar conectado à internet <br> Usuário estar inserido em um grupo na aplicação|
 |**Pós-condições**|Usuário consegue se comunicar com outro usuário|
@@ -66,8 +65,6 @@ O Usuário deve clicar no ícone do direct -> O Usuário clica no ícone do dire
 5.O sistema encaminha mensagem ao usuário selecionado.<br>
 - Retirando uso de termos 'se' e 'se não'.
 - Numerando passos do fluxo.
-- Implementado indicação de requisito não funcional na tabela: <br>
-**Tipo de Requisito**: Não Funcional.
 
 ----------------------------------------------------------------------------------------------------------------
 ## [UC06 - Enviar Foto/Vídeo](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Direct#uc06----enviar-foto)
@@ -93,7 +90,6 @@ O Usuário deve clicar no ícone do direct -> O Usuário clica no ícone do dire
 |||
 |--|--|
 |**Descrição**|Esta funcionalidade é responsável por enviar foto a outro usuário por meio do direct na aplicação Instagram|
-|**Tipo de Requisito**|Não Funcional|
 |**Atores**|Usuário|
 |**Pré-condições**|Usuário estar logado na aplicação <br> Usuário estar conectado à internet|
 |**Pós-condições**|Usuário consegue enviar uma foto a outro usuário|
@@ -115,7 +111,3 @@ O Usuário deve clicar ou pesquisar pelo usuário que deseja enviar a foto na p�
 - Implementação de um passo de finalização no caso de uso: 4 - Usuário é direcionado para o feed inicial do aplicação.
 - Retirado uso de termos 'se' e 'se não': <br>
 - Numerando passos do fluxo.<br>
-- Implementado indicação de requisito não funcional na tabela: <br>
-**Tipo de Requisito**: Não Funcional.
-
-
