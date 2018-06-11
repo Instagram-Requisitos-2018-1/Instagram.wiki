@@ -52,7 +52,12 @@ Data|Autor(es)|Descrição|Versão
 [![1](https://uploaddeimagens.com.br/images/001/437/890/original/StoryTelling.jpg?1527383249)](https://uploaddeimagens.com.br/images/001/437/890/original/StoryTelling.jpg?1527383249)
 
 ## 5. Resultados
-<p align="justify"></p>
+<p align="justify">Com a elaboração dos StoryTelling's exibidos, pudemos levantar os requisitos exibidos na tabela a seguir:</p>
+
+Requisito|Tipo
+-|-
+Ter estatísticas em perfil comercial|Funcional
+Postar Stories|Funcional
 
 ## 6. Conclusão
 <p align="justify">Com os cenários aqui ilustrados, pudemos elicitar requisitos e obter um entendimento maior acerca da aplicação, o que nos fornece uma maior habilidade na análise do sistema como um todo.<p />
