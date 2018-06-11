@@ -2,7 +2,7 @@
 
 [![logo](http://uploaddeimagens.com.br/images/001/426/581/original/5f985eba3b772bb48b5e8f38a3ebc377.png?1526775333)](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki)
 
-#### [_Baseline_ de Requisitos](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Baseline-de-Requisitos)
+<h3 align="center"><a href="https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Baseline-de-Requisitos"><i>Baseline</i> de Requisitos</a></h3>
 
 #### Módulo 2 - Pré-Rastreabilidade
 - [:art: RichPicture](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/RichPicture)
@@ -10,7 +10,7 @@
  Argumentação](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Argumentação)
 
 #### Módulo 3 
-#### Elicitação
+##### Elicitação
 
 - [:pencil: Questionário](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Questionário)
 - [:heavy_check_mark: Análise de Protocolo](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Análise-de-Protocolo)
@@ -19,7 +19,7 @@
 - [:speech_balloon: Brainstorming / :eyes: Observação / :thought_balloon: Introspecção](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Brainstorming-Observação-Introspecção)
 - [:iphone: Protótipo](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Protótipo)
 
-#### Priorização 
+##### Priorização 
 - [:pushpin: MoSCoW](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/MoSCoW)
 - [:clipboard: First Things First](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/First-Things-First)
 - [:books: ROI](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/ROI)
