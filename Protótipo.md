@@ -11,9 +11,9 @@
 2. [Objetivos](#2-objetivos)  
 3. [Metodologia](#3-metodologia)  
 4. [Protótipo](#4-protótipo)<br />
-4.1. [Funcionalidade de Pintar Foto](#41-funcionalidade-de-pintar-foto)<br />
-4.2. [Funcionalidade de Remover Mancha](#42-funcionalidade-de-remover-mancha)<br />
-4.3. [Funções Diversas](#43-funções-diversas)<br />
+4.1. [Funções Diversas](#41-funções-diversas)<br />
+4.2. [Funcionalidade de Pintar Foto](#42-funcionalidade-de-pintar-foto)<br />
+4.3. [Funcionalidade de Remover Mancha](#43-funcionalidade-de-remover-mancha)<br />
 5. [Resultados](#5-resultados)  
 6. [Conclusão](#6-conclusão)  
 
@@ -31,16 +31,16 @@
 <p align="justify">Inicialmente, foi realizada uma pergunta no questionário sobre uma funcionalidade nova que poderia ser aplicada no aplicativo, que seria a funcionalidade de Photoshop. Então foi realizado um protótipo de como poderia ser esta funcionalidade dentro do aplicativo.
 
 ## 4. Protótipo
-### 4.1. Funcionalidade de Pintar Foto
-[![](https://uploaddeimagens.com.br/images/001/458/102/original/Fun%C3%A7%C3%A3o-_pintar.png?1528564224)](https://uploaddeimagens.com.br/images/001/458/102/original/Fun%C3%A7%C3%A3o-_pintar.png?1528564224)
-
-### 4.2. Funcionalidade de Remover Manchas
-[![](https://uploaddeimagens.com.br/images/001/458/103/original/Fun%C3%A7%C3%A3o-Remo%C3%A7%C3%A3o_de_manchas.png?1528564250)](https://uploaddeimagens.com.br/images/001/458/103/original/Fun%C3%A7%C3%A3o-Remo%C3%A7%C3%A3o_de_manchas.png?1528564250)
-
-### 4.3. Funções Diversas
+### 4.1. Funções Diversas
 1            | 2
 :-------------------------:|:-------------------------:
 ![](https://uploaddeimagens.com.br/images/001/458/105/original/Photoshop.png?1528564293) | ![](https://uploaddeimagens.com.br/images/001/458/106/original/Photoshop-1.png?1528564314)
+
+### 4.2. Funcionalidade de Pintar Foto
+[![](https://uploaddeimagens.com.br/images/001/458/102/original/Fun%C3%A7%C3%A3o-_pintar.png?1528564224)](https://uploaddeimagens.com.br/images/001/458/102/original/Fun%C3%A7%C3%A3o-_pintar.png?1528564224)
+
+### 4.3. Funcionalidade de Remover Manchas
+[![](https://uploaddeimagens.com.br/images/001/458/103/original/Fun%C3%A7%C3%A3o-Remo%C3%A7%C3%A3o_de_manchas.png?1528564250)](https://uploaddeimagens.com.br/images/001/458/103/original/Fun%C3%A7%C3%A3o-Remo%C3%A7%C3%A3o_de_manchas.png?1528564250)
 
 ## 5. Resultados
 <p align="justify">Foram feitos dois exemplos de funcionalidades e um menu com funcionalidade que poderiam ter no Photoshop que poderia ser implementado no Instagram, já que muitas pessoas responderam no questionário que facilitaria o uso do Instagram se já tivesse uma funcionalidade de Photoshop no aplicativo.<p />
