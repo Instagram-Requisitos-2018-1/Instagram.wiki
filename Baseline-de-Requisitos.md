@@ -4,7 +4,7 @@ R001|Realizar Login |Funcional
 R002|Recomendar seguidores|Funcional
 R003|Divulgar através da funcionalidade shopping|Funcional
 R004|Usabilidade|Não Funcional
-R005|Poratbilidade (Sistema Mobile)|Não Funcional
+R005|Portabilidade (Sistema Mobile)|Não Funcional
 R006|Portabilidade (Sistema Web)|Não Funcional
 R007|Usabilidade|Não Funcional
 R008|Editar Perfil|Funcional
