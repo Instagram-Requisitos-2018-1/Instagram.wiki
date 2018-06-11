@@ -18,6 +18,7 @@ Data|Autor(es)|Descrição|Versão
 25/04/2018|Natália Rodrigues|<p align="justify">Desenvolvimento do critério de aceitação de: tirar foto|1.3
 25/04/2018|Andrew Lucas|<p align="justify">Adicionanado imagens da planilha de Backlog do Produto à Wiki|1.4
 25/04/2018|Maria Luiza|<p align="justify">Desenvolvimento da metodologia, resultados e conclusão|1.5
+10/06/2018|Natália Rodrigues|Adicionando requisitos elicitados nos resultados|1.6
 
 ## Sumário
 1. [Introdução](#1-introdução)  
@@ -72,6 +73,21 @@ Data|Autor(es)|Descrição|Versão
 |US11|3|Alterar perfil (CRUD de perfil)|
 |US12|3|Alterar perfil (CRUD de perfil)|
 |US13|2|Alterar perfil (CRUD de perfil)|
+
+<p align="justify">É importante citar que, com a criação do <i>product backlog</i>, foi-se necessário que se voltasse à fase de elicitação, para levantar requisitos que não existiam na <i>baseline</i> de requisitos, sã foram eles:</p>
+
+Requisito|Tipo
+-|-
+Cadastrar utilizando os dados da minha conta Facebook|Funcional
+Realizar login utilizando o Facebook|Funcional
+Visualizar perfil|Funcional
+Cortar meus vídeos|Funcional
+Escolher uma capa para o vídeo|Funcional
+Desativar os comentários em minhas postagens|Funcional
+Adicionar adesivos ao stories|Funcional
+Adicionar textos ao stories |Funcional
+Receber mensagem de marcação nos stories|Funcional
+Associar a pesquisa do aplicativo para iniciar uma conversa|Funcional
 
 ## 6. Conclusão
 <p align="justify">Obtivemos 80 Histórias de Usuário com seus respectivos critérios de aceitação e o planejamento da Sprint 1.
