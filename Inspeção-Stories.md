@@ -38,7 +38,6 @@
 |||
 |--|--|
 |**Descrição**|Este caso de uso permite ao usuário personalizar foto/vídeo capturado para stories|
-|**Tipo de Requisito**|Não Funcional|
 |**Atores**|Usuário|
 |**Pré-condições**|O usuário deve estar logado na aplicação e deve ter capturado uma foto/vídeo|
 |**Pós-condições**|O usuário terá sua foto/vídeo personalizado com filtros ou adesivos|
@@ -63,8 +62,6 @@ O usuário conclui e personalização ->  O usuário conclui a edição com suce
 - Retirando uso dos termos 'pode' e 'se': <br>
 - Retirando redundancia do passo 9 do fluxo principal: <br>
 O usuário pode mover itens adicionados para a lixeira para removê-los -> O usuário move ou não itens adicionados para a lixeira para retirar da foto/vídeo utilizado.
-- Implementado indicação de requisito não funcional na tabela: <br>
-**Tipo de Requisito**: Não Funcional.
 
 ----------------------------------------------------------------------------------------------------------------
 ## [UC08 - Visualizar Stories Publicado](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Stories#uc08---visualizar-stories-publicado)
@@ -89,7 +86,6 @@ O usuário pode mover itens adicionados para a lixeira para removê-los -> O usu
 |||
 |--|--|
 |**Descrição**|Este caso de uso permite ao usuário visualizar seus stories publicados nas últimas 24h|
-|**Tipo de Requisito**|Não Funcional|
 |**Atores**|Usuário|
 |**Pré-condições**|O usuário deve estar logado na aplicação e deve ter publicado um stories|
 |**Pós-condições**|O usuário poderá visualizar os stories publicados nas últimas 24h|
@@ -108,7 +104,4 @@ O sistema permite que o usuário possa visualizar seus stories publicados nas ú
 O usuário visualiza seus stories publicados nas últimas 24h -> O sistema exibe todos os stories publicados pelo usuário <br>
 - Retirando passo do fluxo Alternativo:<br>
 FA01 - Ver Quem Visualizou Stories Publicado [UC09]<br>
-- Implementado indicação de requisito não funcional na tabela: <br>
-**Tipo de Requisito**: Não Funcional.
-
 
