@@ -6,6 +6,7 @@ Data|Autor(es)|Descrição|Versão
 24/05/2018|Kamilla Costa|Adicionando StoryTelling Stories|0.2
 26/05/2018|Maria Luiza|Adicionando StoryTelling Interação|0.3
 29/05/2018|Natália Rodrigues|Adicionando Introdução, Objetivos, Metodologia e Conclusão|0.4
+10/06/2018|Natália Rodrigues|Adicionando Resultados|0.5
 
 ## Sumário
 
@@ -16,7 +17,8 @@ Data|Autor(es)|Descrição|Versão
 4.1. [StoryTelling - Divulgação ](#41-storytelling---divulgação)<br />
 4.2. [StoryTelling - Stories](#42-storytelling---stories)<br />
 4.3. [StoryTelling - Interação](#43-storytelling---interação)<br />
-5. [Conclusão](#5-conclusão)
+5. [Resultados](#5-resultados)
+6. [Conclusão](#6-conclusão)
 
 ## 1. Introdução
 
@@ -49,6 +51,9 @@ Data|Autor(es)|Descrição|Versão
 
 [![1](https://uploaddeimagens.com.br/images/001/437/890/original/StoryTelling.jpg?1527383249)](https://uploaddeimagens.com.br/images/001/437/890/original/StoryTelling.jpg?1527383249)
 
-## 5. Conclusão
+## 5. Resultados
+<p align="justify"></p>
+
+## 6. Conclusão
 <p align="justify">Com os cenários aqui ilustrados, pudemos elicitar requisitos e obter um entendimento maior acerca da aplicação, o que nos fornece uma maior habilidade na análise do sistema como um todo.<p />
 
