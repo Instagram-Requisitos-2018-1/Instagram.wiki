@@ -159,7 +159,7 @@ Suportabilidade|Não Funcional
 Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line|Não Funcional
 Interface|Não Funcional
 
-# 10. Conclusão
+## 10. Conclusão
 
 <p align="justify">A especificação suplementar é uma forma de modelar requisitos não funcionais de um software. Neste caso, conseguimos analisar e especificar requisitos não funcionais identificados no sistema estudado, o que nos deu uma visão maior da necessidade e importância dos mesmos</p>
 
