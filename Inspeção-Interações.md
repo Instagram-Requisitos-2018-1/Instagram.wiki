@@ -25,6 +25,18 @@
 |**Pós-condições**|O usuário vizualiza uma postagem e pode interagir com ela.|
 |**Fluxo principal**|[FP01] Este fluxo se inicia quando o usuário deseja visualizar uma publicação:<br>1. O usuário abre o aplicativo<br>2.Postagens são exibidas no Feed por meio do sistema.|
 |**Fluxo Alternativo**|**[FA01] - Usuário vizualiza postagem por meio de uma notificação.<br>[FA02] - Usuário vizualiza postagem por meio do Explorar.<br> [FE01] - Caso usuário não esteja conectado a internet não será possivel que o sistema exiba as novas postagens uma vez que não poderá ser atualizado.|
+
+## Análise da atualização de inspeção realizada
+Ao aplicar o método gerencial de reunião(Inspeção) ou seja uma estratégia de verificação,foi possível realizar a avaliação para descobrir defeitos existentes antes do sistema ser testado, definindo assim quais pontos estavam inconsistentes e como foram solucionados.  
+
+**Soluções implementadas:** <br>
+- Alteração da utilização de voz passiva para voz ativa em pré condições na frase: <br>
+O usuário deve estar logado na aplicação e ter acesso a internet -> O usuário estar logado na aplicação e ter acesso a internet.<br>
+- Implementação do fluxo Alternativo quando se deseja vizualizar uma postagem por meio do explorar: <br>
+[FA02] - Usuário vizualiza postagem por meio do Explorar.<br>
+- Implementado indicação de requisito não funcional na tabela: <br>
+**Tipo de Requisito**: Não Funcional.
+
 ----------------------------------------------------------------------------------------------------------------
 
 ## [UC09 - Salvar publicação](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Intera%C3%A7%C3%A3o-com-Publica%C3%A7%C3%A3o#uc09---salvar-publica%C3%A7%C3%A3o)
