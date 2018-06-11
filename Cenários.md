@@ -2,21 +2,22 @@
 
 Data|Autor(es)|Descrição|Versão
 -|-|-|-
-07/04/2018|Andrew Lucas|<p align="justify">Adicionado cenário “Editar foto ou vídeo”|--
-08/04/2018|Maria Luiza|<p align="justify">Cenário "Postar foto ou vídeo", "Interação com Publicações" e "Tirar Foto ou Vídeo"|--
-08/04/2018|Kamilla Costa|<p align="justify">Adicionando cenários: “Explorar”, “Pesquisar”, “Comentar”.|--
-08/04/2018|Natália Rodrigues|Adicionando cenários “Salvar”, “Cadastro”, “Explorar”, “Pesquisa”, “Postar Stories”, “Realizar Transmissão ao Vivo”|--
-08/04/2018|Gabriela Moraes|<p align="justify">Adicionando cenário “Curtir” e "Compartilhar"|--
-08/04/2018|Natália Rodrigues|Refatorando cenários|1.0
-10/04/2018|Andrew Lucas|<p align="justify">Adicionado Cenários: criar grupo no direct, responder story, verificar quem visualizou o story, Deletar Story, Compartilhar story como postagem, Salvar story no dispositivo antes de postar, Salvar story postado no dispositivo, Compartilhar um Story no Direct, Compartilhar o Story no Facebook, Reportar story e Enviar foto ou vídeo que desaparece|--
-10/04/2018|Kamilla Costa|<p align="justify">Adicionado Cenários: adicionar story aos destaques, seguir outro usuário,Visualizar stories, adicionar uma bio ao perfil, alterar senha, alterar foto de perfil.|--
-10/04/2018|Natália Rodrigues|Refatorando cenários (contextos mobile e web)|--
-10/04/2018|Maria Luiza|<p align="justify">Adicionando cenários: “Atualizar dados pessoais no perfil”,”Alterar privacidade do perfil”,”Sair do Instagram”,”Apagar histórico de busca”,”Excluir comentário”,”Deixar de seguir um usuário”,”Seguir Hashtag”,”Deixar de seguir hashtag”,”Enviar comentário ao Instagram”, “Relatar problema ao Instagram”, “Remover marcação”, “Ver fotos marcadas”, “Arquivar fotos ou vídeos”, “Ver fotos ou vídeos arquivados”, “Ver local original de foto ou vídeos arquivados”|--
-10/04/2018|Natália Rodrigues|<p align="justify">Adicionando cenários “Encontrar Pessoas”, “Conectar ao Facebook”, “Conectar Contatos”, “Encontrar Amigos do Facebook”, “Encontrar Contatos”, “Editar Perfil”, “Adicionar Foto do Perfil”, “Alterar Nome de Usuário” e “Adicionar Número de Telefone”|--
-10/04/2018|Gabriela Moraes|<p align="justify">Adicionando cenários: "Iniciar Live", "Salvar Live na galeria", "Compartilhar Live nos stories", "Descartar Live", "Visualizar Live", "Comentar em uma Live", "Curtir uma Live", "Iniciar uma Live com um amigo", "Remover amigo da Live em conjunto", "Solicitar participação na Live de um amigo" e "Desativar notificação de início de uma Live"|--
-11/04/2018|Lucas Penido|<p align="justify">Inserindo Introdução, propósito, escopo, objetivos, metodologia, resultados e conclusões|--
-13/04/2018|Lucas Lermen|<p align="justify">Adicionando cenários: “Silenciar Direct”, “Enviar imagem ou vídeo no Direct ”, “Ver se a mensagem no Direct foi visualizada”, “Visualizar os participantes de uma conversa no Direct”, “Reportar Direct”, “Visualizar notificação de stories no Direct”|--
-09/06/2018|Lucas Penido|<p align="justify">Adicionando cenários: “Excluir uma postagem”, “Compartilhar uma postagem com outras redes sociais”, “Curtir mensagem no Direct”, “Gerenciar atividade do status do Direct”, “Ver se um usuário está digitando no Direct”, “Bloquear um perfil”, “Selecionar usuário para iniciar chat”.(Cenários criados em 11/04/2018)|--
+07/04/2018|Andrew Lucas|<p align="justify">Adicionado cenário “Editar foto ou vídeo”|0.1
+08/04/2018|Maria Luiza|<p align="justify">Cenário "Postar foto ou vídeo", "Interação com Publicações" e "Tirar Foto ou Vídeo"|0.2
+08/04/2018|Kamilla Costa|<p align="justify">Adicionando cenários: “Explorar”, “Pesquisar”, “Comentar”.|0.3
+08/04/2018|Natália Rodrigues|Adicionando cenários “Salvar”, “Cadastro”, “Explorar”, “Pesquisa”, “Postar Stories”, “Realizar Transmissão ao Vivo”|0.4
+08/04/2018|Gabriela Moraes|<p align="justify">Adicionando cenário “Curtir” e "Compartilhar"|0.5
+08/04/2018|Natália Rodrigues|Refatorando cenários|0.6
+10/04/2018|Andrew Lucas|<p align="justify">Adicionado Cenários: criar grupo no direct, responder story, verificar quem visualizou o story, Deletar Story, Compartilhar story como postagem, Salvar story no dispositivo antes de postar, Salvar story postado no dispositivo, Compartilhar um Story no Direct, Compartilhar o Story no Facebook, Reportar story e Enviar foto ou vídeo que desaparece|0.7
+10/04/2018|Kamilla Costa|<p align="justify">Adicionado Cenários: adicionar story aos destaques, seguir outro usuário,Visualizar stories, adicionar uma bio ao perfil, alterar senha, alterar foto de perfil.|0.8
+10/04/2018|Natália Rodrigues|Refatorando cenários (contextos mobile e web)|0.9
+10/04/2018|Maria Luiza|<p align="justify">Adicionando cenários: “Atualizar dados pessoais no perfil”,”Alterar privacidade do perfil”,”Sair do Instagram”,”Apagar histórico de busca”,”Excluir comentário”,”Deixar de seguir um usuário”,”Seguir Hashtag”,”Deixar de seguir hashtag”,”Enviar comentário ao Instagram”, “Relatar problema ao Instagram”, “Remover marcação”, “Ver fotos marcadas”, “Arquivar fotos ou vídeos”, “Ver fotos ou vídeos arquivados”, “Ver local original de foto ou vídeos arquivados”|1.0
+10/04/2018|Natália Rodrigues|<p align="justify">Adicionando cenários “Encontrar Pessoas”, “Conectar ao Facebook”, “Conectar Contatos”, “Encontrar Amigos do Facebook”, “Encontrar Contatos”, “Editar Perfil”, “Adicionar Foto do Perfil”, “Alterar Nome de Usuário” e “Adicionar Número de Telefone”|1.1
+10/04/2018|Gabriela Moraes|<p align="justify">Adicionando cenários: "Iniciar Live", "Salvar Live na galeria", "Compartilhar Live nos stories", "Descartar Live", "Visualizar Live", "Comentar em uma Live", "Curtir uma Live", "Iniciar uma Live com um amigo", "Remover amigo da Live em conjunto", "Solicitar participação na Live de um amigo" e "Desativar notificação de início de uma Live"|1.2
+11/04/2018|Lucas Penido|<p align="justify">Inserindo Introdução, propósito, escopo, objetivos, metodologia, resultados e conclusões|1.3
+13/04/2018|Lucas Lermen|<p align="justify">Adicionando cenários: “Silenciar Direct”, “Enviar imagem ou vídeo no Direct ”, “Ver se a mensagem no Direct foi visualizada”, “Visualizar os participantes de uma conversa no Direct”, “Reportar Direct”, “Visualizar notificação de stories no Direct”|1.4
+09/06/2018|Lucas Penido|<p align="justify">Adicionando cenários: “Excluir uma postagem”, “Compartilhar uma postagem com outras redes sociais”, “Curtir mensagem no Direct”, “Gerenciar atividade do status do Direct”, “Ver se um usuário está digitando no Direct”, “Bloquear um perfil”, “Selecionar usuário para iniciar chat”.(Cenários criados em 11/04/2018)|1.5
+10/06/2018|Natália Rodrigues|Refatorando Resultados|1.6
 
 
 # Sumário
@@ -126,8 +127,41 @@ Data|Autor(es)|Descrição|Versão
 - [C079 - Selecionar usuário para iniciar chat](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cen%C3%A1rio-Selecionar-usu%C3%A1rio-para-iniciar-chat)
 
 ## 5. Resultados
-<p align="justify">Com a análise feita, foram descritos 79 cenários, fazendo com que as interações feitas entre os ambientes e o sistema fosse bem compreendida.
+<p align="justify">Com a análise feita, foram descritos 79 cenários, fazendo com que as interações feitas entre os ambientes e o sistema fosse bem compreendida. Com a realização deste artefato, identificamos a necessidade de retornar à elicitação para adicionar requisitos faltantes à <i>baseline</i>. Os requisitos elicitados estão exibidos a seguir:</p>
 
+Requisito|Tipo
+-|-
+Encontrar pessoas com o Facebook|Funcional
+Encontrar pessoas com os contatos|Funcional
+Tirar uma foto ou vídeo|Funcional
+Escolher uma foto ou vídeo da galeria|Funcional
+Escolher da galeria a mídia (foto/vídeo) para postar no stories|Funcional
+Personalizar stories|Funcional
+Pesquisar usuários para enviar uma mensagem|Funcional
+Enviar notificação de mensagem|Funcional
+ver tanto a quantidade quanto quem visualizou os stories|Funcional
+Deletar stories|Funcional
+Compartilhar story como postagem|Funcional
+Salvar story no dispositivo antes de postar|Funcional
+Salvar story postado no dispositivo|Funcional
+Compartilhar Story no Facebook|Funcional
+Reportar Stories|Funcional
+Enviar foto ou vídeo que desaparece após ser visualizado|Funcional
+ Sair do Instagram(logout)|Funcional
+Apagar histórico de busca|Funcional
+Excluir comentário|Funcional
+Deixar de seguir um usuário|Funcional
+Seguir Hashtag|Funcional
+Deixar de seguir Hashtag|Funcional
+ Enviar comentário ao Instagram|Funcional
+Remover marcação|Funcional
+Ver local original das fotos ou vídeos arquivados|Funcional
+Salvar Live na galeria|Funcional
+Compartilhar Live nos stories|Funcional
+Descartar Live|Funcional
+Remover amigo da Live em conjunto|Funcional
+Solicitar participação na Live|Funcional
+Desativar notificação de início de uma Live|Funcional
 
 ## 6. Conclusão
 <p align="justify">Ao decorrer da análise dos cenários foi possível elicitar a parte comportamental do software, sua dinâmica e seu fluxo. 
