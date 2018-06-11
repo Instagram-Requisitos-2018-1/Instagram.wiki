@@ -132,6 +132,7 @@ ___
 <p align="justify">A realização da entrevista possibilitou a elicitação de um requisito importante para o comércio no sistema:</p>
 
 Requisito|Tipo
+-|-
 Patrocinar Postagem|Funcional
 
 ## 6. Conclusão
