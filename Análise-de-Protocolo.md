@@ -53,23 +53,38 @@
 ## 5. Resultados
 <p align="justify">Com a análise feita, foram realizados 5 análises de protocolo, fazendo com que as interações feitas entre o usuário e alguns fluxos de navegação fosse bem compreendidos. Os requisitos encontrados com essa técnica estão elicitados abaixo na tabela.<p />
 
-Requisitos|Tipo|Cenário
--|-|-
-Aplicar filtros no stories|Funcional|Cenário Concorrência de Stories
-Aplicar efeitos nos stories|Funcional|Cenário Concorrência de Stories
-Escolher foto/vídeo para postar no stories|Funcional|Cenário Concorrência de Stories
-Escolher foto/vídeo para postar no feed|Funcional|Cenário de Postar foto/vídeo
-Aplicar efeitos na foto/vídeo|Funcional|Cenário de Postar foto/vídeo
-Ajustar foto/vídeo|Funcional|Cenário de Postar foto/vídeo
-Adicionar legenda na postagem|Funcional|Cenário de Postar foto/vídeo
-Escolher pessoa para compartilhar postagem|Funcional|Cenário de Interação com usuários
-Criar grupo no direct|Funcional|Cenário de Direct
-Enviar foto/vídeo no direct|Funcional|Cenário de Direct
-Responder stories pelo direct|Funcional|Cenário de Direct
-Curtir mensagem|Funcional|Cenário de Direct
-Compartilhar stories|Funcional|Cenário de Direct
-Selecionar um usuário para mandar um direct|Funcional|Cenário de Direct
-Enviar stories no direct|Funcional|Cenário de Direct
+Requisito|Tipo
+-|-
+Editar Perfil|Funcional
+Pesquisar|Funcional
+Seguir Usuário|Funcional
+Postar Foto/Vídeo|Funcional
+Escolher foto/vídeo para postar no feed|Funcional
+Editar foto/vídeo|Funcional
+Aplicar efeitos na foto/vídeo|Funcional
+Ajustar foto/vídeo|Funcional
+Adicionar legenda na postagem|Funcional
+Referenciar Pessoa|Funcional
+Referenciar Lugar|Funcional
+Referenciar Hashtag|Funcional
+Compartilhar com outras redes sociais|Funcional
+Visualizar Postagem|Funcional
+Curtir Postagem|Funcional
+Comentar Postagem|Funcional
+Salvar Postagem|Funcional
+Compartilhar Postagem|Funcional
+Escolher pessoa para compartilhar postagem|Funcional
+Aplicar filtros no stories|Funcional
+Aplicar efeitos nos stories|Funcional
+Escolher foto/vídeo para postar no stories|Funcional
+Enviar Mensagem|Funcional
+Criar grupo no direct|Funcional
+Enviar foto/vídeo no direct|Funcional
+Responder stories pelo direct|Funcional
+Curtir um comentário|Funcional
+Compartilhar stories|Funcional
+Selecionar um usuário para mandar um direct|Funcional
+Enviar stories no direct|Funcional
 
 ## 6. Conclusões
 <p align="justify">Ao decorrer da análise de protocolo foi possível elicitar o fluxo de navegação existente para cada um dos cenários explorados.
