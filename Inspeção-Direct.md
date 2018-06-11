@@ -95,8 +95,27 @@ O Usuário deve clicar no ícone do direct -> O Usuário clica no ícone do dire
 |**Descrição**|Esta funcionalidade é responsável por enviar foto a outro usuário por meio do direct na aplicação Instagram|
 |**Tipo de Requisito**|Não Funcional|
 |**Atores**|Usuário|
-|**Pré-condições**|Usuário deve estar logado na aplicação <br> Usuário deve estar conectado à internet|
+|**Pré-condições**|Usuário estar logado na aplicação <br> Usuário estar conectado à internet|
 |**Pós-condições**|Usuário consegue enviar uma foto a outro usuário|
 |**Fluxo principal**|**[FP01] Este fluxo se inicia quando o usuário deseja enviar uma foto a outro usuário  pelo direct:**<br>1. O Usuário clica/pesquisar pelo usuário que deseja enviar a foto na página do direct<br>2.O sistema exibe a página a aba de conversa entre os usuários.<br>3.O Usuário clica no ícone de foto<br>4.O Usuário tira a foto e envia diretamente ao usuário selecionado **[FE01]**<br>5.O sistema envia ao usuário selecionado a foto capturada.|
 |**Fluxo Alternativo**|**[FA01] Este fluxo se inicia usuário deseja enviar uma foto a outro usuário  pelo direct:**<br>1. Usuário entra na aba de direct<br>2. Usuário clica no ícone de enviar foto ao lado do nome do usuário que deseja encaminhar foto<br>O próximo passo retorna ao passo 3 do fluxo principal|
 |**Fluxo de exceção**|**[FE01] Verificação de conexão à internet:**<br>No passo 3 do fluxo principal, a aplicação verifica se o usuário está conectado a internet, caso não esteja a foto não será enviada.|
+
+## Análise da atualização de inspeção realizada
+Ao aplicar o método gerencial de reunião(Inspeção) ou seja uma estratégia de verificação,foi possível realizar a avaliação para descobrir defeitos existentes antes do sistema ser testado, definindo assim quais pontos estavam inconsistentes e como foram solucionados.  
+
+**Soluções implementadas:** <br>
+- Evidência nas respostas do sistema no fluxo Principal: <br>
+O sistema exibe a página a aba de conversa entre os usuários. <br>
+O sistema envia ao usuário selecionado a foto capturada.<br>
+- Alteração da utilização de voz passiva para voz ativa no fluxo principal e pré condições nas frases: <br>
+Usuário deve estar logado na aplicação -> Usuário estar logado na aplicação. <br>
+Usuário deve estar conectado à internet -> Usuário deve estar conectado à internet. <br>
+O Usuário deve clicar ou pesquisar pelo usuário que deseja enviar a foto na página do direct -> O Usuário clica/pesquisar pelo usuário que deseja enviar a foto na página do direct. <br>
+- Implementação de um passo de finalização no caso de uso: 4 - Usuário é direcionado para o feed inicial do aplicação.
+- Retirado uso de termos 'se' e 'se não': <br>
+- Numerando passos do fluxo.<br>
+- Implementado indicação de requisito não funcional na tabela: <br>
+**Tipo de Requisito**: Não Funcional.
+
+
