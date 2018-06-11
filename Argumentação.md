@@ -18,19 +18,19 @@ Data|Autor(es)|Descrição|Versão
 1. [Introdução](#1-introdução)  
 2. [Objetivos](#2-objetivos)  
 3. [Metodologia](#3-metodologia)  
-4. [Argumentações](#4-argumentações)<br/>
+4. [Argumentações](#4-argumentações)<br>
 4.1. [Argumentação Diferencial](#41-argumentação-diferencial)<br />
-4.2. [Argumentação Dinheiro](#42-argumentação-dinheiro)<br />
-4.3. [Argumentação Por quê Web?](#43-argumentação-por-quê-web?)<br />
-4.4. [Argumentação Direct](#44-argumentação-direct)<br />
-4.5. [Argumentação Stories](#45-argumentação-stories)<br />
-4.6. [Argumentação Perfis Públicos e Privados](#46-argumentação-perfis-públicos-e-privados)<br />
-4.7. [Argumentação Perfis Comerciais](#47-argumentação-perfis-comerciais)<br />
-4.8. [Argumentação Publicações Salvas](#48-argumentação-publicações-salvas)<br />
-4.9. [Argumentação Postagens de Texto](#49-argumentação-postagens-de-texto)<br />
+4.2. [Argumentação Dinheiro](#42-argumentação-dinheiro)<br>
+4.3. [Argumentação Por quê Web?](#43-argumentação-por-quê-web?)<br>
+4.4. [Argumentação Direct](#44-argumentação-direct)<br>
+4.5. [Argumentação Stories](#45-argumentação-stories)<br>
+4.6. [Argumentação Perfis Públicos e Privados](#46-argumentação-perfis-públicos-e-privados)<br>
+4.7. [Argumentação Perfis Comerciais](#47-argumentação-perfis-comerciais)<br>
+4.8. [Argumentação Publicações Salvas](#48-argumentação-publicações-salvas)<br>
+4.9. [Argumentação Postagens de Texto](#49-argumentação-postagens-de-texto)<br>
 4.10. [Argumentação Estatísticas de perfis do Instagram](#410-argumentação-estatísticas-de-perfil-do-instagram)
-4.11. [Argumentação  Funcionalidade Shopping](#411-argumentação-funcionalidade-shopping)<br />
-4.12. [Argumentação Por quê Adicionar Stories?](#412-argumentação-Por-quê-adicionar-stories?)<br />
+4.11. [Argumentação  Funcionalidade Shopping](#411-argumentação-funcionalidade-shopping)<br>
+4.12. [Argumentação Por quê Adicionar Stories?](#412-argumentação-Por-quê-adicionar-stories?)<br>
 5. [Conclusão](#5-conclusão)
 
 ## 1. Introdução
