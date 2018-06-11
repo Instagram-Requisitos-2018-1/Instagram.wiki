@@ -26,7 +26,6 @@ Data|Autor(es)|Descrição|Versão
 |||
 |--|--|
 |**Descrição**|Esta funcionalidade é responsável por permitir que o usuário realize cadastro na aplicação.|
-|**Tipo de Requisito**|Não funcional
 |**Atores**|Usuário|
 |**Pré-condições**|Usuário estar conectado à internet|
 |**Pós-condições**| Aplicação permiti que o usuário possua um cadastro na aplicação<br>A aplicação apresenta como resposta de sucesso no cadastro ao usuário o acesso às funcionalidades|
@@ -50,8 +49,6 @@ Usuário deve estar conectado à internet -> Usuário estar conectado à interne
 - Alteração de passo no fluxo Alternativo de como o usuário pode se cadastrar por meio da vinculação com o Faceook:<br>
 [FA01] Usuário associa-se com sua conta do Facebook por meio do botão 'Conectar-se com o Facebook'[FE01] 
 - Implementação de numeração nos passos existentes nos fluxo principal.
-- Implementado indicação de requisito não funcional na tabela: <br>
-**Tipo de Requisito**: Não Funcional.
 ----------------------------------------------------------------------------------------------------------------
 ## [UC02 - Realizar Login](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral#uc02---realizar-login)
 
@@ -76,7 +73,6 @@ Usuário deve estar conectado à internet -> Usuário estar conectado à interne
 |||
 |--|--|
 |**Descrição**|Esta funcionalidade é responsável por permitir que o usuário possa fazer login à aplicação|
-|**Tipo de Requisito**|Não Funcional|
 |**Atores**|Usuário|
 |**Pré-condições**|Usuário estar conectado à internet|
 |**Pós-condições**|Usuário estar logado na aplicação<br>Usuário tem acesso às funcionalidades da aplicação|
@@ -104,8 +100,6 @@ Usuário deve clicar “Entrar” [FE01] -> Usuário clica “Entrar” [FE01] <
 [FA03] Usuário recebe mensagem "Nome já existente" caso nome de usuário já exista na aplicação'[FE01]
 - Alteração de passo no fluxo Alternativo de como o usuário pode se logar com o Faceook:<br>
 Usuário clica no botão "Conectar-se pelo Facebook".
-- Implementado indicação de requisito não funcional na tabela: <br>
-**Tipo de Requisito**: Não Funcional.
 ----------------------------------------------------------------------------------------------------------------
 ## [UC03 - Editar Perfil](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Geral#uc03---editar-perfil)
 
@@ -129,7 +123,6 @@ Usuário clica no botão "Conectar-se pelo Facebook".
 |||
 |--|--|
 |**Descrição**|Esta funcionalidade é responsável por permitir que o usuário possa editar seu perfil na aplicação.|
-|**Tipo de Requisito**|Não Funcional|
 |**Atores**|Usuário|
 |**Pré-condições**|Usuário estar logado na aplicação <br> Usuário estar conectado à internet<br>Usuário estar em seu perfil|
 |**Pós-condições**|Usuário tem seus dados de perfil atualizados na aplicação.|
@@ -150,6 +143,3 @@ Usuário terá seus dados atualizados -> Usuário tem seus dados de perfil atual
 Usuário deve clicar “Enviar”[FE01] -> Usuário clica em 'Envar'. <br>
 - Implementação de um passo de finalização no caso de uso:<br> 
 11 - Usuário edita seus dados de perfil.
-- Implementado indicação de requisito não funcional na tabela: <br>
-**Tipo de Requisito**: Não Funcional.
-
