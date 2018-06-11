@@ -5,6 +5,7 @@ Data|Autor(es)|Descrição|Versão
 18/04/2018|Lucas Lermen|<p align="justify">Iniciando documento|0.1
 18/04/2018|Gabriela Moraes, Lucas Lermen, Maria Luiza |<p align="justify">Elaborando documento|0.2
 10/06/2018|Lucas Lermen|<p align="justify">Ajustando requisitos de confiabilidade|0.3
+10/06/2018|Lucas Lermen|<p align="justify">Ajustando requisitos de usabilidade, confiabilidade, desempenho e interface|0.4
 
 1. [Introdução](#1-introdução)    
 1.1. [Finalidade](#11-finalidade)    
@@ -17,19 +18,26 @@ Data|Autor(es)|Descrição|Versão
 3.1. [Requisito de Usabilidade Um](#31-requisito-de-usabilidade-um)  
 3.2. [Requisito de Usabilidade Dois](#32-requisito-de-usabilidade-dois)  
 3.3. [Requisito de Usabilidade Três](#33-requisito-de-usabilidade-três)  
+3.4. [Requisito de Usabilidade Quatro](#34-requisito-de-usabilidade-quatro)  
 4. [Confiabilidade](#4-confiabilidade)  
 4.1. [Requisito de Confiabilidade Um](#41-requisito-de-confiabilidade-um)  
 4.2. [Requisito de Confiabilidade Dois](#42-requisito-de-confiabilidade-dois)  
 4.3. [Requisito de Confiabilidade Três](#43-requisito-de-confiabilidade-três)  
 4.4. [Requisito de Confiabilidade Quatro](#44-requisito-de-confiabilidade-quatro)  
 4.5. [Requisito de Confiabilidade Cinco](#45-requisito-de-confiabilidade-cinco)  
-5. [Suportabilidade](#5-suportabilidade)  
-5.1. [Requisito de Suportabilidade Um](#51-requisito-de-suportabilidade-um)  
-6. [Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line](#6-requisitos-de-sistema-de-ajuda-e-de-documentação-de-usuário-on-line)  
-7. [Interfaces](#7-interfaces)  
-7.1. [Interfaces de Usuário](#71-interfaces-de-usuário)  
-7.2. [Interfaces de Hardware](#72-interfaces-de-hardware)  
-7.3. [Interfaces de Software](#73-interfaces-de-software)  
+5. [Desempenho](#5-desempenho)  
+5.1. [Requisito de Desempenho Um](#51-requisito-de-desempenho-um)  
+5.2. [Requisito de Desempenho Dois](#52-requisito-de-desempenho-dois)  
+5.3. [Requisito de Desempenho Três](#53-requisito-de-desempenho-três)  
+5.4. [Requisito de Desempenho Quatro](#54-requisito-de-desempenho-quatro)  
+5.5. [Requisito de Desempenho Cinco](#55-requisito-de-desempenho-cinco)  
+6. [Suportabilidade](#6-suportabilidade)  
+6.1. [Requisito de Suportabilidade Um](#61-requisito-de-suportabilidade-um)  
+7. [Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line](#7-requisitos-de-sistema-de-ajuda-e-de-documentação-de-usuário-on-line)  
+8. [Interfaces](#8-interfaces)  
+8.1. [Interfaces de Usuário](#81-interfaces-de-usuário)  
+8.2. [Interfaces de Hardware](#82-interfaces-de-hardware)  
+8.3. [Interfaces de Software](#83-interfaces-de-software)  
 
 ## 1. Introdução
 <p align="justify">O presente busca identificar requisitos que não são tratados diretamente nas especificações de caso de uso, como requisitos não funcionais, requisitos legais e reguladores, atributos de qualidade, requisitos de compatibilidade e restrições de design entre outros requisitos do aplicativo Instagram.
@@ -60,12 +68,7 @@ O documento está organizado da seguinte maneira:
 <p align="justify">Os requisitos funcionais são capturados através dos casos de uso definidos.
 
 ## 3. Usabilidade
-- Simplicidade no uso;
-- Ícones intuitivos que facilitam o entendimento de seus significados;
-- Fluxos fáceis de aprender e memorizar;
-- Linguagem próxima do usuário, o que facilita a compreensão; 
-- Internacionalização;
-- Portabilidade;
+<p align="justify">O sistema deve facilitar a utilização e compreensão de sua interface por parte dos usuário, além de buscar facilitar que o utilizador tem em alcançar os seus objetivos por meio da simplicidade no uso, da utilização de ícones intuitivos que facilitam o entendimento de seus significados além de fluxos fáceis de aprender e memorizar.
 
 ### 3.1. Requisito de Usabilidade Um
 <p align="justify">Para que o usuário realize interação com outros usuários cadastrados na aplicação é necessário que ele realize um cadastro.
@@ -76,8 +79,11 @@ O documento está organizado da seguinte maneira:
 ### 3.3. Requisito de Usabilidade Três
 <p align="justify">O aplicativo deve possuir uma identidade visual que cause uma maior familiaridade do usuário com o sistema, resultando em uma navegação simples, facilitada pelo uso de uma linguagem mais simplificada.
 
+### 3.4. Requisito de Usabilidade Quatro
+<p align="justify">O sistema deve possuir vários idiomas, bem como adaptar-se de acordo com o país onde é distribuído, facilitando sua internacionalização
+
 ## 4. Confiabilidade
-<p align="justify">As informações pessoais adicionadas pelos usuários não devem ser divulgadas sem autorização prévia desse mesmo usuário. Além disso o sistema tenta ao máximo estar disponível para o usuário
+<p align="justify">O sistema deve deixar o usuário mais confortável ao utilizá-lo, evitando complicações desnecessárias. Para isso, as informações pessoais adicionadas pelos usuários não devem ser divulgadas sem autorização prévia desse mesmo usuário. Além disso o sistema tenta ao máximo estar disponível para o usuário
 
 ### 4.1. Requisito de Confiabilidade Um 
 <p align="justify">Informações não serão alugadas nem vendidas a terceiros fora do Instagram (ou do grupo de empresas do qual o Instagram faz parte) a autorização do usuário.
@@ -94,27 +100,45 @@ O documento está organizado da seguinte maneira:
 ### 4.5. Requisito de Confiabilidade Cinco
 <p align="justify">O sistema deve apresentar a menor quantidade possível de falhas, mas não garante que a plataforma seja livre de imprecisões, falhas, erros ou interrupções.
 
-## 5. Suportabilidade
+## 5. Desempenho
+<p align="justify">Em termos de eficiência, o sistema deve funcionar o mais veloz possível para que o usuário possa desfrutar da melhor maneira seu uso. 
+
+### 5.1. Requisito de Desempenho Um
+<p align="justify">Deve ser realizado um balanceamento de carga, feito por meio da utilização de 3(três) centrais de dados, bem como de vários servidores.
+
+### 5.2. Requisito de Desempenho Dois
+<p align="justify">O sistema deve reduzir o uso de dados por meio da criação de um modo offline baseado no uso da memória cache do dispositivo.
+
+### 5.3. Requisito de Desempenho Três
+<p align="justify">O sistema deve carregar de maneira rápida, para isso, sendo usado novamente a memória cache do dispositivo.
+
+### 5.4. Requisito de Desempenho Quatro
+<p align="justify">O design do sistema deve ser melhorado por meio da aplicação de um design minimalista, ou seja, sem muitas informações desnecessária ao usuário.
+
+### 5.5. Requisito de Desempenho Cinco
+<p align="justify">O sistema deve reduzir o uso da memória. Uma maneira de realizar isso é diminuindo o número de comentários de cada publicação no feed.
+
+## 6. Suportabilidade
 <p align="justify">O usuário conseguirá utilizar o aplicativo em várias plataformas, como dispositivos móveis IOS, Android, Windows phone e plataformas computacionais, na versão Web. A suportabilidade é de extrema importância para facilitar e aumentar o uso da aplicação.
 
-### 5.1. Requisito de Suportabilidade Um
+### 6.1. Requisito de Suportabilidade Um
 <p align="justify">A linguagem de programação deve ser multiplataforma, a qual pode ser utilizada em qualquer sistema operacional.
 
-## 6. Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line
+## 7. Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line
 <p align="justify">A aplicação possui uma Central de Ajuda ao usuário disponível em <a href="https://help.instagram.com/">https://help.instagram.com/</a>
 
-## 7. Interfaces
-### 7.1. Interfaces de Usuário
-<p align="justify">Terá uma interface gráfica de fácil entendimento que interage com o usuário.
+## 8. Interfaces
+### 8.1. Interfaces de Usuário
+<p align="justify">Terá uma interface gráfica de fácil entendimento que interage com o usuário. Essa interface utilizará ícones intuitivos que facilitam o entendimento de seus significados além de fluxos fáceis de aprender e memorizar.
 
-### 7.2. Interfaces de Hardware
+### 8.2. Interfaces de Hardware
 - <p align="justify">O Hardware têm que garantir que a comunicação entre cliente e servidor será eficiente para que a aplicação funcione corretamente, garantindo o acesso à Internet.
 - Smartphones.
 - Tablets.
 - Computadores Notebooks.
 - Computadores Desktop.
 
-### 7.3. Interfaces de Software
+### 8.3. Interfaces de Software
 - Android 2.2 ou superior
 - IOS 9.0 ou superior
 - Windows Phone
