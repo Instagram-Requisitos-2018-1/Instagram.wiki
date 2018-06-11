@@ -55,7 +55,7 @@
 [Cenário: Web](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Cen%C3%A1rio:-Web)
 
 ## 5. Resultados
-<p align="justify">Com a análise feita, foram realizados 5 análises de protocolo, fazendo com que as interações feitas entre o usuário e alguns fluxos de navegação fosse bem compreendidos. Os requisitos encontrados com essa técnica estão elicitados abaixo na tabela.<p />
+<p align="justify">Com a análise feita, foram realizados 8 análises de protocolo, fazendo com que as interações feitas entre o usuário e alguns fluxos de navegação fosse bem compreendidos. Com  realização desta técnica, houve a necessidade de elicitação de alguns requisitos ainda não elicitados pela equipe, são eles:.<p />
 
 Requisito|Tipo
 -|-
