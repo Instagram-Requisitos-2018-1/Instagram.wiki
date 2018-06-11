@@ -11,7 +11,7 @@
 |07/06/2018|Gabriela Moraes|Cenário: Shopping|0.8|
 |09/06/2018|Lucas Lermen|Cenário: Perfil|0.9|
 |10/06/2018|Natália Rodrigues|Refatorando Resultados|1.0|
-|11/06/2018|Natália Rodrigues|Adicionando Cenário: Instagram Web|1.1|
+|11/06/2018|Andrew Lucas|Adicionando Cenário: Instagram Web|1.1|
 
 # Sumário
 1. [Introdução](#1-introdução)  
