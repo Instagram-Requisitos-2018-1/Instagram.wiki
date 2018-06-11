@@ -44,6 +44,28 @@
 |**Pós-condições**|O usuário terá sua foto/vídeo personalizado com filtros ou adesivos|
 |**Fluxo principal**|1. O usuário clica no ícone de adesivos para adicionar à foto/vídeo adesivos, localizações, enquetes, gifs, hashtags, datas, temperaturas e/ou fotos<br>2. O usuário clica no ícone de texto ou em qualquer parte da foto/vídeo para adicionar textos<br>3. O usuário escolhe uma cor para o texto<br>4. O usuário aumenta ou diminue o texto<br>5. O usuário muda ou não o estilo do texto<br>6. O usuário escolhe ou não o posicionamento do texto<br>7. O usuário adiciona ou não o texto<br>8. O usuário move e redimensiona caso sejam utilizados itens na foto/vídeo<br>9. O usuário move ou não itens adicionados para a lixeira para retirar da foto/vídeo utilizado<br>10. O usuário escolhe ou não um efeito para a foto/vídeo<br>11. O usuário conclui a edição com sucesso.|
 
+## Análise da atualização de inspeção realizada
+Ao aplicar o método gerencial de reunião(Inspeção) ou seja uma estratégia de verificação,foi possível realizar a avaliação para descobrir defeitos existentes antes do sistema ser testado, definindo assim quais pontos estavam inconsistentes e como foram solucionados.  
+
+**Soluções implementadas:** <br>
+- Alteração da utilização de voz passiva para voz ativa e do futuro para o presente no fluxo principal, pré e pós condições nas frases: <br>
+O usuário pode clicar no ícone de adesivos para adicionar à foto/vídeo adesivos, localizações, enquetes, gifs, hashtags, datas, temperaturas e/ou fotos ->  O usuário clica no ícone de adesivos para adicionar à foto/vídeo adesivos, localizações, enquetes, gifs, hashtags, datas, temperaturas e/ou fotos <br>
+O usuário pode clicar no ícone de texto ou em qualquer parte da foto/vídeo para adicionar textos -> O usuário clica no ícone de texto ou em qualquer parte da foto/vídeo para adicionar textos <br>
+O usuário pode escolher uma cor para o texto -> O usuário escolhe uma cor para o texto <br>
+O usuário pode aumentar ou diminuir o texto -> O usuário aumenta ou diminue o texto <br>
+O usuário pode mudar o estilo do texto -> O usuário muda ou não o estilo do texto <br>
+O usuário pode escolher o posicionamento do texto -> O usuário escolhe ou não o posicionamento do texto <br>
+O usuário pode adicionar o texto -> O usuário adiciona ou não o texto <br>
+O usuário pode mover e redimensionar itens adicionados na foto/vídeo -> O usuário move e redimensiona caso sejam utilizados itens na foto/vídeo <br>
+O usuário pode mover itens adicionados para a lixeira para removê-los -> O usuário move ou não itens adicionados para a lixeira para retirar da foto/vídeo utilizado <br>
+O usuário pode escolher um efeito para a foto/vídeo -> O usuário escolhe ou não um efeito para a foto/vídeo <br>
+O usuário conclui e personalização ->  O usuário conclui a edição com sucesso. <br>
+- Retirando uso dos termos 'pode' e 'se': <br>
+- Retirando redundancia do passo 9 do fluxo principal: <br>
+O usuário pode mover itens adicionados para a lixeira para removê-los -> O usuário move ou não itens adicionados para a lixeira para retirar da foto/vídeo utilizado.
+- Implementado indicação de requisito não funcional na tabela: <br>
+**Tipo de Requisito**: Não Funcional.
+
 ----------------------------------------------------------------------------------------------------------------
 ## [UC08 - Visualizar Stories Publicado](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Casos-de-Uso-Stories#uc08---visualizar-stories-publicado)
 
