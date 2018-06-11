@@ -8,8 +8,9 @@ Data|Autor(es)|Descrição|Versão
 |31/03/2018|Maria Luiza e Natalia|Adicionando funcionalidades|0.3|
 |11/05/2018|Kamilla Costa|Adicionando funcionalidades|0.4|
 |09/06/2018|Natália Rodrigues|Refatoração da Introdução, Objetivos e Metodologia|0.5|
-|09/06/2018|Lucas Penido|Adicionando requisitos elicitados|0.6|
-|10/06/2018|Natália Rodrigues|Adicionando resultados e conclusão|0.7|
+|09/06/2018|Natália Rodrigues|Adição dos requisitos elicitados|0.6|
+|09/06/2018|Lucas Penido|Adicionando requisitos elicitados|0.7|
+|10/06/2018|Natália Rodrigues|Adicionando resultados e conclusão|0.8|
 
 # Sumário
 1. [Introdução](#1-introdução)<br />
